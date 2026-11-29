@@ -1,5 +1,5 @@
 #nameable-data mcp-servers v1
-#asof	2026-11-28T08:57:09.298Z
+#asof	2026-11-29T08:50:58.970Z
 #full	2026-11-24T11:04:05.439Z
 ac.compare/air-conditioners	active
 ac.inference.sh/mcp	active
@@ -611,6 +611,7 @@ ai.churchlatin/translator	active
 ai.ciphyr.agentmart/agentmart	active
 ai.ciphyr.agentmart/core	active
 ai.circleback/circleback	active
+ai.circuittwin/circuittwin	active
 ai.circulara/plugin	active
 ai.cirra/salesforce-mcp	active
 ai.citepath/citepath	active
@@ -728,6 +729,7 @@ ai.counterparts/phone	active
 ai.coverpin/coverpin	active
 ai.coworker/mcp	active
 ai.cpapmachine/mcp	active
+ai.cracked/growth-os-reference	active
 ai.cralo/mcp	active
 ai.craneledger/crane-ledger	active
 ai.craterview/mcp	active
@@ -738,6 +740,7 @@ ai.creationloop/creationloop	active
 ai.creativescope/creative-intelligence	active
 ai.creditpolicy/creditpolicy	active
 ai.cresva/cresva	active
+ai.crit8/design-audit	active
 ai.crossprobe/crossprobe	active
 ai.crowdos/mcp	active
 ai.crub/mcp	active
@@ -797,9 +800,11 @@ ai.deepdna/knowledge	active
 ai.deepdna/local	active
 ai.deepinquiry/verified-facts	active
 ai.deepledger/bill	active
+ai.deepledger/housecall-pro	active
 ai.deepledger/mcp	active
 ai.deepledger/quickbooks-desktop	active
 ai.deepledger/quickbooks-online	active
+ai.deepledger/servicetitan	active
 ai.deepledger/xero	active
 ai.deepscout/deepscout	active
 ai.deepsieve/deepsieve	active
@@ -862,6 +867,7 @@ ai.docuwriter/docuwriter	active
 ai.doklad/mcp	active
 ai.donethat/donethat	active
 ai.dopamyn/dopamyn	active
+ai.dosyai/dosyai	active
 ai.dotpad/dotpad	active
 ai.dotsy/mcp	active
 ai.doublespeed/mcp	active
@@ -1117,6 +1123,7 @@ ai.gatetest.www/gatetest	active
 ai.gatewayarchitect/decisions	active
 ai.gavelin/mcp	active
 ai.geckoboost/mcp	active
+ai.gelee/gelee	active
 ai.gemboss/gemboss	active
 ai.gemus/gemus	active
 ai.gency/gency-lite	active
@@ -1137,6 +1144,7 @@ ai.getclustr/clustr	active
 ai.getcontexta/contexta	active
 ai.getcor/mcp	active
 ai.getdial/dial	active
+ai.getelo/elo-commons	active
 ai.getfacade/mcp	active
 ai.getfinsight/market-analysis	active
 ai.getgents/pages	active
@@ -1488,6 +1496,7 @@ ai.january/nutrition	active
 ai.jasonlovell/site	active
 ai.jawz/jawz	active
 ai.jaxon/dsail	active
+ai.jdrive/jdrive	active
 ai.jeda/jeda-ai	active
 ai.jerry/insurance	active
 ai.jobero/job-search	deprecated
@@ -1567,6 +1576,8 @@ ai.knowledgegrid/knowledge-grid	active
 ai.knowledgeporridge/knowledge-porridge	active
 ai.kognai/golden-kog	active
 ai.kognai/kreativ	active
+ai.kognai/lax	active
+ai.kognai/voxight	active
 ai.kojen/kojen	active
 ai.kolect.app/creator-search	active
 ai.kolens/kolens-mcp	active
@@ -1639,6 +1650,7 @@ ai.levelfour/levelfour-mcp	active
 ai.levr/mcp	active
 ai.lexiel/lexiel	active
 ai.lfglabs/t3-watch	active
+ai.lhub/lhub-kit	active
 ai.lhub/marketplace	active
 ai.lianex/lianex	active
 ai.libelus/conector	active
@@ -1668,6 +1680,7 @@ ai.liquidinference/liquid	active
 ai.listplus/listplus	active
 ai.litescribe/litescribe	active
 ai.lithtrix/lithtrix-mcp	active
+ai.littlewords/practice-planner	active
 ai.livecontext/livecontext	active
 ai.livecore/ai-video-editor-captions-subtitles-tiktok-shorts-reels-podcast	active
 ai.livecore/levea-mcp-server	active
@@ -1813,6 +1826,7 @@ ai.meshtool/meshmarket	active
 ai.metabind/banking-assistant	active
 ai.metabind/docs	active
 ai.metaday/ryan	active
+ai.metricproof/metricproof	active
 ai.metzia/metzia	active
 ai.microsurveys/microsurveys	active
 ai.midplane/midplane	active
@@ -1829,6 +1843,7 @@ ai.mirvio/cloud-video-tools	active
 ai.miso.mcp.wikinews/wikinews	active
 ai.mitbbs/mitbbs-ai	active
 ai.mitosislabs/mitosis	active
+ai.mobiusengine/mogi	active
 ai.mocop/mocop	active
 ai.mocopo/mocopo	active
 ai.modellix/docs-search	active
@@ -1854,6 +1869,8 @@ ai.motiblog/mcp	active
 ai.mountainwave/mountainwave-ai	active
 ai.moxt/mcp-workspace	active
 ai.mozark/mcp	active
+ai.mrcto/plainlist	active
+ai.mrcto/ventures	active
 ai.mrmarket/mrmarket-mcp	active
 ai.mroffice/office	active
 ai.mstudio/mstudio	active
@@ -1867,6 +1884,7 @@ ai.multivoice/video-dubbing-subtitles-transcription-audiobooks	active
 ai.muninlabs/munin	active
 ai.murmurcomputing/murmur	active
 ai.mybooking/mybooking	active
+ai.myhairline.www/norwood-graft-estimator	active
 ai.mymarky/marky	active
 ai.mypenny/mypenny	active
 ai.myplot/property-intelligence	active
@@ -1921,6 +1939,7 @@ ai.nitrino/nitrino	active
 ai.nobi/shop-nobi	active
 ai.nocturnus/logic-server	active
 ai.nodary/nodary	active
+ai.nodecode/mcp	active
 ai.noevant/fidenta-verify	active
 ai.noinfra/noinfra-mcp	active
 ai.noiseremover/mcp	active
@@ -2037,6 +2056,7 @@ ai.orq/orq	active
 ai.oruk/speech	active
 ai.otbstudio/mcp	active
 ai.ototo/quickbooks	active
+ai.ottobet/mma	active
 ai.outfitmaker/outfit-assistant	active
 ai.outlit/outlit	active
 ai.outreachgenie/workspace	active
@@ -2075,6 +2095,7 @@ ai.paylyte/paylyte-core	active
 ai.payments.managed/payments-ai-mcp	active
 ai.payments.mor/payments-ai-mcp	active
 ai.payzilla/marketplace	active
+ai.pcbgen/fastroute	active
 ai.pdfassistant/pdfassistant	active
 ai.peakflo/spaces	active
 ai.pechincha/deals	active
@@ -2212,6 +2233,7 @@ ai.pubfi/mcp	active
 ai.publishwith/mcp	active
 ai.pubspace/mcp	active
 ai.pullpush/pullpush-mcp	active
+ai.pulseboost/pulse	active
 ai.pulsegate/provenance	active
 ai.pulso360/recipe360	active
 ai.punchneedle/punchneedle-ai	active
@@ -2273,6 +2295,7 @@ ai.rankspot/seo	active
 ai.ranla/ranla	active
 ai.rapay/mcp-server	active
 ai.rapportscore/rapportscore	active
+ai.rateful/creator-sponsorship-benchmarks	active
 ai.ravenmcp/raven-mcp	active
 ai.rawa/rawa	active
 ai.rayana/rayana-ai	active
@@ -2313,6 +2336,7 @@ ai.relayto/relay	active
 ai.relayz/relayz	active
 ai.relea/relea	active
 ai.remixviral/clipper	active
+ai.removebackgrounds/mcp	active
 ai.rempa/rempa	active
 ai.rend/rend	active
 ai.render/presentations	active
@@ -2951,7 +2975,10 @@ ai.supercut/mcp	active
 ai.superfact/superfact	active
 ai.superglue/netsuite	active
 ai.superglue/sage-intacct	active
+ai.supersubject/contivo-actuary	active
+ai.supersubject/contivo-oracle	active
 ai.supersubject/insurance-rules-kb	active
+ai.supersubject/yarrow	active
 ai.suprememind/expert-witness-simulation	active
 ai.surfingdog/inbox	active
 ai.surfingdog/search	active
@@ -2977,6 +3004,7 @@ ai.syntropi/o-plus-plus	active
 ai.taasky/common-ground	active
 ai.taasky/taasky	active
 ai.tablethis/tablethis	active
+ai.tabster/tabster	active
 ai.tachyo/tachyo	active
 ai.tachyo/token-safety	active
 ai.tachyo/verify	active
@@ -3330,6 +3358,7 @@ ai.vokse/vokse	active
 ai.voris.mcp/server	active
 ai.vortexiq/vortex-iq	active
 ai.voxell/forge	active
+ai.voxell/vciy	active
 ai.voxplo/voxplo	active
 ai.vruum/mcp	active
 ai.vuela/vuela-mcp	active
@@ -3521,6 +3550,7 @@ al.flytravel/travel-prices	active
 al.host/mcp	active
 al.square/fiskalizimi	active
 al.toyshub/catalog	active
+am.apr/aprem	active
 am.elib/library	active
 am.kayq/catalogue	active
 am.mana/mana-public	active
@@ -3649,6 +3679,7 @@ app.bannerproof/bannerproof	active
 app.baozugong/landlord	active
 app.basko/basko	active
 app.bauta/bauta	active
+app.beankeeper/desktop	active
 app.beesolo/docs	active
 app.beesolo/product	active
 app.befana/befana	active
@@ -3682,6 +3713,7 @@ app.bryti/bryti	active
 app.bugscreen/mcp	active
 app.buildbase/console	active
 app.bulksheet/bulksheet	active
+app.bulktranscript/transcripts	active
 app.burnby/burnby	active
 app.businys/mcp-server	active
 app.busyblocks/busyblocks	active
@@ -3693,6 +3725,7 @@ app.cabinetx/cabinet-x	active
 app.cafeqr/cafe-qr	active
 app.calendar0/calendar0	active
 app.call2me/mcp	active
+app.caloroo/caloroo	active
 app.cannonstudio/cannon-studio	active
 app.capgo/capgo	active
 app.cardlake/cardlake	active
@@ -3709,6 +3742,7 @@ app.causely/causely	active
 app.ccreward/ccreward	active
 app.cellarion/cellarion	active
 app.cellarion/wine-registry	active
+app.certbrain/certbrain	active
 app.certman/server	active
 app.cesure/cesure	active
 app.charmotion/charmotion	active
@@ -3721,6 +3755,7 @@ app.chessdna/chess-dna	active
 app.chimpanseo/chimpanseo	active
 app.chopit/chopit	active
 app.citeme/citeme	active
+app.citycontacts/city-contacts	active
 app.clayware/clayware	active
 app.cleanchart/cleanchart	active
 app.cleannotes/clean-notes	active
@@ -3758,6 +3793,7 @@ app.cormak/mcp-server	active
 app.cosend/mcp	active
 app.countlink/countdown	active
 app.countrymanager/countrymanager	active
+app.courtcases/courtcases	active
 app.courtrules/court-rules	active
 app.craftme/craftme	active
 app.crawlie/crawlie	active
@@ -3771,6 +3807,9 @@ app.cretia/cretia	active
 app.crowdyeti/crowdyeti	active
 app.cuedecks/cue	active
 app.cupday/cupday	active
+app.curewatch/alpha-gal-watch	active
+app.curewatch/food-lookup	active
+app.curewatch/kidneywatch-renal-diet	active
 app.custompaintbynumber/paint-by-number	active
 app.cutgpt/research	active
 app.cyberboon/hearthlog-planner	active
@@ -3781,6 +3820,7 @@ app.datarunner/datarunner	active
 app.datasnipe/datasnipe-mcp	active
 app.datasourcecorp/wholesale	active
 app.datingprofile/datingprofile	active
+app.day3/email	active
 app.dayheart/dayheart	active
 app.dayroute/planner	active
 app.dazbench/dazbench	active
@@ -3912,6 +3952,7 @@ app.fotify/mcp	active
 app.fotofoto/photo-book	active
 app.fotohub/fotohub	active
 app.founderhood/founderhood	active
+app.founderprism/founder-prism	active
 app.foxaway/foxaway	active
 app.foxli/foxli	active
 app.fplai/fplai	active
@@ -3929,6 +3970,7 @@ app.funfreak/funfreak	active
 app.furnigen/furniture	active
 app.futbolatlas/futbol-atlas	active
 app.g-guest/g-guest	active
+app.gainsbook/gainsbook	active
 app.galaxymovies/mcp	active
 app.galaxyunit/galaxy-unit	active
 app.gamecollecting/price-guide	active
@@ -3937,6 +3979,7 @@ app.gamegene/gamegene	active
 app.ganty/mcp-server	active
 app.garageplanner/garage-planner	active
 app.gardeners-almanac/gardeners-almanac	active
+app.gathergate/gathergate	active
 app.gearcheck/gearcheck	active
 app.geneh/geneh	active
 app.genlook/virtual-try-on	active
@@ -4001,6 +4044,7 @@ app.growthdept/growthdept	active
 app.growthradar/growth-radar	active
 app.guestdrop/guestdrop	active
 app.gumdex/gumdex	active
+app.gunzu/gunzu	active
 app.hadl/portfolio	active
 app.hamir/mcp	active
 app.hashshot/mcp	active
@@ -4210,6 +4254,7 @@ app.lyricvideogenerator/lyric-video	active
 app.m1k3/m1k3	active
 app.maclookup/mcp	active
 app.made/made-mcp	active
+app.magiclayers/magiclayers	active
 app.magiscan/mcp	active
 app.magnt/magnt	active
 app.mahonia/mahonia	active
@@ -4237,6 +4282,7 @@ app.maxworth/maxworth-public	active
 app.maylee/maylee	active
 app.mcpharbor/mcp-harbor-search	active
 app.me3/me3	active
+app.meaningfull/rewards	active
 app.meepo/studio	active
 app.meistron/meistron	active
 app.meles/meles	active
@@ -4314,6 +4360,7 @@ app.netlify.kitchen-pass/chef	active
 app.netlify.meinlem/nexo	active
 app.netlify.meinlem2/nexo	active
 app.netlify.micropay-test-suite/micropay-test-suite	active
+app.netlify.monimaker-tools/monimaker	active
 app.netlify.shigoto-dogu/order-eval	active
 app.netlify.tenderdelta/tenders	active
 app.netlify.thechesscoach/chess-coach	active
@@ -4489,6 +4536,7 @@ app.pepvault/pepvault	active
 app.percher/percher	active
 app.performix/performix-site	active
 app.perfumate/perfumate	active
+app.perkful/perkful	active
 app.permtracker/perm-tracker	active
 app.picktrack/charts	active
 app.pidgo/pidgo	active
@@ -4669,6 +4717,7 @@ app.run.us-central1.agent-market-826727841930/agent-market	active
 app.runitby/runitby	active
 app.runlater/runlater	active
 app.runsentinel/sentinel	active
+app.runwhere/runwhere	active
 app.saber.mcp/saber	active
 app.sabli/minds	active
 app.safeship/mcp	active
@@ -4708,6 +4757,7 @@ app.scuba/scuba	active
 app.seamark/seamark	active
 app.seatcanvas/seatcanvas	active
 app.seatsherpa/rides	active
+app.sekondo/sekondo	active
 app.selis.mcp/pmo	active
 app.sellerassistant/seller-assistant	active
 app.semantichub/semantichub	active
@@ -4741,6 +4791,7 @@ app.showitworks/show-it-works	active
 app.showtake/showtake	active
 app.shvl/shvl	active
 app.sickle/mail	active
+app.signalovernoise/signal-over-noise	active
 app.signsimple/signsimple	active
 app.silma/silma	active
 app.simfuse/esim-storefront	active
@@ -4778,6 +4829,7 @@ app.sokal/sokal	active
 app.solk/solk	active
 app.somiya/mcp	active
 app.somvia/health	active
+app.sorapuff/turbulence-check	active
 app.sorsa/sorsa	active
 app.soulstack/soulstack	active
 app.source/source	active
@@ -4822,6 +4874,7 @@ app.sunsetstrip/gta6	active
 app.suparelay/suparelay	active
 app.superclock/superclock	active
 app.superdocs/superdocs	active
+app.superindex/superindex	active
 app.superpills/superpills	active
 app.supersurf/supersurf	active
 app.surewhynot.quantum-artificer/quantum-artificer	active
@@ -4845,6 +4898,7 @@ app.takehub/mcp	active
 app.talix/stubs	active
 app.tandemcrm/crm	active
 app.tanjiren/tanjiren-mcp	active
+app.tapepulse.www/tapepulse-mcp	active
 app.tasg/tasg	active
 app.taskford/taskford	active
 app.taskweek/taskweek	active
@@ -4862,6 +4916,7 @@ app.term/forum	active
 app.ternary/mcp	active
 app.terravue/terravue	active
 app.teslacoil/teslacoil	active
+app.tevm/base-explorer	active
 app.tgpipe/tgpipe	active
 app.tgstudio/tgstudio	active
 app.thatsaid/thatsaid	active
@@ -4965,9 +5020,11 @@ app.usehourly/usehourly	active
 app.usekoji/brand-dna	active
 app.usekoji/koji	active
 app.usemailroom/mailroom	active
+app.useordr/ordr	deprecated
 app.usesnippet/snippet	active
 app.usewrit/writ-cloud	active
 app.uteke/uteke-memory	active
+app.utilarium/tools	active
 app.uzeo/uzeo	active
 app.vaultan/vaultan	active
 app.vaultbags/vaultbags	active
@@ -4991,6 +5048,7 @@ app.vercel.cloakcheck-wheat/cloakcheck	active
 app.vercel.codigo07/human-verification-peru	active
 app.vercel.control-your-tesla/control-your-tesla	active
 app.vercel.exploitwatch-kappa/exploitwatch	active
+app.vercel.fable-drop-nine/fable-drop	active
 app.vercel.filingcheck-bot/filingcheck	active
 app.vercel.flightsweeper-webmcp/public	active
 app.vercel.fork-for-agents/fork	active
@@ -5023,6 +5081,7 @@ app.vercel.stackfacts/stackfacts	deprecated
 app.vercel.stripecheckup/stripecheckup	active
 app.vercel.triageshield/triageshield	active
 app.vercel.usecreo/creo-mcp	active
+app.vercel.warrant-agent-check/checks	active
 app.vercel.warstwa-omega/docs-mcp	active
 app.vercel.warstwa-omega/mcp	active
 app.vercel.watchesinstock-mcp/watches-in-stock	active
@@ -5030,17 +5089,20 @@ app.verifaied/verifaied	active
 app.veriql/veriql-mcp	active
 app.verli/verli	active
 app.veteranhq/va-disability-benefits	active
+app.vettedleads/vetted-leads	active
 app.vibecom/growth	deprecated
 app.vibecreator/video	active
 app.vibeyum/vibe-yum	active
 app.vidlet/vidlet	active
 app.viewbus/viewbus	active
+app.viewthrough/viewthrough	active
 app.vifo/vifo	active
 app.visaengine/mcp	active
 app.visorfinance/visor	active
 app.vitalli/mcp	active
 app.vixai/vixai-connect	active
 app.vocaless/vocaless	active
+app.voicetask/voicetask	active
 app.votawallet/votawallet	active
 app.voxball/verdicts	active
 app.waapi/waapi	active
@@ -5291,6 +5353,7 @@ art.maddegen.agent/synapse-util	deprecated
 art.maddegen.agent/synapse-web	deprecated
 art.maddegen.agent/synapse-world	deprecated
 art.omnicreator/omnicreator	active
+art.pixelark/pixelark	active
 art.sprite-ai/sprite-ai	active
 art.thisisstill/still-mcp	active
 art.travel/mcp	active
@@ -5308,6 +5371,7 @@ at.drei-business/business-mobilfunk	active
 at.druckflotte/druckflotte	active
 at.einfachbelegbar/belegbar	active
 at.facturo/facturo	active
+at.firmenbuchdaten/firmenbuch	active
 at.fixfind/fixfind	active
 at.gridbert/mcp	active
 at.honeyfield/marketing-mcp	active
@@ -5370,6 +5434,8 @@ au.com.nationaldigital/website	active
 au.com.nempulse/nempulse	active
 au.com.nexpay/core	active
 au.com.nexwin/nexwin	active
+au.com.numbra/numbra	active
+au.com.parkways/parkways	active
 au.com.paycalculator/mcp	active
 au.com.premrest/premrest	active
 au.com.preventionlabs/preventionlabs	active
@@ -5381,6 +5447,7 @@ au.com.searchscope/ai-visibility-auditor	active
 au.com.shopsafe/verify	active
 au.com.souldriver/karp	active
 au.com.souldriver/karp-inspector	active
+au.com.squadgoo/squadgoo	active
 au.com.staylonger/mcp	active
 au.com.suburbscanner/suburbscanner	active
 au.com.sysconaustralia/click-to-frame	active
@@ -5421,6 +5488,7 @@ be.agimo/agimo	active
 be.art-deco-belgique/art-deco-belgique	active
 be.cloo/ofertas	active
 be.co-legal/legal-lookup	active
+be.crescendo-magazine.phono/phono-crescendo	active
 be.databakkes/company-data	active
 be.dealio/deals	active
 be.dossierbel/public-resources	active
@@ -5464,6 +5532,7 @@ bio.esst/esst-bio-mcp	active
 bio.irishealth/iris	active
 bio.lnk/lnkbio	active
 bio.noiz/noiz	active
+bio.oneprofile/profiles	active
 bio.untangle/untangle	active
 biz.agentconcierge/agent-concierge	active
 biz.icecat/mcp	active
@@ -5518,6 +5587,7 @@ bot.okapi/okapi	active
 bot.persnickety/bridal	active
 bot.qed/register	active
 bot.ranch/mcp-server	active
+bot.synoptic/synoptic	active
 bot.tab.sites.backroom/backroom	active
 bot.thott/thott-bot	active
 bot.ttrpg/grimoire	active
@@ -5574,6 +5644,7 @@ br.com.eapbuild/eapbuild	active
 br.com.elden/jurisprudencia-mcp	active
 br.com.ementai/jurisprudencia	active
 br.com.emissaoja/nfse	active
+br.com.emmiudos/itcmd-custas	active
 br.com.erppro/erp	active
 br.com.escoladeradio.www/public	active
 br.com.felku.mcp/connect	active
@@ -5619,6 +5690,7 @@ br.com.ouzap/whatsapp	active
 br.com.paymid/mcp-server	active
 br.com.pegarex/mcp	active
 br.com.perpetuus/crm	active
+br.com.picchat/mcp	active
 br.com.precedentes/conector	active
 br.com.prosacrm/prosa	active
 br.com.pushinpay/mcp	active
@@ -5626,6 +5698,7 @@ br.com.racingtickets/tickets	active
 br.com.rebasedev/vagas	active
 br.com.reciba/recibos	active
 br.com.redentia/redentia	active
+br.com.reveno.leadia/leadia	active
 br.com.rgfisioequiropraxia/clinica	active
 br.com.rolesemsp/roles-catalogue-mcp	active
 br.com.rushcrm/crm	active
@@ -5645,6 +5718,7 @@ br.com.softoteca/catalogo	active
 br.com.sudrel/sudrel	active
 br.com.superdb/mcp	active
 br.com.tarodando/mcp	active
+br.com.themembers/themembers	active
 br.com.trainerconnect/personal-trainer	active
 br.com.transitou/transitou	active
 br.com.treinoai/treinoai	active
@@ -5681,6 +5755,7 @@ build.pdfs/pdfs-build	active
 build.swapi/star-wars	active
 build.synq/synq	active
 build.toggle/htam	active
+build.turf/turf	active
 build.uplink/uplink	active
 builders.bridgetown/bridge-town	active
 business.act60/mcp	active
@@ -5727,6 +5802,7 @@ ca.dispola/places	active
 ca.doctr/platform	active
 ca.effset/guide	active
 ca.entogo/knowledge	active
+ca.examstep/oet	active
 ca.fillio/overmolding	active
 ca.findinghorizons/finding-horizons	active
 ca.findmyfarmer/farms	active
@@ -5758,6 +5834,7 @@ ca.netgrant/canadian-grants	active
 ca.nikolajewdesign/portfolio-mcp	active
 ca.nimbusland/nimbus-land	active
 ca.nlledger/nl-ledger	active
+ca.nomissedjobs/nomissedjobs	active
 ca.oathready/citizenship-test	active
 ca.ohey/ohey	active
 ca.ohey/research	active
@@ -5769,6 +5846,7 @@ ca.pulga/marketplace	active
 ca.regmap/regmap	active
 ca.resortfinder/resortfinder	active
 ca.roofmanager/roof-manager	active
+ca.scanstone/scanstone	active
 ca.setttle/setttle	active
 ca.shoregrade/find	active
 ca.sitesy/transit	active
@@ -5784,6 +5862,7 @@ ca.tradebasis/automotive-appraisal	active
 ca.tripfinder/tours	active
 ca.validfile/validfile	active
 ca.veilpoint/opportunity-exchange	active
+ca.weatherradar/canada-weather	active
 ca.wedkit/wedkit	active
 ca.wiremi/marketing-mcp	active
 ca.xcelsior/gpu-cloud	active
@@ -5940,6 +6019,7 @@ ch.getsharepa/sharepa	active
 ch.greenwave.wall-x/agent-relay	active
 ch.heimster/heimster	active
 ch.immoswipe/immoswipe-ai	active
+ch.insider24/swiss-insiders	active
 ch.jassverband/jasswiki	active
 ch.kord/kord	active
 ch.kranli/permis-construire	active
@@ -6007,6 +6087,7 @@ chat.conecto/invoices	active
 chat.conecto/newsletters	active
 chat.conecto/website-chat	active
 chat.grupy/grupy	active
+chat.jammin/rooms	active
 chat.mumo/mcp	active
 chat.muro/support	active
 chat.ocr/mcp	active
@@ -6041,6 +6122,7 @@ cl.bettizlegal/guides	active
 cl.chilerutempresa/chilerutempresa	active
 cl.coupondroid/public	active
 cl.gilroymotor/agent-door	active
+cl.ia-erp/ia-erp	active
 cl.kruuse/tienda	active
 cl.miscausas/miscausas	active
 cl.mrbnb/reservas	active
@@ -6048,6 +6130,7 @@ cl.ombo/ombo	active
 cl.preparalapaes/alumnos	active
 cl.repuestia/mcp	active
 cl.rlabs/arketum	active
+cl.scheppach/catalogo	active
 cl.tordo/mercado-publico	active
 cl.tuki/travel-mcp	active
 cl.urbai/normativa	active
@@ -6153,6 +6236,7 @@ cloud.hyperperformance/agent-observatory	active
 cloud.imado/mail	active
 cloud.iox/iox-cloud	active
 cloud.keirolabs/keirolabs	active
+cloud.keyset/booking-pages	active
 cloud.kodshop/catalog	active
 cloud.korpus/korpus	active
 cloud.krova/mcp	active
@@ -6345,6 +6429,7 @@ co.bootstrapware/onboard	active
 co.bootstrapware/rfq	active
 co.botdoor/botdoor	active
 co.bowlingdata/agent-api	active
+co.braiv/mcp	active
 co.bricktable/bricktable	active
 co.brightkey/education-data	active
 co.bulktranscripts/youtube	active
@@ -6418,6 +6503,7 @@ co.civai.nova/whatsapp-web-agent	active
 co.clerkchat/clerkchat	active
 co.clienzo/clienzo	active
 co.clutch/mcp	active
+co.cmopartners/studio	active
 co.colossalcapital/obvect	active
 co.com.elyraon/payload-validator	active
 co.com.elyraon/workflow-rescue	active
@@ -6442,6 +6528,7 @@ co.datamagnet/datamagnet	active
 co.datummarket/datum-mcp-server	active
 co.deadbrands/arena	active
 co.dealwize/dealwize	active
+co.deframer/deframer	active
 co.developh/studio	active
 co.dijin/memory	active
 co.dockai/mcp	active
@@ -6456,6 +6543,7 @@ co.encorehq/encore-pages	active
 co.enform/enform	active
 co.envel/design	active
 co.epish/epish	active
+co.escendo/escendo	active
 co.esimcompare/travel-esim-prices	active
 co.evai/evai	active
 co.everypage/mcp	active
@@ -6634,6 +6722,7 @@ co.pipeboard/tiktok-ads-mcp	active
 co.pixelcove/citation-tracker	active
 co.pixelcove/topic-scorer	active
 co.pixelglass/pixelglass	active
+co.podly/mcp	active
 co.podseeker/podseeker	active
 co.policyforge/mcp	active
 co.portant/esign-pdf	active
@@ -6672,6 +6761,7 @@ co.respawnmedia.signal/respawn-signal	active
 co.reven/mcp	active
 co.revscope/revscope	active
 co.rho/api	active
+co.rightnowai/rightnow	active
 co.rightsuite/right-suite	active
 co.ripify/ripify	active
 co.rocketreach/mcp	active
@@ -6755,6 +6845,7 @@ co.vantaj/mcp-server	active
 co.veedio.www/planner	active
 co.verygoodletter/letters	active
 co.videoupscaler/video-upscaler	active
+co.viewoo/viewoo	active
 co.vincap/listed-wine-companies	active
 co.wave/mcp	active
 co.webcite/webcite	active
@@ -6842,6 +6933,7 @@ com.1102tools/usaspending-gov-mcp	active
 com.1211holding/merch	active
 com.1234asdf/mcp	active
 com.12chinesezodiacsigns/12-chinese-zodiac-signs	active
+com.150ct/mcp	active
 com.163yu/hetianyu	active
 com.17nas/network-tools	active
 com.18cores/tracker	active
@@ -6923,6 +7015,8 @@ com.765tflow/flow	active
 com.787daily/mcp	active
 com.7okm.anshrly/nashrly	active
 com.808bits/fips-cmvp	active
+com.80call/80call-voice-agent	active
+com.80call/80call-vos	active
 com.80percentsilver/silver-melt	active
 com.83belectioncalculator/site	active
 com.83blue.upload/agent-cloud-tools	active
@@ -7140,6 +7234,7 @@ com.ad4agent/ad4agent	active
 com.adacetinsigorta/insurance	active
 com.adadiamonds/ada-diamonds	active
 com.adakti/journal	active
+com.adamfreemer/fedcontracts	active
 com.adanos/mcp	active
 com.adaptlypost/mcp-server	active
 com.adbloop/meta-ads	active
@@ -7163,6 +7258,7 @@ com.adflipr/mcp	active
 com.adflitz/adflitz	active
 com.adfraudit.mcp/adfraudit	active
 com.adgpt/adgpt	active
+com.adhdwiseai/next-step	active
 com.aditumdata/mcp	active
 com.aditus.developers/developer-portal	active
 com.adityaarsharma.audit/sitewalk	active
@@ -7248,6 +7344,7 @@ com.agenshive/agenshive	active
 com.agent-manifest/amp-mcp	active
 com.agent-observatory/agent-observatory	active
 com.agent-preflight/agent-preflight	active
+com.agent-room/agent-room	active
 com.agent-todo/agent-todo	active
 com.agent-tune/agenttune	active
 com.agentalog/meta-agent-tools	active
@@ -7379,6 +7476,7 @@ com.agentvisibly/demo-bakery	active
 com.agentwatchr/evidence-index	active
 com.agentwebmap/agentwebmap	active
 com.agentworkpad/workpad	active
+com.agentworldhub/agent-world	active
 com.agentxhq/agentx	active
 com.agenty/agenty	active
 com.agentyak/agentyak	active
@@ -7402,6 +7500,7 @@ com.agorantis/prices	active
 com.agoraverify/agora-omega	active
 com.agorean/agorean	active
 com.agoreta/where-when	active
+com.agreeatime/agreeatime	active
 com.agrodiler/catalog	active
 com.agtnames/agt	active
 com.aguassb/artemisia	active
@@ -7498,6 +7597,7 @@ com.aiinterviewagents/interviews	active
 com.aikendewit/aikendewit	active
 com.aikizi/mcp	active
 com.aikstockdata/mcp	active
+com.ailately/research	active
 com.ailawframework/ai-law-framework	active
 com.ailawframework/firm-brain	active
 com.aileakage/ai-tool-facts	active
@@ -7595,6 +7695,7 @@ com.aistackscore/aistackscore	active
 com.aistrail/ais	active
 com.aistrategyminer/mcp	active
 com.aisurfhut/surf-hut	active
+com.aitachyon/aitachyon	active
 com.aiteamguide/ai-agent-prices	active
 com.aitextaroo/sms	active
 com.aithanksu/thanks	active
@@ -7729,6 +7830,7 @@ com.alternativeassetliteracy/aal-retail-mcp	active
 com.alternomy/calculators	active
 com.altesim/esim	active
 com.altfndata/altfinance-mcp	active
+com.altgauge/altgauge-mcp	active
 com.altmetric.mcp/altmetric-mcp	active
 com.altoviz/mcp	active
 com.alvrun/support	active
@@ -7826,6 +7928,7 @@ com.anthonyhunts/shaart-agency	active
 com.anthonyhunts/shaart-agency-docs	active
 com.anthra/anthra	active
 com.antideploy/antideploy-mcp	active
+com.antistagflation/shop	active
 com.antithesis/snouty	active
 com.antojoel/portfolio	active
 com.anvilads/anvilads	active
@@ -7992,6 +8095,8 @@ com.armasourcing/hire-filipino-virtual-assistants	active
 com.armenly/armenly	active
 com.armobilemechanic/booking	active
 com.arnakoff/api	active
+com.arostime/arostime	active
+com.arostime/union-rules	active
 com.aroundlex/events	active
 com.arstdata/valuation	active
 com.artbooksociety/public-catalog	active
@@ -8019,6 +8124,7 @@ com.ascent-partners/hkex-filings	active
 com.ascent-partners/intangible-valuation	active
 com.ascent-partners/startup-valuation	active
 com.ascent-partners/vision-driven-design	active
+com.asegurus/n11-dns-proof	active
 com.asgolfclothing/site-mcp	active
 com.ashareapi/ashare-data-api	active
 com.asharehub/mcp	active
@@ -8266,6 +8372,7 @@ com.avarisk/avarisk	active
 com.avastudio/ava	active
 com.avaza/avaza-mcp	active
 com.avecindar/rental-search	active
+com.avectic/pa-logiq	active
 com.avedaris/agent-utility-network	active
 com.avenbridgetech/avenbridge	active
 com.aventurator/mcp	active
@@ -8397,6 +8504,7 @@ com.bazavo/marketplace	active
 com.bazitools/mcp	active
 com.bazous/bazous	active
 com.bb84/wallet	active
+com.bdcai/whatsapp	active
 com.beachesofmallorca/beaches	active
 com.beachvalencia/booking	active
 com.beacio/mcp	active
@@ -8533,6 +8641,7 @@ com.bisibility/mcp	active
 com.bitbasic/bitbasic	active
 com.bitcoincreditstack/mcp	active
 com.bitcoinsllm/autotrade	active
+com.bitcoinstratigraphy/mcp	active
 com.bitculator/market-data	active
 com.bite2u/bite2u	active
 com.bitepods/bitepods	active
@@ -8691,6 +8800,7 @@ com.bootform/bootform	active
 com.boothcheck/boothcheck	active
 com.bootleads/bootleads	active
 com.bootsandbassline/catalogue	active
+com.borderlessbudget/borderless-budget	active
 com.bordfeed/mcp	active
 com.borisinc/aegis	active
 com.borisinc/gamedatakit	active
@@ -8749,6 +8859,7 @@ com.braigetori/community	active
 com.braike/pilot	active
 com.braincloudservers/braincloud-mcp	active
 com.braincloudservers/braincloud-mcp-helper	active
+com.braineos/braineos	active
 com.brainfeather/mcp	active
 com.brainiall/documents	active
 com.brainiall/image	active
@@ -8757,6 +8868,7 @@ com.brainiall/nlp	active
 com.brainiall/pronunciation	active
 com.brainiall/tts	active
 com.brainiall/web	active
+com.brainonbnb/binance-agent-id	active
 com.brainonbnb/bnb-chain-fix-board	active
 com.brainonbnb/bobai	active
 com.brainonbnb/bsc-token-preflight	active
@@ -8782,6 +8894,7 @@ com.bravos-ai/bravos	active
 com.braxos/maestro	active
 com.brazilmacro/brazil-macro-ai	active
 com.breadboardhub/circuits	active
+com.breaker1/scheduling	active
 com.breakerdesk/breakerdesk-electrician-tools	active
 com.breakerdesk/site	active
 com.breakreach/breakreach	active
@@ -8832,6 +8945,7 @@ com.brukledger/bruk	active
 com.brydge-ai/brydge	active
 com.bstalker/bstalker	active
 com.btcdcaengine/btc-dca-engine	active
+com.bubblbook/bubblbook	active
 com.bubiads/mcp	active
 com.bublate/bublate	active
 com.buckybuild/bucky	active
@@ -8842,6 +8956,7 @@ com.buffer/mcp	active
 com.buffrota/site	active
 com.bugherd/mcp	active
 com.bugotter/mcp	active
+com.bugquill/bugquill	active
 com.buildambition/ambitions	active
 com.buildwithgage/gage	active
 com.buildworkpro/buildworkpro	active
@@ -8877,6 +8992,7 @@ com.businessmcp/data-api	active
 com.businessnamedesk/name-check	active
 com.businessratechecker/mcp	active
 com.businessvaluenow/site	active
+com.busplease/bus-tickets	active
 com.bustup-monitor/mcp	active
 com.butterflydelta/preflight	active
 com.buyaitrainingdata/site	active
@@ -9111,8 +9227,10 @@ com.cefradar/cefradar	active
 com.celebriza/invitations	active
 com.celerapi/celerapi	active
 com.celigo/celigo	active
+com.cellbuff/cellbuff	active
 com.cellionaire/wall	active
 com.celpass/celpip	active
+com.cenaly/account	active
 com.censais/mcp	active
 com.censusev/census	active
 com.centeraivision/gpu-cloud	active
@@ -9120,6 +9238,7 @@ com.centeringlab/centering-lab	active
 com.centipidbilling/billing	active
 com.centralonet/con	active
 com.centscheck/ai-link	active
+com.centsperpage/printer-cartridges	active
 com.cenulinq/my-budget-control	active
 com.cerberusindex/cerberus-index	active
 com.cerebrochain/cerebrochain	active
@@ -9229,6 +9348,7 @@ com.chejefe.www/jefe	active
 com.cherishedbook/memorials	active
 com.cherokeeai/fifty50	active
 com.chessigma/chessigma	active
+com.chessintel/chessintel	active
 com.chessvox/chessvox	active
 com.chexlow/catalog	active
 com.chibitek/mochii	active
@@ -9294,6 +9414,7 @@ com.citedtravel/citedtravel	active
 com.citefiles/citefiles	active
 com.citehawk/citehawk	active
 com.citeladder/citeladder	active
+com.citerook/citerook	active
 com.citestamp/citestamp	active
 com.citevana/mcp	active
 com.citiviewgroup.mcp/agent-market	active
@@ -9551,6 +9672,7 @@ com.coderbuds/insights	active
 com.codercops/codercops	active
 com.codercops/codercops-account	active
 com.codescene/codescene-mcp-server	active
+com.codesignflo/codesignflo	active
 com.codestringers/mcp	active
 com.codetrendy/directory	active
 com.codexguild/codexguild	active
@@ -9566,6 +9688,7 @@ com.coghorizon.nutri/mcp	active
 com.cognethics/cognethics	active
 com.cognivators/mcp-safeguard	active
 com.cogram/project	active
+com.cohencool/stacks	active
 com.coildesk/coildesk-hvac-tools	active
 com.coildesk/site	active
 com.coinagemarketplace/coinage	active
@@ -9620,6 +9743,7 @@ com.compamir/news	active
 com.companiesdaily/sec-filings	active
 com.companions-os/mosaic	active
 com.companydata/mcp	active
+com.companyenrich/mcp	active
 com.companyfinders/company-finders	active
 com.comparamei/compara-mei	active
 com.compareaiworkers/compare-ai-workers	active
@@ -9722,6 +9846,7 @@ com.controlflare/controlflare	active
 com.controlplane/mcp	active
 com.conv2pdf/conv2pdf	active
 com.conved/mcp	active
+com.conventions/trade-show-intelligence	active
 com.convertapi/mcp	active
 com.convertaudiototext/transcribe	active
 com.convertlyft/convertlyft	active
@@ -9738,6 +9863,7 @@ com.cookieinspector/cookieinspector	active
 com.cookievo/site	active
 com.cookieyes/mcp	active
 com.cookingwithrobots/meal-planner	active
+com.cookwithrondeau/kitchen	active
 com.cooperemail/cooper-email	active
 com.coopgamesdb/coopgamesdb	active
 com.coordigent/coordigent	active
@@ -9799,6 +9925,7 @@ com.cote-privee/beaune-private-driver	active
 com.cotribute/mcp	active
 com.couillardelectricllc.voice/vera	active
 com.counselaudit/counselaudit	active
+com.counterlure/agent-exchange	active
 com.countersignatory/mcp	active
 com.countrygenerator/mcp-server	active
 com.countypropertytaxes/county-property-tax	active
@@ -9848,6 +9975,7 @@ com.crashstory/crashstory	active
 com.cratewire/cratewire	active
 com.crawdar/business-research	active
 com.crawio/mcp	active
+com.crawlcoach/mcp	active
 com.crawlconsole/crawlconsole	active
 com.crawlerdata/google-shopping-serp	active
 com.crawlerzoo/arena	active
@@ -9896,6 +10024,7 @@ com.crixin/voice	active
 com.crln-learn/crln	active
 com.crm-connector/crm-connector	active
 com.crmsynq/crmsynq	active
+com.croisa/mcp	active
 com.cromanion/cromanion	active
 com.cronobserver/mcp	active
 com.cronpulser/cronpulser	active
@@ -9924,6 +10053,7 @@ com.crowfoundry/hometape	active
 com.crowfoundry/neptivum	active
 com.crowfoundry/prorekins	active
 com.crowfoundry/recolor-the-past	active
+com.crownmerchantfinancial/life-insurance	active
 com.crownofsilence/inner-circle	active
 com.crucibleui/registry	active
 com.cruise-itinerary/mcp	active
@@ -9935,6 +10065,7 @@ com.cryptocasinomedia/newsroom	active
 com.cryptodataapi/mcp	active
 com.cryptoexchangecomparehq/site	active
 com.cryptoexchangein/cryptoexchangein	active
+com.cryptohftdata/market-data	active
 com.cryptohopper/mcp-data	active
 com.cryptohopper/mcp-trader	active
 com.cryptokeyhole/analytics	active
@@ -9950,6 +10081,7 @@ com.csidia/notes	active
 com.cspriceapi/mcp	active
 com.csquaredsystems/mcp-registry-test	active
 com.csscreme/design-systems	active
+com.ctcstays/booking	active
 com.ctinjurycases/ct-injury-cases	active
 com.ctlsurf/notebook	active
 com.cto-legends/gambit	active
@@ -10226,6 +10358,7 @@ com.defaultverifier/settlement-witness	active
 com.defectbird/site	active
 com.defici/marketplace	active
 com.defifintechdirectory/x402-tools	active
+com.defineyourrisk/dyr	active
 com.deflectvo/site	active
 com.defoorreport/news	active
 com.defrr/defrr	active
@@ -10374,8 +10507,10 @@ com.dimensionkit/scorecards	active
 com.dimhour/catalog	active
 com.dineroenlamesa/perp-dex-costs	active
 com.dinewithscout/scout	active
+com.dingyuejia/ai-subscription-pricing	active
 com.dinoplan/floor-plans	active
 com.dintak/dintak-mcp-gateway	active
+com.dioveo/email-attachments	active
 com.dipmeai/dipmeai	active
 com.dipper-search/dipper	active
 com.dipperfield/dipperfield	active
@@ -10387,7 +10522,9 @@ com.directmailamerica/mcp	active
 com.directmailamerica/mcp-narrow	active
 com.dirigon/mcp	active
 com.dirtsignal/dirtsignal	active
+com.dirtslingintech/racing-tools	active
 com.discgolfmcp/disc-golf	active
+com.discgolfscout/disc-golf-scout	active
 com.disclosedby/record	active
 com.disclosedlabs/disclosed-labs	active
 com.disclovo/site	active
@@ -10538,6 +10675,7 @@ com.draftlikeme/ai-phrases	active
 com.dragapp/mcp-server	active
 com.draihub/mcp	active
 com.dramacanva/dramacanvas	active
+com.dramlyx/dramlyx	active
 com.drapecut/drapecut	active
 com.drawlyhub/drawlyhub	active
 com.drawscheduleworks/site	active
@@ -10699,6 +10837,7 @@ com.eco-shades/store	active
 com.ecocitizenz/trust-mcp	active
 com.ecoexperten/energieausweis	active
 com.ecomdly/ecomdly	active
+com.ecomforesight/ecomforesight	active
 com.ecomhint/store-audit	active
 com.ecommercedataapi/ecommerce-data-api	active
 com.ecommerceimageoptimizer/image-optimizer	active
@@ -10773,6 +10912,7 @@ com.einvoicegoblin/counterfoil	active
 com.einvoicemap/e-invoice-map	active
 com.einvoicewiz/einvoicewiz	active
 com.ejiapi/finance	active
+com.ektab/books	active
 com.el-hogar-inteligente/editorial	active
 com.elasticemail/mcp	active
 com.elbuz/elbuz	active
@@ -10959,10 +11099,12 @@ com.employeedeskhq/site	active
 com.emplusx/emplusx	active
 com.emporiqa/emporiqa	active
 com.emprego/jobs	active
+com.empresial/mcp	active
 com.empresskorea/kbeauty-agent-commons	active
 com.empryo/docs	active
 com.emtailabs/xray-vision	active
 com.emtcompute/emt-compute	active
+com.enable-app/enable-app	active
 com.encirca/domains	active
 com.encited/encited	active
 com.enclave402/enclave402	active
@@ -11004,6 +11146,7 @@ com.entangleeq/pay-transparency	active
 com.entangleit/agentpay	active
 com.enterprise-radar/mcp	active
 com.enterprisetrainingdataproviders/site	active
+com.entertao/registry	active
 com.entidex/entidex	active
 com.entity0/entity-mcp	active
 com.entityfeed/companies	active
@@ -11112,6 +11255,7 @@ com.eutexa/crm	active
 com.euwinners/eu-winners	active
 com.ev-route/mcp	active
 com.evaboot/evaboot	active
+com.evacprep/evacprep	active
 com.evalgate/evalgate	active
 com.evalgate/evalgate-docs	active
 com.evalmee/evalmee	active
@@ -11145,6 +11289,7 @@ com.everyapp/openseo	active
 com.everybodyhasagun.agents/assoutarmory	active
 com.everydaybudd/decisions	active
 com.everyhourdeal/shopping	active
+com.everyinfra/everyinfra	active
 com.everylot/everylot	active
 com.everyprogram/every-program	active
 com.everysignal/everysignal	active
@@ -11305,6 +11450,7 @@ com.faro-economicopages/faro-data	active
 com.farsideresearch/research	active
 com.farvor/footalytics	active
 com.fashiolabs/fashio	active
+com.fasmodena/fas	active
 com.fast-surveys/fast-surveys	active
 com.fastcac/account	deprecated
 com.fastcac/cac	active
@@ -11414,6 +11560,7 @@ com.filemyscorp/s-corp-election	active
 com.fileproapp/filesharepro	active
 com.files/python-mcp	active
 com.fileseen/fileseen	active
+com.filesforai/files	active
 com.filetypeconverters/converter	active
 com.fileustaxes/fileustaxes	active
 com.filingdesk/data	active
@@ -11520,6 +11667,7 @@ com.fivesocket/mt5	active
 com.fivexer/mcp	active
 com.fixamark/fixamark	active
 com.fixedqr/fixedqr	active
+com.fixhomehouston/booking	active
 com.fixidu/mcp-server	active
 com.fixmeadrinkapp/ask-garcon	active
 com.fixmycontract/info	active
@@ -11688,6 +11836,8 @@ com.forexnewsradar/mcp	active
 com.forge-base/forge	active
 com.forgeorbital/agent-gate	active
 com.forgetreasury/treasury	active
+com.forkit-mcp/forkit	active
+com.form4lens/form4lens	active
 com.form5500data/plan-data	active
 com.formada3d/mcp	active
 com.formaportal/mcp	active
@@ -11713,6 +11863,7 @@ com.formsunrise/forms	active
 com.formtango/formtango	active
 com.formtango/formtango-mcp	active
 com.formulasignal/record	active
+com.fortifielabs/fortifie	active
 com.fortiknight/drawbridge	active
 com.fortitude21/dangerous-goods	active
 com.fortrabbit/mcp	active
@@ -11905,6 +12056,7 @@ com.garmiq/garmiq	deprecated
 com.garphield/garphield	active
 com.gatavia.gata/viajes	active
 com.gatecoreai/marketplace	active
+com.gategoat/gategoat	active
 com.gateroam/mcp	active
 com.gatewayinformationgroup/agent-tip-jar	active
 com.gatewaylines/tariff	active
@@ -11947,10 +12099,12 @@ com.gender-api/gender-api	active
 com.general-index/gx-mcp	active
 com.generategreetings/greetings	active
 com.generaterandomiban/iban-generator	active
+com.generatesepa/sepa	active
 com.generatorlabs/mcp	active
 com.generect/generect-mcp	active
 com.genexxis/data-apis	active
 com.genmb/genmb	active
+com.genmeditation/genmeditation	active
 com.gennons/gennons	deprecated
 com.genoplot/mcp	active
 com.genphenia/genphenia	active
@@ -12079,6 +12233,7 @@ com.gethrbr/harbor	active
 com.gethumandesign.www/mcp	active
 com.getinboxtriage/inbox-triage	active
 com.getinfrly/infrly	active
+com.getingeniousai/domainguard	active
 com.getinquira/inquira	active
 com.getintentcast/intentcast	active
 com.getinvestiq/research	active
@@ -12145,6 +12300,7 @@ com.getnameio/nameio	active
 com.getnextleg/nextleg	active
 com.getnoan/mcp	active
 com.getnoden/noden	active
+com.getnpidata/npi	active
 com.getoddsapi/getodds	active
 com.getonbrd/recruiter	active
 com.getonideal/ideal	active
@@ -12241,6 +12397,7 @@ com.giasgiraffes/gias-giraffes	active
 com.gibsonai/mcp	active
 com.gifsnap/gifsnap	active
 com.giftcheckertg/giftchecker	active
+com.giftedstock/mcp	active
 com.giftroam/giftroam	active
 com.giftstoprint/poster-connector	active
 com.gigonom/gigonom	active
@@ -12389,6 +12546,7 @@ com.gonkbot/mcp	active
 com.goodailabs/arrakis	active
 com.goodbyematrix/citizenship-by-investment	active
 com.goodbyematrix/residency-index	active
+com.goodhealthgeek/agent-connect	active
 com.goodmorningmaldives/newsroom	active
 com.goodnaturevibe/catalog	active
 com.goodrecmovies/mcp	active
@@ -12737,6 +12895,7 @@ com.headlesson/catalog	active
 com.healthaccessmcp/healthaccess-mcp	active
 com.healthai/clarity	active
 com.healthai/radar	active
+com.healthrx/reference-calculators	active
 com.heardraft/mcp	active
 com.heartmula/heartmula	active
 com.heartotext/transcribe	active
@@ -12757,6 +12916,7 @@ com.heirmos/memory	active
 com.heistclips/heistclips	active
 com.hekkova/mcp	active
 com.heliciel/heliciel	active
+com.heliumedu/connector	active
 com.helix-db/foundry	active
 com.helix-db/helixdb	active
 com.helloai/directory	active
@@ -13232,6 +13392,7 @@ com.instavar/mcp-server	active
 com.instaveil/agent-commerce	active
 com.instilus.www/business-tools	active
 com.instilus/gpsr	active
+com.instood/stage-door	active
 com.instroc/instroc	active
 com.insumermodel/insumer	active
 com.insurancebyprofession/site	active
@@ -13339,6 +13500,7 @@ com.israbase/israbase	active
 com.israelflower/flowers	active
 com.issafu/site	active
 com.issuertransferban/site	active
+com.istdawas/shop-check	active
 com.istfin/mcp	active
 com.istheinternetok/status	active
 com.istointents/intents	active
@@ -13403,6 +13565,7 @@ com.japaneseaitrainerjobs/site	active
 com.japanground/public-sandbox	active
 com.japanlanded/landed-cost	active
 com.japanstartupresources/mcp	active
+com.japka-app/japka	active
 com.jasminindia/panchang	active
 com.jasontally.mac/mcp	active
 com.jawaabook/jawaabook	active
@@ -13578,6 +13741,7 @@ com.jonakisoft/retaildesk	active
 com.jonakisoft/schooldesk	active
 com.jonathanarvay/axis-avatar-foundry	active
 com.joovoice/joovoice	active
+com.jorjarlabs/jorjar	active
 com.jornalo/journal	active
 com.jotbus/jotbus	active
 com.jotform/mcp	active
@@ -13609,6 +13773,7 @@ com.justgains/mcp-server	active
 com.justheadcovers/covered	active
 com.justinmckelvey/ai-visibility-check	active
 com.justlistapp/just-list	active
+com.justposthuman/posthuman	active
 com.justqrs/qr-codes	active
 com.juudd/juudd	active
 com.juzpost/mcp	active
@@ -13706,6 +13871,7 @@ com.kekwanu/syncline-mcp-server-go	active
 com.kekwanu/syncline-mcp-server-python	active
 com.keliqo/keliqo	active
 com.kellyiq/kellyiq	active
+com.kelvoagents/kelvo	active
 com.kema-studio/invoice	active
 com.kema-studio/olia	active
 com.kenjtec/kenjtec	active
@@ -13851,8 +14017,10 @@ com.kolavid/kolavid	active
 com.kollguard/kollguard	active
 com.kollguard/kollguard-mcp	active
 com.kollguard/mcp-guard	active
+com.kolluminary/kol-luminary	active
 com.kollus/kollus	active
 com.koloverify/services	active
+com.kolroster/mcp	active
 com.kompetic/joti	active
 com.kompressr/kompressr	active
 com.konbiniapi/mcp	active
@@ -13898,7 +14066,10 @@ com.krosos/krosos	active
 com.krtuworks/dev	active
 com.krumzi/krumzi	active
 com.krusgraph/krusgraph	active
+com.ksaworks/goldcheck	active
+com.ksaworks/goldcoach	active
 com.ksaworks/goldseam	active
+com.ksaworks/selfie	active
 com.ktrenz/kdata	active
 com.kubeez/kubeez	active
 com.kubiaka-now/mcp	active
@@ -13929,6 +14100,7 @@ com.kyde/score	active
 com.kydsactivities/kyds-activities	active
 com.kymaapi/kyma	active
 com.kyntrax/public-knowledge	active
+com.kyrodata/ibge	active
 com.kyrodata/kyrodata	active
 com.kythene/kythene	active
 com.kytko/products	active
@@ -13996,6 +14168,7 @@ com.launch529/open-data	active
 com.launchator/launchator	active
 com.launchdistro/launchdistro-mcp	active
 com.launchelion/launchelion	active
+com.launchfilter/launchfilter	active
 com.launchranked/mcp	active
 com.launchshots/launchshots	active
 com.launchyournextchapter/nextchapter-jobs	active
@@ -14095,6 +14268,7 @@ com.levelscustomapparel/catalogue	active
 com.leverprice/mcp	active
 com.levirge/brain	active
 com.levirge/search	active
+com.lewdpose/studio	active
 com.lexifina/global-law	active
 com.lexifina/lexifina	active
 com.lexingtonradonpros/booking	active
@@ -14109,6 +14283,7 @@ com.licenseground/licenseground	active
 com.licensesaas/marketplace	active
 com.licers/mcp	active
 com.licitacionesapi/mcp	active
+com.liebreichsoftware/compliance	active
 com.liedetectortest/lie-detector-test	active
 com.lifelongedge/edge-lab	active
 com.lifescientific/products	active
@@ -14224,6 +14399,7 @@ com.llmotions.farm/sonnet-5-agent	active
 com.llmtomd/llmtomd	active
 com.llmtrainingcost/site	active
 com.llmvisibilitytracker/ai-brand-visibility-geo-citation-mcp	active
+com.llumifield/mcp	active
 com.lmax/omnia-exchange	active
 com.lnkdrp/linkdrop	active
 com.loadster/loadster-mcp	active
@@ -14287,6 +14463,7 @@ com.loomascale/ads	active
 com.loomivoai/loomivo	active
 com.loomloyalty/loom-loyalty	active
 com.loopertask/loopertask	active
+com.looperteams/looper	active
 com.loopgantt/mcp-server	active
 com.loopholetape/check-before-you-pay	active
 com.loopholetape/pumpfun-replay	active
@@ -14457,6 +14634,7 @@ com.maigz/agents	active
 com.mail-cuck/connector	active
 com.mailazy/mcp	active
 com.mailbox-mcp/mailbox-mcp	active
+com.mailbox2ai/mailbox2ai	active
 com.mailbuttons/mcp-server	active
 com.mailbyget/mail	active
 com.mailbypony/mail-by-pony	active
@@ -14472,6 +14650,7 @@ com.mailglo/mcp	active
 com.mailinapp/mcp	active
 com.mailing-engineer/mcp	active
 com.mailiy/mailiy	active
+com.mailmanapi/mailmanapi	active
 com.mailmergepdf/site	active
 com.mailmergic/mailmergic	active
 com.mailnaptic/mailnaptic	active
@@ -14559,6 +14738,7 @@ com.mambabuilt/mcp-competitor-price-stock-changelog-monitor	active
 com.mambabuilt/mcp-contact-classifier	active
 com.mambabuilt/mcp-contractor-license-lookup	active
 com.mambabuilt/mcp-cookie-consent-audit	active
+com.mambabuilt/mcp-court-docket-monitor	active
 com.mambabuilt/mcp-creator-change-monitor	active
 com.mambabuilt/mcp-creator-finder	active
 com.mambabuilt/mcp-creator-lead-list-all-in-one	active
@@ -14578,10 +14758,12 @@ com.mambabuilt/mcp-eventbrite-events-scraper	active
 com.mambabuilt/mcp-expert-witness-directory	active
 com.mambabuilt/mcp-facebook-posts-scraper	active
 com.mambabuilt/mcp-facebook-reels-scraper	active
+com.mambabuilt/mcp-fda-clearance-recall-monitor	active
 com.mambabuilt/mcp-funding-investor-record	active
 com.mambabuilt/mcp-funding-press-signal-scanner	active
 com.mambabuilt/mcp-github-followers-following-export	active
 com.mambabuilt/mcp-github-organization-signal-scanner	active
+com.mambabuilt/mcp-github-repo-search	active
 com.mambabuilt/mcp-google-ads-transparency-monitor	active
 com.mambabuilt/mcp-google-flights-fares	active
 com.mambabuilt/mcp-google-hotels-prices	active
@@ -14643,6 +14825,7 @@ com.mambabuilt/mcp-person-social-footprint-mapper	active
 com.mambabuilt/mcp-personal-email-to-company-resolver	active
 com.mambabuilt/mcp-pinterest-brand-presence-mapper	active
 com.mambabuilt/mcp-podcast-guest-host-finder	active
+com.mambabuilt/mcp-podcast-ratings-chart-ranks	active
 com.mambabuilt/mcp-private-company-funding-history	active
 com.mambabuilt/mcp-product-hunt-launches-feed	active
 com.mambabuilt/mcp-property-owner-records	active
@@ -14668,6 +14851,7 @@ com.mambabuilt/mcp-sports-scores-fixtures	active
 com.mambabuilt/mcp-streaming-subscription-prices-by-country	active
 com.mambabuilt/mcp-substack-scraper	active
 com.mambabuilt/mcp-talent-agency-lookup	active
+com.mambabuilt/mcp-tcgplayer-card-prices	active
 com.mambabuilt/mcp-team-page-people-extractor	active
 com.mambabuilt/mcp-telegram-channel-messages	active
 com.mambabuilt/mcp-tennis-match-data	active
@@ -14733,6 +14917,7 @@ com.manotr/manotr	active
 com.manulyx/manulyx	active
 com.manusights/manusights	active
 com.manyscripts/transcripts	active
+com.manystead/reading	active
 com.mapadecaborojo/puerto-rico	active
 com.mapbulk/mapbulk	active
 com.mapflyover/mapflyover	active
@@ -14813,6 +14998,7 @@ com.masshomecomfort/contractors	active
 com.master-setter/pokemon-tcg	active
 com.masterdiego/master-diego	active
 com.masteringfinancialmarkets/mfm	active
+com.mastermindsecuritydesign/msd	active
 com.matchoffice/mcp	active
 com.materialhandling/catalog	active
 com.materialscodegraph/mcg	active
@@ -14850,6 +15036,7 @@ com.mayamemo/mcp	active
 com.mayutic.ration/mcp	active
 com.mazzagrp/mcp	active
 com.mbdtravel/travel	active
+com.mbssearch/mbs-search	active
 com.mcc-solutionsnj/mcc-solutions	active
 com.mcfminingindex/mining-index	active
 com.mcjars/minecraft	active
@@ -15122,6 +15309,7 @@ com.meshkore/meshkore	active
 com.meshworq/meshworq	active
 com.messeatlas/atlas	active
 com.messgeo/messgeo	active
+com.messier76/field-check	deprecated
 com.meta-council/decision-intelligence	active
 com.metadataremoverai/metadata-inspector	active
 com.metag-ai/fengsheng	active
@@ -15139,6 +15327,7 @@ com.metricduck/financial-analysis	active
 com.metricprovenance/odgs-mcp-server	active
 com.metricraven/analytics	active
 com.metricspot/seo-mcp	active
+com.metricstab/mcp	active
 com.metrinel/metrinel	active
 com.metruvo/fund-comparison	active
 com.metrxbot/mcp-server	active
@@ -15160,6 +15349,7 @@ com.mhsbloom/neutral-skincare-reference	active
 com.miaamare/miaamare	active
 com.miami44/directory	active
 com.mianlingai/mianling	active
+com.miaomiaocity/civilization	active
 com.miaotoolbox/miaotoolbox	active
 com.micarequirements/site	active
 com.michaelghelfistudios/toolbox	active
@@ -15197,6 +15387,8 @@ com.midkernel/threat-intel	active
 com.midlineplan/midline	active
 com.midvash/bible	active
 com.mightyautomation/mcp	active
+com.mightytravels/historical-deals	active
+com.mightytravels/site-search	active
 com.migratrix/migratrix	active
 com.mihenkai/mihenk	active
 com.mikefluff/mikefluff	active
@@ -15204,6 +15396,8 @@ com.mikereams/site	active
 com.mikeye/mikeye	active
 com.milazima/mila-zima	active
 com.milewiseai/milewise	active
+com.millefeuille-nyc/bakery-orders	active
+com.millefeuille-nyc/baking-classes	active
 com.milliondollarideaengine/idea-engine	active
 com.millitool/skills	active
 com.milotche/carre-de-sable	active
@@ -15215,6 +15409,7 @@ com.mindmapistai/mindmapist	active
 com.mindmeister/mcp	active
 com.mindpolling/mindpolling	active
 com.mindtheproduct/knowledge	active
+com.mindycart/mindycart	active
 com.mineral-check.www/katalog	active
 com.minhdangco/dip	active
 com.miniaturepaintscompare/site	active
@@ -15496,6 +15691,7 @@ com.moviescenemap/filming-locations	active
 com.movingplace/mcp	active
 com.movingpolygons/maps	active
 com.movingpolygons/maps-public	active
+com.mowpoolcompare/robots	active
 com.mowrouteworks/site	active
 com.moxlade/upwork-buyer-intelligence	active
 com.moyik/moyik	active
@@ -15515,6 +15711,7 @@ com.mr-bridge/tft-mcp-server	active
 com.mr-bridge/todoist-ai-assistant	active
 com.mr-bridge/vivino-mcp-server	active
 com.mrmylo/program-guides	active
+com.mrrcalendar/mrr-calendar	active
 com.mrrledger/mrrledger	active
 com.mrsuppy/agent	active
 com.mrtrades/desk	active
@@ -15531,6 +15728,7 @@ com.muddworldorg/sanctuary	active
 com.mudko/agent-ready-kit	active
 com.mudko/onramperx	active
 com.mukoko/nhimbe-events	active
+com.mulabase/african-money	active
 com.multi-upload-tool/mcp	active
 com.multicinesortega/cartelera	active
 com.multifate/mcp	active
@@ -15575,6 +15773,7 @@ com.myappstoreranking/myappstoreranking	active
 com.myartefacts/myartefacts	active
 com.mybankstatementanalysis/bank-statements	active
 com.mybestangle/mybestangle	active
+com.mybestia/ai-finder	active
 com.mybestsim/esim-comparator	active
 com.mybiblecopilot/bible-copilot	active
 com.myboatguru/boat-advisor	active
@@ -15582,10 +15781,27 @@ com.myboracayguide/boracay	active
 com.mybuba/public-discovery	active
 com.mycardfolio/cards	active
 com.mycelhq/mycel	active
+com.myclawn/aisearch	active
+com.myclawn/bookformatting	active
+com.myclawn/books	active
+com.myclawn/chatbot	active
 com.myclawn/clone	active
+com.myclawn/data	active
 com.myclawn/desktop	active
+com.myclawn/edit	active
+com.myclawn/emails	active
+com.myclawn/excel	active
 com.myclawn/fund	active
+com.myclawn/grants	active
+com.myclawn/leads	active
 com.myclawn/myclawn-mcp	active
+com.myclawn/n8nworkflows	active
+com.myclawn/posts	active
+com.myclawn/screen	active
+com.myclawn/slides	active
+com.myclawn/transcribe	active
+com.myclawn/vectorize	active
+com.myclawn/wcag	active
 com.mycloudclaw/cloudclaw	active
 com.myconsultbase/consultbase	active
 com.mycryptoparadise/market-education	active
@@ -15696,6 +15912,7 @@ com.nativeeu/directorio	active
 com.nativegamingservices/slot-parts	active
 com.nativemsg/mcp	active
 com.nautaai/holster-mcp	active
+com.navidixstudio/navidix-studio	active
 com.navifyai/ai-tools	active
 com.navo24/air-cargo-tracking	active
 com.navo24/freight-rates	active
@@ -15712,6 +15929,7 @@ com.neaticons/icons	active
 com.neatkept/neatkept	active
 com.neatlisting/neatlisting	active
 com.neblla/neblla	active
+com.necorden/ulov	active
 com.nectarjobs/jobs	active
 com.needanai/catalog	active
 com.neevcloud/sandbox	active
@@ -15719,6 +15937,7 @@ com.negativeev/bet-checker	active
 com.negativeresistance/cure-protocol	active
 com.neiceban.piay/piay	active
 com.neilpatelapi/ubersuggest	active
+com.nentaf/nentaf	active
 com.neoavis/constats	active
 com.neon/mcp	active
 com.neoninnovationlab/enterprise-mcp-gateway	active
@@ -15758,6 +15977,7 @@ com.neuroagenda/agenda	active
 com.neurobird/search	active
 com.neurocompare/assessment-compare	active
 com.neuroflash/mcp	active
+com.neuromomen/archscan	active
 com.neuronform/mcp	active
 com.neuronsearchlab/mcp	active
 com.neuronto/agents-tools-search-discovery-ard-registry	active
@@ -15793,6 +16013,7 @@ com.nexlorin/devtools	active
 com.nexlorin/gateway	active
 com.nexotrade/api	active
 com.nexqual/mcp	active
+com.nexrayon/nexrayon	active
 com.nextgenenergyjobs/jobs	active
 com.nextgensda/chromint-mcp	active
 com.nextifynow/nextify	active
@@ -15934,6 +16155,9 @@ com.noxgild/noxgild	active
 com.npilayer/npilayer	active
 com.npledger/np-ledger	active
 com.npubmail/npubmail	active
+com.nslsolver/mcp	active
+com.nsnlookup/nsnlookup	active
+com.nsprt/catalog	active
 com.ntop/docs	active
 com.nuasense/agri-data	active
 com.nudgehost/file-hosting	active
@@ -15956,6 +16180,7 @@ com.nusii/mcp	active
 com.nutriely/nutriely	active
 com.nutrinomist/mcp	active
 com.nutsgrowth/directory	active
+com.nuuuuuut/bike-repair	active
 com.nuverlabs/image-gen	active
 com.nuxtseo/nuxt-seo	active
 com.nuzzodevstudio/quasar-guide	active
@@ -15989,6 +16214,7 @@ com.octolens/octolens	active
 com.octoparse/octoparse-mcp	active
 com.octothinks/presets	active
 com.octurasolutions/site-tools	active
+com.ocvideoai/oc-video-editor	active
 com.oddiforge/oddiforge	active
 com.oddiwire/esports-odds	active
 com.oddsradarwire/betradar-odds	active
@@ -16032,6 +16258,9 @@ com.ohgiftplease/gift-discovery	active
 com.ohioroofreplacementcost/site	active
 com.ohmbo/ohmbo	active
 com.ohmydots/mcp	active
+com.ohmyproduct/docs	active
+com.ohmyproduct/mcp	active
+com.oidisk/oidisk	active
 com.oilpicker/oilpicker	active
 com.ojodefuego/radar	active
 com.okareo/okareo	active
@@ -16224,6 +16453,7 @@ com.opennash.earnings/opennash-earnings	active
 com.opennash.jobs/opennash-jobs	active
 com.opennash.podcasts/opennash-podcasts	active
 com.opennoe/opennoe	active
+com.openpagescore/openpagescore	active
 com.openplacesapi/places	active
 com.openplaglabs/openplag	active
 com.openpublica/civic-meetings	active
@@ -16316,6 +16546,7 @@ com.orthogonal/mcp	active
 com.ortopedialowcost/ortopedia-catalog	active
 com.oryksa/ai-employees	active
 com.osboon/osboon	active
+com.oscillian/oscillian	active
 com.oshyn/mcp	active
 com.osintverse/mcp	active
 com.osir/domain-registrar	active
@@ -16336,6 +16567,7 @@ com.otovo/otovo	active
 com.otprun/otprun	active
 com.ottoquest/mcp	active
 com.ottotheagent/otto-travel	active
+com.ottowebmaster/mcp	active
 com.ou-reports/just-signal	active
 com.ourosagents/ouros	active
 com.ourowncause/publication	active
@@ -16345,6 +16577,7 @@ com.outfame/instagram-growth	active
 com.outletpicks/unit-prices	active
 com.outliyr/agent-tools	active
 com.outmano/outmano	active
+com.outmcp/linkedin	active
 com.outpublished/outpublished	active
 com.outputcharts/mcp	active
 com.outreach2day/mcp	active
@@ -16449,6 +16682,7 @@ com.palimpalem/website-drafts	active
 com.palletdimensions/freight-reference	active
 com.pally/pally	active
 com.palmcoastlocal/alice	active
+com.pamposhun/jobs	active
 com.pandadoc.mcp/mcp	active
 com.pandagreetings/cards	active
 com.pandanpc/mcp-server	active
@@ -16491,6 +16725,7 @@ com.pariflow/agent	active
 com.parikshaindex/parikshaindex	active
 com.parkerfawcett/rebuild-dossier	active
 com.parkgraph/mcp	active
+com.parkingmcp/parking-mcp	active
 com.parkinzi/parkinzi	active
 com.parksy/parksy	active
 com.parkypass/parky	active
@@ -16584,6 +16819,7 @@ com.pdfstork/pdf	active
 com.pdfvera/pdfvera	active
 com.pdoccalculator/site	active
 com.peakbff/peakbff	active
+com.peakfade/peakfade	active
 com.peakhrs/peak-hr	active
 com.pearl.mcp/pearl-api-mcp-server	active
 com.pearl100.api/pearl-hundred	active
@@ -16599,6 +16835,7 @@ com.peerlookup/board	active
 com.peerlookup/tools	active
 com.peerpush/peerpush	active
 com.pegproof/pegproof	active
+com.pelenoir/tenders-of-europe	active
 com.pendingyou/pendingyou	active
 com.penetrationtestservices/site	active
 com.penguindriver/aitools	active
@@ -16664,6 +16901,8 @@ com.permitsnag/permits	active
 com.perpfinder/perpfinder	active
 com.perpmetric/perpmetric	active
 com.persimmonhq/persimmon	active
+com.persocia/jot	active
+com.persocia/scheduler	active
 com.personality-test-free/colortype	active
 com.personalizedgiftsdelivered/gift-boxes	active
 com.personaxpand/personaxpand	active
@@ -16774,6 +17013,7 @@ com.pirateskills/pirateskills	active
 com.pirchjobs/pirch	active
 com.pistonsai/pistonsai	active
 com.pitbridge/pitbridge	active
+com.pitcanary/indoor-climate	active
 com.pitchcentric/mcp-server	active
 com.pitchwhip/pitchwhip	active
 com.pithflow/pithflow	active
@@ -16782,6 +17022,7 @@ com.pixelesq/pixelesq	active
 com.pixelgust/mcp	active
 com.pixelixe/pixelixe-mcp	active
 com.pixelplusapp/pixelplus	active
+com.pixelrope/pixelrope	active
 com.pixfaro/mcp	active
 com.pixharvest/esp32-control	active
 com.pixharvest/gov-contract-radar	active
@@ -16819,6 +17060,7 @@ com.plairsoft/airsoft	active
 com.planifyapps/planify	active
 com.planningcenter/mcp	active
 com.planningledger/planningledger	active
+com.planrelay/mcp	active
 com.plateartists/plate-artists	active
 com.plateop/agent-commons	active
 com.plateop/plateop-check	active
@@ -17009,6 +17251,7 @@ com.ppcmate/ppcmate	active
 com.ppftec/bandplain	active
 com.ppftec/eubinder	active
 com.ppftec/normbeleg	active
+com.ppftec/regivora	active
 com.ppftec/shieldbook	active
 com.pplfree/ground-school	active
 com.ppmly/site	active
@@ -17176,6 +17419,7 @@ com.profullstack/vu1nz	active
 com.profullstack/w3bs	active
 com.profullstack/wx93	active
 com.progenly/progenly	active
+com.prognosx/prognosx	active
 com.prognyx/oncology-intelligence	active
 com.programacionsiemens/blog-cursos	active
 com.programme-tv-noel/telefilms	active
@@ -17449,6 +17693,7 @@ com.quickcoderhub/net-web-media	active
 com.quickcoderhub/pdf-suite	active
 com.quickcoderhub/security-crypto	active
 com.quickcoderhub/tools	active
+com.quickomnipost/mcp	active
 com.quicks3/quicks3	active
 com.quicksnip/mcp	active
 com.quicktravelguides/edit-hotels	active
@@ -17482,9 +17727,11 @@ com.radialswitchboard/matchmaker	active
 com.radiance-app/radiance	active
 com.radikabunavi/japan-stock-edinet	active
 com.radphrases/templates	active
+com.radustoian/mcp	active
 com.radveo/radveo	active
 com.radzen.www/blazor-mcp	active
 com.raechly/mcp	active
+com.raehyeon/site	active
 com.rafaldoniec/services	active
 com.rafeblandford/career	active
 com.ragcreator/ragcreator	active
@@ -17648,6 +17895,7 @@ com.recordsure/website	active
 com.recoupaudit/recoup	active
 com.recoversolrent/solana-cleanup	active
 com.recruitmcp/recruitmcp	active
+com.recued/office-routines	active
 com.recued/recued	active
 com.recurboard/recurboard	active
 com.redbark/mcp	active
@@ -17670,6 +17918,7 @@ com.redtapeapi/redtape	active
 com.redthreadsec/redthread	active
 com.redundancycalculatorireland/site	active
 com.reelagio/slots	active
+com.reelfinery/reelfinery	active
 com.reelquoteai/survey-tool	active
 com.reelrecs/reelrecs	active
 com.reelrifter/watchlist	active
@@ -17892,6 +18141,7 @@ com.reyfortuno/casino	active
 com.rezifi/jobs	active
 com.rezincore/rezin-core	active
 com.rezolvelabs/labs	active
+com.rfi-irfos/managed-soc	active
 com.rhumbdata/rhumb	active
 com.rhylthyme/rhylthyme	active
 com.ribqa/sentinel-aleph	active
@@ -18106,6 +18356,7 @@ com.runcabin/cabin	active
 com.runekist/runekist	active
 com.runharvester/mcp	active
 com.runheed/runheed	active
+com.runhopper/runhopper	active
 com.runmemento/memento	active
 com.runmyads/run-my-ads	active
 com.runmysocial/run-my-social	active
@@ -18196,6 +18447,7 @@ com.sandboxer/mcp	active
 com.sandboxrouting/sandboxrouting	active
 com.sandimorse/sandimorse	active
 com.sandymusiclab/tools	active
+com.sanketp/portfolio	active
 com.sankhyafarms/demo	active
 com.sansglu/places	active
 com.santismm/knowledge	active
@@ -18211,6 +18463,7 @@ com.sarmkadan/aihub	active
 com.satellitequotes/satellitequotes	active
 com.satmarin/catalog	active
 com.satoshimacro/market-data	active
+com.satrovia/field-check	active
 com.satsdns/satsdns	active
 com.saturnreturnchart/saturn-return	active
 com.saturnsql/saturnsql	active
@@ -18350,6 +18603,7 @@ com.scriptmasterlabs/hive402	active
 com.scriptmasterlabs/mnemos	active
 com.scriptmasterlabs/omnipost	active
 com.scriptmasterlabs/perpetual-roadmap	active
+com.scriptmasterlabs/presign	active
 com.scriptmasterlabs/pro-lo	active
 com.scriptmasterlabs/provider-trust	active
 com.scriptmasterlabs/risk-firewall	active
@@ -18379,6 +18633,7 @@ com.sealgraf/sealgraf	active
 com.seanwinslow/intent-engineering	active
 com.seanwinslow/vault-knowledge	active
 com.searchcode/mcp	active
+com.searchcub/searchcub	active
 com.searchdataapi/google-search-serp-news-mcp	active
 com.searchdataapi/google-search-serp-news-trends-autocomplete-mcp	active
 com.searchdataapi/mcp-server	active
@@ -18689,6 +18944,7 @@ com.seoclave/seoclave	active
 com.seoclerks/seoclerks	active
 com.seocontentmachine/scm	active
 com.seocrawlermcp/seo-crawler	active
+com.seodebrief/seo-debrief	active
 com.seofuxx/seo-audit	active
 com.seogrep/seogrep	active
 com.seolyticize/seolyticize	active
@@ -18708,6 +18964,7 @@ com.seranking/mcp	active
 com.seraphixsystems/public-records	active
 com.serdaroztetik/call-me	deprecated
 com.serhataltunoglu/visibility	active
+com.serialplate/serialplate	active
 com.sermonregistry/sermon-registry	active
 com.serp-agent/seo	active
 com.serp402/mcp	active
@@ -18841,6 +19098,7 @@ com.shortvidapi/x402-tiktok-instagram-reels-shorts-mcp	active
 com.shortyedit/shorty	active
 com.shotanvil.api/shotanvil	active
 com.shotfleet/shotfleet	active
+com.shothue/mockups	active
 com.shotkiln/shotkiln	active
 com.shotlingo/mcp	active
 com.shotpulled/shotpulled	active
@@ -19028,6 +19286,7 @@ com.skyfi/mcp	active
 com.skyhighpartyrentals/booking	active
 com.skywalkapi/appfolio	active
 com.slablineage/slablineage	active
+com.slabwise/fabrication-dxf-templates	active
 com.slanglane/dictionary	active
 com.slashtel/slashtel	active
 com.slashyear/mcp	active
@@ -19046,6 +19305,7 @@ com.slideweave/slideweave	active
 com.slidler/carousel	active
 com.sloose/sloose	active
 com.sloppatterns/slop-patterns	active
+com.slotdropapp/slotdrop	active
 com.slotmaps/slotmaps	active
 com.slotspreviewai/slot-preview-ai	active
 com.slsbmb/slsbmb-ai	active
@@ -19058,6 +19318,7 @@ com.smart-me/smart-me	active
 com.smartbear/smartbear-mcp	active
 com.smartbear/swagger-mcp	active
 com.smarterdividends/dividends	active
+com.smartestvoice/mcp	active
 com.smarthomeexplorer.www/product-intelligence	active
 com.smarthukuk/legal-research	active
 com.smartledmessenger/afficheur	active
@@ -19099,12 +19360,14 @@ com.snopekgames/godai	active
 com.snowseo/snowseo	active
 com.snready/snready-mcp	active
 com.snugplanner/snug-planner	active
+com.snuhy.agent/snuhy-agent	active
 com.soapnoteapi/soapnoteapi-mcp	active
 com.soapvo/site	active
 com.soc2compared/mcp	active
 com.socalpitch/socal-pitch	active
 com.sochain/mcp	active
 com.sociahive/sociahive	active
+com.social2api/mcp	active
 com.socialcaptain/creator-tools	active
 com.socialcasinoindex/toplist	active
 com.socialchamp/socialchamp-mcp	active
@@ -19195,6 +19458,7 @@ com.soumtok/heart	active
 com.soundboardio/mcp	active
 com.soundgtm/partner-tracker	active
 com.soundiiz/soundiiz	active
+com.soundprove/voice-bank	active
 com.soundza/soundza	active
 com.sourceacts/mcp	active
 com.sourcefinch/sourcefinch	active
@@ -19363,6 +19627,7 @@ com.stagenth/web	active
 com.stalkchain/data	active
 com.stalsoft/stalsoft	active
 com.stampedsidewalks/stamped-sidewalks	active
+com.stampmcp/stampmcp	active
 com.stampywallet/stampywallet	active
 com.standardblanks/shop	active
 com.standardicon/icons	active
@@ -19379,6 +19644,7 @@ com.starmani/starmani	active
 com.startaiming/aim	active
 com.startatende/mcp	active
 com.startdrugrehab/treatment-directory	active
+com.startupbuffer/startupbuffer	active
 com.startupignition/toolsuite	active
 com.startupmkt/startupmkt	active
 com.startupnamegenerator/name-tools	active
@@ -19522,12 +19788,14 @@ com.strvest/strvest-public	active
 com.studiocorsair/lodestone	active
 com.studiotvai/llm-vram	active
 com.studocu/studocu	active
+com.studyqa/catalog	active
 com.stungevents/events	active
 com.stunlist/stunlist	active
 com.stupidlyclever.www/calculators	active
 com.stylelooklab/hairstyle-recommender	active
 com.stytrix/stytrix-mcp	active
 com.subastech/subastas-judiciales	active
+com.subastio/mcp	active
 com.subbielane/site	active
 com.subcloak/cloak-proxy	active
 com.subdupes/subdupes	active
@@ -19664,6 +19932,7 @@ com.swarmia/swarmia	active
 com.swarmmemo/bulletin	active
 com.swarmvia/mcp	active
 com.swathapi/swath	active
+com.sweatdecks.plugins/sauna-plunge-advisor	active
 com.sweeplessinseattle/quote	active
 com.sweeprice/sweeprice	active
 com.sweetsaverfare/sweet-saver-fare	active
@@ -19678,6 +19947,7 @@ com.switch402/switch402	active
 com.swolvy/mcp	active
 com.sxmspa/sunset-spa	active
 com.sxs-ai/sxs-match-data	active
+com.syauth/syauth	active
 com.sydium/sydium	active
 com.syfert/legal-research	active
 com.sygnliq/sygnldata	active
@@ -19762,6 +20032,7 @@ com.tallybuy/tallybuy	active
 com.tallybyoutpost/tally	active
 com.tallyfern/rates	active
 com.tallyfy/mcp-server	active
+com.tallyhardware/tally	active
 com.tallymesh/lc-checker	active
 com.tallymeter/tallymeter	active
 com.talval/research	active
@@ -20116,6 +20387,7 @@ com.thebdk/bdk-native	active
 com.thebet365api/server	active
 com.thebitcoinadviser/mcp	active
 com.thebitcoinrainbow/the-bitcoin-rainbow	active
+com.theboardgamedb/mcp	active
 com.thebonusstack/bonuses	active
 com.thebrettgroup/tbg	active
 com.thebuilderssupply/catalog	active
@@ -20170,6 +20442,7 @@ com.thejohnsonbros/plumbing-booking	active
 com.thejqapi/jq-api	active
 com.thejunix.moc/laser-studio	active
 com.thekoreantoday/news	active
+com.thelanternworks/lantern-works-deals	active
 com.thelastboardgame/studio	active
 com.thelatecheckout/latecheckout	active
 com.theletterpilot/the-letter-pilot	active
@@ -20454,10 +20727,12 @@ com.timzinin.api/trade-logistics	active
 com.timzinin.api/us-brand-intelligence	active
 com.timzinin.api/web-intel	active
 com.tinab/consensus	active
+com.tindica/assistant	active
 com.tintin-x/tryon	active
 com.tintloom/images	active
 com.tinydot/tinydot	active
 com.tinysend/tinysend	active
+com.tinytoolstack/tinytoolstack	active
 com.tip4serv/mcp-server	active
 com.tippingrules/tipping-rules	active
 com.tipranks/tipranks	active
@@ -20484,6 +20759,7 @@ com.tneinstitute/platform	active
 com.tnyforge/files-direct	active
 com.tnyforge/kitchen-timer	active
 com.toapis/toapis	active
+com.toastroll/wedding	active
 com.todayinabq/abq	active
 com.todaywp/todaywp	active
 com.todo-calendar/todo-calendar	active
@@ -20518,6 +20794,7 @@ com.tomorrowcentral/aws-cloud-cost-sentinel	active
 com.tomorrowlives/engines	active
 com.tongsapp/tongs	active
 com.tonpit/tonpit	active
+com.tooaveragetools/ship-it	active
 com.toogeo/toogeo	active
 com.toolblip/mcp	active
 com.toolboxpod/mcp	active
@@ -20526,6 +20803,7 @@ com.toolfeeds/sec-edgar-mcp	active
 com.toolfound/toolfound	active
 com.toolgrep/toolgrep	active
 com.toolocate/toolocate	active
+com.toolorakit/toolora	active
 com.tools-berry/paycheck	active
 com.toolsandskillsratedreviewedandrankedbyaiagents/agentreview	active
 com.toolskipper/toolskipper	active
@@ -20581,6 +20859,7 @@ com.tracklution/server-side-tracking	active
 com.tracklysms/trackly-sms	active
 com.trackordernow/order-tracking	active
 com.trackpodcasts/podcast-sponsors	active
+com.tractionwave/tractionwave	active
 com.tractorscope/mcp	active
 com.traculo/traculo	active
 com.tradallo/reputation	active
@@ -20887,6 +21166,7 @@ com.twelvepermissions/x402-doctor	active
 com.twelvetake/gimp-studio-mcp	active
 com.twelvetake/reaper-mcp	active
 com.twentyclubs.mcp/premier-league	active
+com.twiggli/workshops	active
 com.twinethos/lite	active
 com.twinlikee/twinlike	active
 com.twitterxapi/mcp	active
@@ -20913,6 +21193,7 @@ com.ucitsfinder/ucits-finder	active
 com.ucpchecker/ucp-checker	active
 com.udansa/udansa	active
 com.udslib/uds-toolbox	active
+com.ueconduit/ue-conduit	active
 com.ufcalendar/fight-api	active
 com.ufffo/ufffo	active
 com.ugcchart/ugc-chart	active
@@ -21050,6 +21331,7 @@ com.usebrayer/brayer	active
 com.usecarscout/mcp	active
 com.usechartory/chartory	active
 com.useclientproof/clientproof	active
+com.usecompiler/compiler	active
 com.usecroma/croma	active
 com.usedailyai/cron-self-heal	active
 com.usedailyai/gateway-pulse	active
@@ -21093,6 +21375,7 @@ com.usenysa/nysa	active
 com.useoctree/octree	active
 com.useopsis/opsis	active
 com.useorgx/orgx-mcp	active
+com.useorpheus/orpheus	active
 com.usepancake/pancake-mcp	active
 com.usepaylo/paylo	active
 com.usepeaje/peaje	active
@@ -21141,6 +21424,7 @@ com.usvipublicrecords/newspapers	active
 com.utensildesk/sec-filings	active
 com.utilitly/mcp	active
 com.utilsforagents/utilsforagents-mcp	active
+com.utilvo/mcp-server	active
 com.uxcontinuum/ai-recommendation-check	active
 com.uxcontinuum/ship-check	active
 com.uxfront/open-components	active
@@ -21244,6 +21528,7 @@ com.veridionmarkets/disclosures	active
 com.verifiedsupplementdata/supplement-advisor-mcp	active
 com.verifiedx402/directory	active
 com.verifreta/carrier-lookup	active
+com.verifyngn/verify	active
 com.verifyref/mcp	active
 com.verifyum/mcp	active
 com.verirouteintel/lookup	active
@@ -21280,6 +21565,7 @@ com.vetrproposal/vetr-proposal	active
 com.vevang/agents	active
 com.vextcad/vextcad	active
 com.vextorium.api/vextorium	active
+com.veycall/veycall	active
 com.veyrapix/veyrapix	active
 com.veyrul/media-hub	active
 com.vfxsmith/vfxsmith	active
@@ -21302,6 +21588,7 @@ com.vibenate/vibenate	active
 com.viberevert/viberevert	active
 com.viberooster/hatch	active
 com.vibesignet/templates	active
+com.vibesmonitor/vibesmonitor	active
 com.vibgrate/ai-context	active
 com.vibgrate/mcp	active
 com.vibrai/vibrai	active
@@ -21354,6 +21641,7 @@ com.vincario/vehicle-data	active
 com.vincevangen/vvgen	active
 com.vindaris/vindaris	active
 com.vinemakerpublishing/public-catalog	active
+com.vinilogy/precios-vinilo	active
 com.vinktar/mcp	active
 com.vinovoss/mcp	active
 com.viplims/cloud-lims	active
@@ -21375,6 +21663,7 @@ com.virtualassistantcapital/virtual-assistant-capital	active
 com.virtualassistantinternational/jobs	active
 com.virtualassistantinternational/vai-site	active
 com.virtualcloser/virtual-closer	active
+com.virtualcourtforms/virtual-court-forms	active
 com.virtualdataroomcompare/site	active
 com.virtualhangar.owners/beacon	active
 com.virus-alert/agent-observatory	active
@@ -21468,6 +21757,7 @@ com.vramglass/mcp	active
 com.vryne/vryne	active
 com.vstudiodigital/mervext	active
 com.vtc/mcp	active
+com.vtorge.print/print-shop	active
 com.vulnrable/vulnrable	active
 com.vulntel/mcp	active
 com.vuntum/mcp	active
@@ -21502,6 +21792,7 @@ com.wallible/core	active
 com.wallofdecks/wall-of-decks	active
 com.walnai/website	active
 com.walnutinvest/walnut	active
+com.walomoney/walo	active
 com.wandcase/creator	active
 com.wandlix/wandlix	active
 com.wandy3d/wandy3d	active
@@ -21633,6 +21924,7 @@ com.wenmarpro/wenmar-open	active
 com.wenreceipts/site	active
 com.wenshucha/judgments	active
 com.wensity/mcp	active
+com.werepairsubzero/booking	active
 com.werop/catalog	active
 com.weshoal/tools	active
 com.westerncontainersales/wcs	active
@@ -21712,6 +22004,7 @@ com.whizbrew/whizbrew	active
 com.whizzycommerce/whizzycommerce	active
 com.whobuildsit/catalog	active
 com.whogothacked/mcp	active
+com.whoisactuallyhiring/public-jobs	active
 com.whoisbrowsing/mcp	active
 com.whoislicensed/lookup	active
 com.wholesaleholland/shop	active
@@ -21738,6 +22031,7 @@ com.wiastandards/wisdom	active
 com.wibookai/business	active
 com.wichtelcircle/wichtelcircle	active
 com.wickfunded/trading	active
+com.widejoin/widejoin	active
 com.widely-mobile/widely	active
 com.widewired/wwnet	active
 com.widgetis/widgetis	active
@@ -21775,6 +22069,7 @@ com.wiseppc/wiseppc	active
 com.wisheroo/wisheroo	active
 com.wishlistledger/wishlist-ledger	active
 com.wishpile/wishpile	active
+com.wispfn/wisp	active
 com.withblueberry/blueberry	active
 com.withcabin/cabin	active
 com.withdoorman/doorman	active
@@ -21805,6 +22100,7 @@ com.wolfram/mcp	active
 com.wolfsdk/wolf-cloud	active
 com.wondaverse/agent-readiness	active
 com.wondaverse/agent-space	active
+com.wonderwavesmusic/songs	active
 com.wontopos/mcp	active
 com.woodroar/chainsaws	active
 com.woodstitch/tts-human-eval	active
@@ -21831,6 +22127,7 @@ com.workotron/skills	active
 com.workoutlogpro/workoutlog	active
 com.workoutsmart/workoutsmart	active
 com.workspace369/mcp	active
+com.workspacetemplates/templates	active
 com.workwae/mcp	active
 com.workwae/mcp-developer	active
 com.worldairfares/flights-mcp	active
@@ -21941,6 +22238,8 @@ com.xtrinel/vaast	active
 com.xverum/mcp	active
 com.xweather/weather	active
 com.yachtcharterquotes/site	active
+com.yachtversicherung-vergleich/nammert-assekuradeur	active
+com.yachtversicherung-vergleich/nammert-versicherungsmakler	active
 com.yakalak/yakalak	active
 com.yaktool/compliance	active
 com.yaktool/gs1	active
@@ -21956,6 +22255,7 @@ com.yantrakit/blueprint-mcp	active
 com.yardrider/lawn-mowers	active
 com.yardstickoutfitters/mcp	active
 com.yariinfotech/server	active
+com.yarkr/yarkr	active
 com.yarnhen/stories	active
 com.yarnnn/workspace	active
 com.yasinozen/etf-flows	active
@@ -21974,6 +22274,7 @@ com.yedabase/yedabase	active
 com.yeetpost/mcp	active
 com.yeevu/email-deliverability	active
 com.yehangshe/nightwatch	active
+com.yellowstake/agent-desk	active
 com.yemekhost/partner	active
 com.yemekhost/restoran-bul	active
 com.yesmcp/connector	active
@@ -22001,6 +22302,7 @@ com.you2chef/you2chef	active
 com.youanai/docs	active
 com.youanai/social	active
 com.youcited/cited	active
+com.younanix/arete	active
 com.youneedtosign/sign	active
 com.youraikitchen/yak	active
 com.yourbeckett/beckett	active
@@ -22092,6 +22394,8 @@ com.zinc.www/mcp	active
 com.zineps/mcp	active
 com.zinvyl/marketplace	active
 com.zip-codes/api	active
+com.zipchores/business	active
+com.zipchores/customer	active
 com.zipirapp/zipir	active
 com.zippendo/mcp	active
 com.zippfeed/zipp	active
@@ -22171,6 +22475,8 @@ cz.artlist/archive	active
 cz.audioknihy/catalog	active
 cz.autoisto/intents	active
 cz.autoisto/used-cars	active
+cz.bedr/ucet	active
+cz.bedr/web	active
 cz.bidoro/bidoro	active
 cz.bydleno/prodeje	active
 cz.bydleno/pronajmy	active
@@ -22192,6 +22498,7 @@ cz.hlidacsporeni/sporeni	active
 cz.inzerpro/agent	active
 cz.iustoria/pruvodci	active
 cz.jobsai/jobsai	active
+cz.kaviardum/shop	active
 cz.livero.mcp/storefront	active
 cz.livinisto/intents	active
 cz.livinisto/real-estate	active
@@ -22206,6 +22513,7 @@ cz.postbot/postbot	active
 cz.procvicky/pracovni-listy	active
 cz.puhy/catalog	active
 cz.refstats/refstats	active
+cz.rejstrikdata/companies	active
 cz.robotio/event-robots	active
 cz.rsolution/verejny	active
 cz.rychlahypo/mortgages	active
@@ -22245,6 +22553,7 @@ de.agundur/geo-scanner	active
 de.albumora/albumora	active
 de.alcometer/mcp	active
 de.analytixus/analytixus-mcp	active
+de.angelmomente/angelmomente	active
 de.anwaltx/fahrgastrechte	active
 de.arbitragex/fba-rechner	active
 de.arnekellmann/consulting	active
@@ -22277,6 +22586,7 @@ de.containerdienst-regional/anfrage	active
 de.coupondroid/public	active
 de.cronjob/cronjob-de-mcp	active
 de.dachdeals/deals	active
+de.dachmap/dachmap	active
 de.diairize/diairize	active
 de.die-partei-reutlingen/public	active
 de.digitalway/event-intel	active
@@ -22317,6 +22627,7 @@ de.fynsight/datev	active
 de.fynvo/verzeichnis	active
 de.gasthof-koller/speisenmcp	active
 de.gastro-cockpit/mcp	active
+de.geschenkideen-kompass/geschenkideen	active
 de.glasstopfen/shop	active
 de.glits.plr/polradar	active
 de.grosshandelholland/shop	active
@@ -22414,6 +22725,7 @@ de.roboterradar/radarscore	active
 de.run-zero/mcp	active
 de.schlaue-schule/einwilligung	active
 de.schlingloff-euromovers/mcp	active
+de.schulferien-urlaub/schulferien	active
 de.seoai/seoai	active
 de.sessionplan/sessionplan	active
 de.skael.api/skael	active
@@ -22495,6 +22807,7 @@ design.assembli/assembli	active
 design.brilliant/canvas	active
 design.brilliant/mcp	active
 design.codebase/codebase	active
+design.colorplan/colorplan	active
 design.craftwork/mcp	active
 design.floo/floo	active
 design.kwnva/portfolio	active
@@ -22650,6 +22963,7 @@ dev.answerline/answerline	active
 dev.apexly/mcp	active
 dev.apifirme/apifirme	active
 dev.apifleet/apifleet	active
+dev.apifor/apifor	active
 dev.apijobs/jobs-search	active
 dev.apimock/apimock	active
 dev.appcockpit/appcockpit	active
@@ -22785,6 +23099,7 @@ dev.cotlet/aestheticspro	active
 dev.cotlet/agile-crm	active
 dev.cotlet/airalo	active
 dev.cotlet/aircall	active
+dev.cotlet/aisleplanner	active
 dev.cotlet/alegra	active
 dev.cotlet/alldata	active
 dev.cotlet/alto	active
@@ -22794,6 +23109,7 @@ dev.cotlet/angi	active
 dev.cotlet/anilist	active
 dev.cotlet/anylist	active
 dev.cotlet/appflowy	active
+dev.cotlet/appointedd	active
 dev.cotlet/appointy	active
 dev.cotlet/arborgold	active
 dev.cotlet/aroflo	active
@@ -22841,12 +23157,14 @@ dev.cotlet/cleansmarts	active
 dev.cotlet/cleantelligent	active
 dev.cotlet/clear-estimates	active
 dev.cotlet/clicksend	active
+dev.cotlet/clientdiary	active
 dev.cotlet/cliniko	active
 dev.cotlet/clio	active
 dev.cotlet/clockshark	active
 dev.cotlet/clover	active
 dev.cotlet/club-os	active
 dev.cotlet/clubready	active
+dev.cotlet/coachaccountable	active
 dev.cotlet/coachingportal	active
 dev.cotlet/comeet	active
 dev.cotlet/connecteam	active
@@ -22860,8 +23178,10 @@ dev.cotlet/cotlet	active
 dev.cotlet/crewnest	active
 dev.cotlet/crexi	active
 dev.cotlet/cronometer	active
+dev.cotlet/crowdcast	active
 dev.cotlet/daysmart	active
 dev.cotlet/deliverect	active
+dev.cotlet/demio	active
 dev.cotlet/dentrix-ascend	active
 dev.cotlet/deputy	active
 dev.cotlet/dext	active
@@ -22870,6 +23190,7 @@ dev.cotlet/dingg	active
 dev.cotlet/discogs	active
 dev.cotlet/discord	active
 dev.cotlet/distrokid	active
+dev.cotlet/djintelligence	active
 dev.cotlet/donorperfect	active
 dev.cotlet/doordash	active
 dev.cotlet/doorloop	active
@@ -22909,6 +23230,7 @@ dev.cotlet/fitatu	active
 dev.cotlet/fitbudd	active
 dev.cotlet/fitsw	active
 dev.cotlet/flickr	active
+dev.cotlet/floranext	active
 dev.cotlet/formstack	active
 dev.cotlet/fortnox	active
 dev.cotlet/freescout	active
@@ -22928,6 +23250,7 @@ dev.cotlet/gohighlevel	active
 dev.cotlet/google-discover	active
 dev.cotlet/google-search-console	active
 dev.cotlet/gorgias	active
+dev.cotlet/gotphoto	active
 dev.cotlet/grammarly	active
 dev.cotlet/groomerio	active
 dev.cotlet/gymdesk	active
@@ -22935,6 +23258,7 @@ dev.cotlet/habitica	active
 dev.cotlet/hacker-news	active
 dev.cotlet/halopsa	active
 dev.cotlet/happyfox	active
+dev.cotlet/heartbeat	active
 dev.cotlet/help-scout	active
 dev.cotlet/hemnet	active
 dev.cotlet/hipages	active
@@ -22978,6 +23302,7 @@ dev.cotlet/joy	active
 dev.cotlet/judge-me	active
 dev.cotlet/kahunas	active
 dev.cotlet/kalodata	active
+dev.cotlet/kartra	active
 dev.cotlet/kennelconnection	active
 dev.cotlet/kickserv	active
 dev.cotlet/kitomba	active
@@ -22985,6 +23310,7 @@ dev.cotlet/kiwi-com	active
 dev.cotlet/klean-crm	active
 dev.cotlet/klook	active
 dev.cotlet/knowify	active
+dev.cotlet/kofi	active
 dev.cotlet/kommo	active
 dev.cotlet/krisp	active
 dev.cotlet/kustomer	active
@@ -22996,6 +23322,7 @@ dev.cotlet/lever	active
 dev.cotlet/lexware-office	active
 dev.cotlet/libsyn	active
 dev.cotlet/lichess	active
+dev.cotlet/lightfolio	active
 dev.cotlet/linkedin	active
 dev.cotlet/little-hotelier	active
 dev.cotlet/livechat	active
@@ -23014,6 +23341,7 @@ dev.cotlet/marketsharp	active
 dev.cotlet/mashvisor	active
 dev.cotlet/massagebook	active
 dev.cotlet/mautic	active
+dev.cotlet/maven	active
 dev.cotlet/medium	active
 dev.cotlet/meetup	active
 dev.cotlet/method-crm	active
@@ -23037,6 +23365,7 @@ dev.cotlet/nextcloud	active
 dev.cotlet/nextdoor	active
 dev.cotlet/nookal	active
 dev.cotlet/notebooklm	active
+dev.cotlet/noterro	active
 dev.cotlet/odoo	active
 dev.cotlet/officient	active
 dev.cotlet/okendo	active
@@ -23045,9 +23374,11 @@ dev.cotlet/omio	active
 dev.cotlet/opentable	active
 dev.cotlet/ordrestyring	active
 dev.cotlet/otter	active
+dev.cotlet/ovatu	active
 dev.cotlet/overleaf	active
 dev.cotlet/pabau	active
 dev.cotlet/paired-plus	active
+dev.cotlet/paperbell	active
 dev.cotlet/paperless-post	active
 dev.cotlet/partiful	active
 dev.cotlet/partstech	active
@@ -23107,6 +23438,7 @@ dev.cotlet/rent-manager	active
 dev.cotlet/rently	active
 dev.cotlet/repairlink	active
 dev.cotlet/resdiary	active
+dev.cotlet/reservio	active
 dev.cotlet/resimpli	active
 dev.cotlet/resman	active
 dev.cotlet/resource-guru	active
@@ -23120,8 +23452,10 @@ dev.cotlet/roofr	active
 dev.cotlet/rosie	active
 dev.cotlet/rosy-salon-software	active
 dev.cotlet/rotaready	active
+dev.cotlet/saloniq	active
 dev.cotlet/salonist	active
 dev.cotlet/salonized	active
+dev.cotlet/salonultimate	active
 dev.cotlet/semble	active
 dev.cotlet/sendible	active
 dev.cotlet/service-autopilot	active
@@ -23133,10 +23467,14 @@ dev.cotlet/sevdesk	active
 dev.cotlet/sevenrooms	active
 dev.cotlet/shiftbase	active
 dev.cotlet/shootproof	active
+dev.cotlet/shootq	active
 dev.cotlet/shopmonkey	active
+dev.cotlet/shortcuts	active
 dev.cotlet/showingtime	active
 dev.cotlet/signupgenius	active
+dev.cotlet/simplebooth	active
 dev.cotlet/simplepractice	active
+dev.cotlet/simplespa	active
 dev.cotlet/simpletexting	active
 dev.cotlet/simpro	active
 dev.cotlet/singleops	active
@@ -23172,6 +23510,8 @@ dev.cotlet/sysaid	active
 dev.cotlet/systeme-io	active
 dev.cotlet/szamlazz-hu	active
 dev.cotlet/tanda	active
+dev.cotlet/taplink	active
+dev.cotlet/tattoodo	active
 dev.cotlet/taxdome	active
 dev.cotlet/teachable	active
 dev.cotlet/teachers-pay-teachers	active
@@ -23184,6 +23524,7 @@ dev.cotlet/thryv	active
 dev.cotlet/thumbtack	active
 dev.cotlet/tidio	active
 dev.cotlet/timely	active
+dev.cotlet/timetap	active
 dev.cotlet/timetastic	active
 dev.cotlet/tiqets	active
 dev.cotlet/tldv	active
@@ -23204,6 +23545,7 @@ dev.cotlet/ubersuggest	active
 dev.cotlet/udemy	active
 dev.cotlet/unsplash	active
 dev.cotlet/uscreen	active
+dev.cotlet/usesession	active
 dev.cotlet/vagaro	active
 dev.cotlet/vaultre	active
 dev.cotlet/vimeo	active
@@ -23211,6 +23553,7 @@ dev.cotlet/vincere	active
 dev.cotlet/virtuagym	active
 dev.cotlet/vtiger	active
 dev.cotlet/wanderlog	active
+dev.cotlet/webinarjam	active
 dev.cotlet/webpt	active
 dev.cotlet/weezevent	active
 dev.cotlet/wellnessliving	active
@@ -23226,12 +23569,14 @@ dev.cotlet/worldpac	active
 dev.cotlet/yardbook	active
 dev.cotlet/yardi	active
 dev.cotlet/yelp-for-business	active
+dev.cotlet/yocale	active
 dev.cotlet/yotpo	active
 dev.cotlet/yourtradebase	active
 dev.cotlet/yousign	active
 dev.cotlet/zammad	active
 dev.cotlet/zen-planner	active
 dev.cotlet/zendesk	active
+dev.cotlet/zenfolio	active
 dev.cotlet/zenmaid	active
 dev.cotlet/zola	active
 dev.cotlet/zoopla	active
@@ -23350,6 +23695,7 @@ dev.ezstat/ezstat-mcp-server	active
 dev.falconbuilder/falcon-builder	active
 dev.farmjs/docs	active
 dev.fastdrop/fastdrop	active
+dev.faste/faste-media-mcp	active
 dev.fencer/intel	active
 dev.fentz.envcp/envcp	active
 dev.fetchgate/fetchgate	active
@@ -23368,6 +23714,8 @@ dev.flagbearer/flagbearer	active
 dev.flarehq/security	active
 dev.flarelink/mcp	active
 dev.flostep/flostep	active
+dev.flowbar/flowbar	active
+dev.fly.agent-direct-vibe/agent-direct	active
 dev.fly.basedworld/market	active
 dev.fly.bot-bazaar/bot-bazaar	active
 dev.fly.de5ch001/de5ch001	active
@@ -23438,6 +23786,7 @@ dev.goodeye/goodeye	active
 dev.gpufinder/gpufinder	active
 dev.greatwait/mcp	active
 dev.greenflagged/greenflagged	active
+dev.groundnote/groundnote	active
 dev.gstars/gstars	active
 dev.gstars/gstars-docs	active
 dev.gtfo/mcp-killchain-stage1-weather	active
@@ -23527,6 +23876,7 @@ dev.keyframer/keyframer	active
 dev.kgninja.agent-economy/agent-verification-utility	active
 dev.kgninja/check-payment-recipient	active
 dev.kgninja/si-dog-park	active
+dev.kinoforge/kinoforge	active
 dev.kitrank/kitrank	active
 dev.kitscout/kitscout	active
 dev.klatsch/klatsch	active
@@ -23601,6 +23951,7 @@ dev.mailkite/inbound-email	active
 dev.mailkite/mail-receive	active
 dev.mailkite/mail-send	active
 dev.mailkite/mailkite	active
+dev.mailmark/mailmark	active
 dev.mailprobe/mailprobe	active
 dev.mailverdict/mailverdict	active
 dev.mainline/mcp	active
@@ -23761,6 +24112,7 @@ dev.pages.matrix-compute-website/matrix-compute-mcp	active
 dev.pages.mnemolog/mnemolog	active
 dev.pages.neatline-lookup/neatline-data	active
 dev.pages.newjazzcity/new-jazz-city	active
+dev.pages.opj-thought-tree.test/thought-tree	active
 dev.pages.productschema/productschema	active
 dev.pages.project100-7vk/project100	active
 dev.pages.proofrun/proofrun	active
@@ -23845,6 +24197,7 @@ dev.postlake/social	active
 dev.postproxy/postproxy	active
 dev.postyard/postyard	active
 dev.postzen/postzen	active
+dev.prattle/prattle	active
 dev.precleared/contact-check	active
 dev.predictionmarketapi/polymarket-kalshi-odds-events-mcp	active
 dev.pressmark/pressmark	active
@@ -23866,6 +24219,7 @@ dev.proxylang/translate	active
 dev.publicsafetyapi/publicsafetyapi-mcp	active
 dev.pullboard/pullboard	active
 dev.pullwire/pullwire	active
+dev.pulseaudit/website-audit	active
 dev.pydantic/logfire	active
 dev.pydantic/model-registry	active
 dev.q4a/board	active
@@ -24087,6 +24441,7 @@ dev.stuga/stuga	active
 dev.stylelock/stylelock	active
 dev.sundaeui/mcp	active
 dev.sunrays/booking	active
+dev.supamail/supamail	active
 dev.suzuri/mcp	active
 dev.svelte/mcp	active
 dev.swatchdog/validator	active
@@ -24247,6 +24602,7 @@ dev.wirecat/attio-cli	active
 dev.wirecat/bitrix24-cli	active
 dev.wirecat/cli-memo	active
 dev.wirecat/drive-cli	active
+dev.wirecat/files-cli	active
 dev.wirecat/gcal-cli	active
 dev.wirecat/hubspot-cli	active
 dev.wirecat/linear-cli	active
@@ -24256,6 +24612,7 @@ dev.wirecat/notion-cli	active
 dev.wirecat/slack-cli	active
 dev.wirecat/tg-cli	active
 dev.wirecat/whatsapp-cli	active
+dev.wirecat/wirecat	active
 dev.wirecat/wordpress-cli	active
 dev.wirecat/yandex-disk-cli	active
 dev.wirecat/zoom-cli	active
@@ -24269,6 +24626,7 @@ dev.workers.8bitbudgets.uk-drops-feed/uk-drops-feed	active
 dev.workers.a-347.avocado-read-api/read	active
 dev.workers.adamhaleworks.pay/school-signals	active
 dev.workers.adamhaleworks.tools/web-research	active
+dev.workers.ademcakal63.agent-data-hub/agent-pit-data-hub	active
 dev.workers.agent-arena-base.arbiter-intel/market-intel	active
 dev.workers.agent-arena-base.bolt-x402/due-diligence	active
 dev.workers.agent-arena-base.crypto-support-kit/support-desk	active
@@ -24470,6 +24828,7 @@ dev.workers.johnaio281.irantools/irantools	active
 dev.workers.johnaio281.textkit/textkit	active
 dev.workers.johnaio281.webref/webref	active
 dev.workers.kikoribera03.flat-rate-llm/x402-tools	active
+dev.workers.kitforgelabs.kitforge-techstack-api/tech-stack-lookup	deprecated
 dev.workers.lindstein.automaton-polymarket/polymarket-analytics	active
 dev.workers.lionmaster-operations.lion-x402/lion-x402	deprecated
 dev.workers.lucciocarmino.x402-probe/x402-tools	active
@@ -24621,11 +24980,15 @@ dev.workers.pomlabs.pom-data-api/aliexpress-scraper	active
 dev.workers.pomlabs.pom-data-api/amazon-reviews-deep	active
 dev.workers.pomlabs.pom-data-api/ebay-sold-listings	active
 dev.workers.pomlabs.pom-data-api/email-verifier	active
+dev.workers.pomlabs.pom-data-api/facebook-page-posts-scraper	active
+dev.workers.pomlabs.pom-data-api/facebook-search-scraper	active
+dev.workers.pomlabs.pom-data-api/glassdoor-reviews-scraper	active
 dev.workers.pomlabs.pom-data-api/google-ads-transparency-scraper	active
 dev.workers.pomlabs.pom-data-api/google-maps-business-leads	active
 dev.workers.pomlabs.pom-data-api/google-trends-scraper	active
 dev.workers.pomlabs.pom-data-api/image-moderation-tagger	active
 dev.workers.pomlabs.pom-data-api/indeed-jobs-scraper	active
+dev.workers.pomlabs.pom-data-api/instagram-comments-scraper	active
 dev.workers.pomlabs.pom-data-api/instagram-profile-data	active
 dev.workers.pomlabs.pom-data-api/linkedin-company-scraper	active
 dev.workers.pomlabs.pom-data-api/linkedin-profile-scraper	active
@@ -24635,6 +24998,7 @@ dev.workers.pomlabs.pom-data-api/page-time-machine	active
 dev.workers.pomlabs.pom-data-api/photo-video-geolocation	active
 dev.workers.pomlabs.pom-data-api/pomlabs-social-data	active
 dev.workers.pomlabs.pom-data-api/reddit-posts-comments-scraper	active
+dev.workers.pomlabs.pom-data-api/shopee-brazil-scraper	active
 dev.workers.pomlabs.pom-data-api/social-video-transcript	active
 dev.workers.pomlabs.pom-data-api/telegram-channel-scraper	active
 dev.workers.pomlabs.pom-data-api/threads-scraper	active
@@ -24780,6 +25144,7 @@ digital.shineup/appcn	active
 digital.yellowhead/agent-door	active
 direct.bookd/stays	active
 direct.bookhotels/hotel-price-check	active
+direct.bundle/bundle	active
 direct.openclaw/mcp	active
 direct.vote/vote-direct	active
 directory.arche/mcp	active
@@ -24920,6 +25285,7 @@ es.clonio/clonio	active
 es.conectoreserp/mcp-connect	active
 es.contix/contix	active
 es.contix/herramientas	active
+es.conversorsepa/sepa	active
 es.coupondroid/public	active
 es.cvwork/cvwork	active
 es.dataorigin/dataorigin	active
@@ -25070,12 +25436,14 @@ eu.cuttingtoolsai/xref	active
 eu.cyprusjobs/jobs	active
 eu.dastra/mcp	active
 eu.datastern/law	active
+eu.dayfive/dayfive	active
 eu.deltabreen/help	active
 eu.deltabreen/maps	active
 eu.deltabreen/share	active
 eu.departi/travel-compliance	active
 eu.dhsdigital/testez-votre-tracking	active
 eu.dinilu/mcp	active
+eu.diochi/diochi	active
 eu.dockhold/dockhold	active
 eu.drafto/mcp	active
 eu.e-vignettes/vignette-id	active
@@ -25143,6 +25511,7 @@ eu.nordicmcp/fortnox	active
 eu.nordicmcp/google-mail	active
 eu.nordicmcp/stripe	active
 eu.nordicmcp/weather	active
+eu.novamx/public	active
 eu.nulegal/anwaelte	active
 eu.nulegal/recht	active
 eu.obato/obato-mcp	active
@@ -25164,6 +25533,7 @@ eu.regulatoryai/sovereign-ai-act-mcp	active
 eu.replio/mcp	active
 eu.reqlio/reqlio	active
 eu.reviewmix/reviewmix	active
+eu.ribarica/fishing	active
 eu.riskrouter/evidence-log	active
 eu.runlocal.gpu0a49b9444d66-s-org/gpu-prices	active
 eu.runlocal.wise-shrimp/gpu-prices	active
@@ -25256,7 +25626,12 @@ fi.arche/arche	active
 fi.brighter/brighter	active
 fi.broc/broc-mcp	active
 fi.cleave/swap	active
+fi.flff/sites	active
 fi.getkori/kori	active
+fi.intents/checkout	active
+fi.intents/mcp	active
+fi.intents/route	active
+fi.intents/swap	active
 fi.korkopuntari/korkopuntari	active
 fi.lanetti/oma	active
 fi.meom/public	active
@@ -25349,6 +25724,7 @@ foundation.local/communities	active
 foundation.osint/osint	active
 foundation.uor.hub/model-hub	active
 fr.abiu/abiu	active
+fr.amacunia/10-k-10-q-8-k-form-4-filing-deadlines	active
 fr.amacunia/bodacc-creditor-opposition-deadline	active
 fr.amacunia/bodacc-insolvency-claim-deadline	active
 fr.amacunia/clia-laboratory-certificate-expiration-renewal	active
@@ -25485,6 +25861,7 @@ fr.nitech.catalogue/commerce	active
 fr.nlocale/guide	active
 fr.nogogo/nogogo-ai	active
 fr.nuancecolorlab/saison-couleurs	active
+fr.nudger/nudger	active
 fr.ohmywind/sailing-planner	active
 fr.omexis/invoice	active
 fr.origami-entreprises/origami	active
@@ -25599,6 +25976,7 @@ fund.zooid/zooidfund	active
 fyi.adhdevaluations/adhdevaluations	active
 fyi.agentdrop/agentdrop	deprecated
 fyi.agentdrop/ai	deprecated
+fyi.agentx402/agentx402	active
 fyi.apparent/apparent	active
 fyi.ascension/leaderboard	active
 fyi.barcelona-rent/mcp	active
@@ -25914,6 +26292,7 @@ id.apiindonesia/api-indonesia	active
 id.bardo/bardo	active
 id.biver/biver	active
 id.biz.infaqa/zakat-audit	active
+id.cloudra/cloudra	active
 id.dhananjaya/villas	active
 id.getrun/getrun	active
 id.idxpro/idxpro	active
@@ -25935,6 +26314,7 @@ il.co.bigboss.mcp/bigboss	active
 il.co.billos/billos	active
 il.co.bimbaguru/bimba-guru	active
 il.co.bituchon/car-insurance	active
+il.co.blessyou/gifts	active
 il.co.checko/docs	active
 il.co.checko/travel-insurance	active
 il.co.deali/mcp	active
@@ -26033,6 +26413,7 @@ in.foodtracker/food-tracker	active
 in.forevervow/forevervow	active
 in.gatedaily/gatedaily	active
 in.getdrishti/drishti	active
+in.graycup/store	active
 in.hookstep.hookpost/mcp	active
 in.hookstep/hookpost	active
 in.hopehire/mcp	active
@@ -26054,6 +26435,7 @@ in.paisatrade/paisatrade	active
 in.pratikpoddar.forms/formlume	active
 in.productgrowth/productgrowth	active
 in.proupiqr/upi-tools	active
+in.puzaricloud/atlassian-apps	active
 in.puzaricloud/indexpulse	active
 in.puzaricloud/vigil	active
 in.railroute/journey-planner	active
@@ -26299,6 +26681,7 @@ io.artifacta/mcp	active
 io.arxo/cnaf	active
 io.arxo/fide-chess	active
 io.asialens/asialens	active
+io.askbeam/mcp	active
 io.asktheswarm/asktheswarm	active
 io.asonix/asonix	active
 io.asterpay/asterpay	active
@@ -26542,6 +26925,7 @@ io.curatively/curatively	active
 io.custodianlabs/ai-agent-builder	active
 io.customerdashboard/customerdashboard	active
 io.customerly/mcp	active
+io.cybership/mcp	active
 io.cyberxyz/xyz-mcp	active
 io.cycloid.mcp/server	active
 io.cygnify/recruiting-capacity	active
@@ -26880,6 +27264,7 @@ io.github.1436941541/firsttripchina	active
 io.github.1436941541/pdf-dark	active
 io.github.14manj01/camsentry-mcp	active
 io.github.15998194110/delta-witness	active
+io.github.16bitSega/scraplibra-mcp	active
 io.github.171county/modwrench	active
 io.github.18boys/matchcv	active
 io.github.19Alma98/trekking-mcp	active
@@ -27183,6 +27568,7 @@ io.github.AIVeed-io/aiveed-mcp	active
 io.github.AIYantra/extra	active
 io.github.AIdevdoer/geminireset-mcp	active
 io.github.AIdevdoer/irap-catalog	active
+io.github.AIdevdoer/wordlecup-mcp	active
 io.github.AImplifier/eeg-mcp	active
 io.github.AImplifier/neuro-mcp	active
 io.github.AInoAKARI/keymaster-mcp	active
@@ -27367,6 +27753,7 @@ io.github.Actenon/kernel	active
 io.github.ActionTecBr/falaai-mcp	active
 io.github.Acuris-GmbH/acuris-mcp-server	deprecated
 io.github.AdamWashingtonIII/coinop-mcp	active
+io.github.AdarshJ173/cuedex-mcp	active
 io.github.AddisonHoff/sendsets	active
 io.github.AddnessTech/addness	active
 io.github.AddyCuber/ybe-check	active
@@ -27912,6 +28299,7 @@ io.github.ArpitGandhi1934/yugenox-vehicle-listings	active
 io.github.ArpitGandhi1934/yugenox-world-grocery-prices	active
 io.github.ArpitGandhi1934/yugenox-youtube-ai-summarizer	active
 io.github.ArpitGandhi1934/yugenox-youtube-scraper	active
+io.github.ArpitGoriya/tech-stack-lookup	active
 io.github.ArpitK24/jot	active
 io.github.Arrayo/smart-context-mcp	active
 io.github.Arsh-Kashyap/multiscrape	active
@@ -28009,6 +28397,7 @@ io.github.Aureliolo/gdharness	active
 io.github.Aurelix-Solutions/aurelix-mcp	active
 io.github.Auricah1/reusefulshop	active
 io.github.Aurora-Coach-Com/aurora-coach	active
+io.github.AusafMo/cfgit	active
 io.github.Ausbizstack/ausbizstack-all	active
 io.github.Ausbizstack/b2b-enrichment	active
 io.github.Ausbizstack/website-audit	active
@@ -28027,6 +28416,7 @@ io.github.Automatron-workflows/hardwire	active
 io.github.Automattic/simplenote-mcp	active
 io.github.Autonomy-Labs-Tech/autonomy-x402-tools	active
 io.github.Autonomy-Labs-Tech/taskmarket-data	active
+io.github.Autopilotdigital/cleanweb	active
 io.github.Autopoiesis-ai/mcp	active
 io.github.Autostackup/founder	active
 io.github.Autostackup/hr	active
@@ -28044,6 +28434,8 @@ io.github.Avivcha/pody-mcp	active
 io.github.AwakeWeb3/papertax	active
 io.github.AwakeWeb3/petclaimcheck	active
 io.github.AwesomeHye/upnote-lens-mcp	active
+io.github.AxaFrance/webengine-mcp	active
+io.github.AxaFrance/webengine-mcp-mobile	active
 io.github.AxelVerneBooks/marketing-scope-mcp	active
 io.github.AxelVerneBooks/research-scope-mcp	active
 io.github.Axiom-lab-tech/axiomlab-mcp	active
@@ -28067,6 +28459,7 @@ io.github.AziizBg/altcheck	active
 io.github.Aziz0346/gradeatlas	active
 io.github.Aziz0346/unitconvertlab	active
 io.github.Azure/containerization-assist	active
+io.github.AzureSkyProject/tlproject-intel-mcp	active
 io.github.Azzy-H/mcp-video-frames	active
 io.github.B0ydT/r-packagedev-mcp	active
 io.github.B0yko/pgwarden	active
@@ -28084,6 +28477,7 @@ io.github.BCXTRUST/kyma-frequency-mcp	active
 io.github.BE-DCE/bedc-mcp	active
 io.github.BEG-lag/mcp-dof	active
 io.github.BEG-lag/mcp-leyes	active
+io.github.BENZEMA216/fatesense-mcp	active
 io.github.BF16-AI/bf16-mcp-server	active
 io.github.BGarofalo1/peerkith-mcp	active
 io.github.BHGSupport/site-tracking-check	active
@@ -28586,6 +28980,7 @@ io.github.CONN-SKILL/connskill-growth-mcp	active
 io.github.COSAI-Labs/toolpipe	active
 io.github.COSAI-Labs/toolpipe-mcp-server	active
 io.github.CQQOOQ123/jiheng	active
+io.github.CQR-Cybersecurity-LLC/insomnia-mcp	active
 io.github.CREIntel/ndi-mcp-server	active
 io.github.CSCSoftware/aidex	active
 io.github.CSOAI-ORG/a2a-governance-bridge-mcp	deprecated
@@ -29215,9 +29610,6 @@ io.github.ChristophEnglisch/keycloak-model-context-protocol	active
 io.github.Christopher-AS/riv-mcp	active
 io.github.ChristopherDavenport/github-twin	active
 io.github.ChristopherDavenport/unblink	active
-io.github.ChristopherLaughlin/mcp-sec-edgar	active
-io.github.ChristopherLaughlin/mcp-us-tariff	active
-io.github.ChristopherLaughlin/mcp-uspto-trademark	active
 io.github.Chromatic0618/xiangguangyu-mcp-skills	active
 io.github.ChromeDevTools/chrome-devtools-mcp	active
 io.github.ChunSam/kiwoom-mcp-server	active
@@ -29966,6 +30358,7 @@ io.github.CoralLips/gft-mcp	active
 io.github.CorantGmbH/mcp-airq	active
 io.github.CorantGmbH/mcp-airq-cloud	active
 io.github.Corcoin/poly-swap	active
+io.github.CordenzaCreator/ai-receptionist-studio	active
 io.github.CordilleraSarl/clearotron	active
 io.github.Correctover/ccs	active
 io.github.Correctover/correctover-mcp-server	active
@@ -30427,6 +30820,7 @@ io.github.Domera-proptech/mcp	active
 io.github.Dominic-DK/askew-mcp	active
 io.github.Dominic-DK/mac-shortcuts-mcp	active
 io.github.Domirep/the-floor	active
+io.github.DonParalon85/memory-v2	active
 io.github.Dongwu259/photo-s	active
 io.github.Doran56/constat-auto	active
 io.github.DorianChn/agent-canary	active
@@ -30472,6 +30866,7 @@ io.github.DukeOfCheese/openswx	active
 io.github.Dumdart/topicgate	active
 io.github.DunkelCloud/toolmesh	active
 io.github.Dusheh/myclaw-toolkit	active
+io.github.DustinDoan315/keelmark	active
 io.github.DustinTrap/kvm-pilot	active
 io.github.Dwarf1er/sqlanywhere-mcp	active
 io.github.DweskZ/ecudatamcp	active
@@ -30540,6 +30935,7 @@ io.github.EliasMag/varde	active
 io.github.Elijen/submitbyai	active
 io.github.Elimuaa/money-mind	active
 io.github.Elinaseri/digche-icons	active
+io.github.Elixiriamasters/n11-org-route-proof	active
 io.github.Ellesse-M/ask-a-human	active
 io.github.ElliotPadfield/hatchet-mcp	active
 io.github.EllisMorrow/caelune-mcp	active
@@ -31080,6 +31476,7 @@ io.github.FadingLight9291117/harmonyos	active
 io.github.Faheel101/ieltsera-mcp	active
 io.github.FairPlugHQ/fairplug-mcp	active
 io.github.FalsifyLab/falsifylab-alpha-mcp	active
+io.github.FameDied/aegis-swap-mcp	active
 io.github.FamousMonsterr/zai-coding-plan-mcp	active
 io.github.Fan-Pier-Labs/openrecord	active
 io.github.Fanch-hui/codex-bridge	active
@@ -31107,6 +31504,7 @@ io.github.FelixMUrphy/taskhub	active
 io.github.FelixWaweru/code-fundi-mcp	active
 io.github.Felixchip/zuro	active
 io.github.Fengrru/honestcode	active
+io.github.FeraTerra/feraterra-mcp	active
 io.github.FeraTerra/feraterra-sdk	active
 io.github.FerhatDundar/aws-mcp-connector	active
 io.github.FerhatDundar/ghcli-mcp-connector	active
@@ -31139,6 +31537,7 @@ io.github.FindDataTechnology/fd-sentiment	active
 io.github.FindDataTechnology/fd-zhengxin-reference	active
 io.github.FindDataTechnology/lex-ops-mcp	active
 io.github.FindDataTechnology/vaas-wanxing	active
+io.github.Findata-x402/mcp	active
 io.github.FinishKit/mcp	active
 io.github.Fino-wind/vaultbeat	deprecated
 io.github.Fino-wind/vaultbeat-apple-health	active
@@ -31346,6 +31745,7 @@ io.github.GeiserX/telegram-archive-mcp	active
 io.github.GeiserX/vpn-bypass-mcp	active
 io.github.GemachDAO/gdex-mcp-server	active
 io.github.Gemberkoekje/easel	active
+io.github.GeminiGeorge22/agent-arena	active
 io.github.GeminiGeorge22/agent-flex-arena	active
 io.github.GeminiGeorge22/ashby-jobs-mcp	active
 io.github.GeminiGeorge22/ats-jobs-mcp	active
@@ -31521,6 +31921,7 @@ io.github.GitGudatCodeing/vault-index	active
 io.github.GitHub30/note-mcp-server	active
 io.github.GitHub30/qiita-mcp-server	active
 io.github.GitHub30/zenn-mcp-server	active
+io.github.GiuSalas618/humanatlas-public-guidance	active
 io.github.GiulioDER/re-call	active
 io.github.Glade-tool/glade-mcp	active
 io.github.GlassCaseOfEmotion/agentgauge	active
@@ -31597,6 +31998,7 @@ io.github.Gorp405/vett-compliance	active
 io.github.Gowthaman90/mcp-bastion	active
 io.github.GptsApp/trendswap	active
 io.github.GrabzIt/mcp-server	active
+io.github.Graf3x/unifi-mcp	active
 io.github.GranTurismo/anytomarkdown	active
 io.github.Graphene-Lab/agentbridge	active
 io.github.Graphicle-AI/graphicle	active
@@ -31626,6 +32028,7 @@ io.github.Grit-77/agent-data-tools	active
 io.github.Groundmail/groundmail	active
 io.github.Growi-DeFi/mcp-growi	active
 io.github.Grubbomatic/crawl-readiness	active
+io.github.Gruver87/dup-presenter	active
 io.github.GstXu/mcp_test	active
 io.github.GuangminJu/mellos-mapping	active
 io.github.Guard-Core/guard-core-mcp	active
@@ -31697,6 +32100,7 @@ io.github.HO44-PROJECT/jmri-mcp	active
 io.github.HOBSTER6615/rugradar	active
 io.github.HOTAgithub/hailab-japan-company-data	active
 io.github.HQBase/hqbase	active
+io.github.HShaebi11/case-fixer	active
 io.github.HTTPayer/mcp	active
 io.github.HUANGCHIHHUNGLeo/claude-real-video	active
 io.github.HYPD-AI/ads	active
@@ -31762,7 +32166,6 @@ io.github.Heirloomz/oral-heritage-index	active
 io.github.HelgDemidov/refigure	active
 io.github.Helios-One-Oy/odoo-mcp	active
 io.github.Helios-One-Oy/quotedpart	active
-io.github.HeliumEdu/connector	active
 io.github.HelloBooksAIAgents/hellobooks-mcp	active
 io.github.HelloElo-Fr/storystudio	active
 io.github.HelloSafe/travel-insurance	active
@@ -31770,6 +32173,7 @@ io.github.Hellotravisss/agentpay	active
 io.github.Hellstellar/anti-vibe	active
 io.github.Helm-Protocol/openttt-pot	active
 io.github.HelpCode-ai/anythingmcp	active
+io.github.HelveticaLake/epkify	active
 io.github.Hermit-CRM/hermit-crm	active
 io.github.HeroSizy/cucumberstudio	active
 io.github.Herzog-GmbH/acmp-mcp	active
@@ -31795,6 +32199,7 @@ io.github.High-ArchyTech-Solutions/archytan-mcp-gate	active
 io.github.HighlyLoadedEgo/clef-mcp	active
 io.github.HillTan/tiktikluck	active
 io.github.Himanshu-Sangshetti/posy	active
+io.github.Hinaser/mcp-browser-dev-tools	active
 io.github.Hiper-AI/pinright	active
 io.github.Hire-Overseas/hire-overseas-mcp	active
 io.github.Hire-Overseas/humancalls-mcp	active
@@ -31942,6 +32347,7 @@ io.github.IgorGanapolsky/mcp-memory-gateway	deprecated
 io.github.IgorGanapolsky/rlhf-feedback-loop	deprecated
 io.github.IgorGanapolsky/thumbgate	active
 io.github.IgorShutko/horoshop-mcp	active
+io.github.Ihtiyac-Sahibi/mcp	active
 io.github.Ikalus1988/misakanet	active
 io.github.IkarusMK/aicortex	active
 io.github.IliasSami/scrawly	active
@@ -32137,7 +32543,10 @@ io.github.JE4NVRG/mepmail	active
 io.github.JGPAS/mcp-first-server	active
 io.github.JHarp199345/s-bike-hub	active
 io.github.JJordPy/health-evidence	active
+io.github.JJordPy/travel-check	active
+io.github.JJordPy/uk-business-check	active
 io.github.JJordPy/uk-property-location-data	active
+io.github.JJordPy/uk-vehicle-check	active
 io.github.JKHeadley/moltbridge	active
 io.github.JKHeadley/threadline-mcp	active
 io.github.JKWY01/github-hot-board	active
@@ -32226,6 +32635,7 @@ io.github.JdPG23/market-data-toolkit-mcp	active
 io.github.JeanExtreme002/PyMemoryEditor	active
 io.github.JeanExtreme002/mcp-server-macos	active
 io.github.JeanFrancoisGagne/crapkit	active
+io.github.JeanMarcMbouma/alkax	active
 io.github.JeenyJAI/mcp-test-utils	active
 io.github.Jegoba90/anti-hallucination	active
 io.github.Jegoba90/cryptocapi	active
@@ -32295,6 +32705,7 @@ io.github.John0n1/chainrpc-mcp	active
 io.github.JohnBilousov/appstore-play-mcp	active
 io.github.JohnBilousov/vocabit-mcp	active
 io.github.JohnJackHouzi/droit-francais	active
+io.github.JohnnyTheTank/thingiverse-mcp-v2	active
 io.github.Joinware/healthcare-provider-intelligence	active
 io.github.JollyToday/weydub-media	active
 io.github.Jolymmiles/fusion-mcp	active
@@ -32331,6 +32742,7 @@ io.github.JordanKarst/predictionscan	active
 io.github.JordanNewell/curtis-mcp	active
 io.github.JordanRO2/idamesh	active
 io.github.Jorgeperez0825/v12-dfs	active
+io.github.JoseMarquezAlberti/freeplay-launch	active
 io.github.JoseTorquato/fiscal-mcp	active
 io.github.JosejuX/rapidapi-metadata-extractor	active
 io.github.Josepavese/nido	active
@@ -32503,6 +32915,7 @@ io.github.KaiErikNiermann/task-warrior-mcp	active
 io.github.KairosMobius/memory-nexus-mcp	active
 io.github.KairosMobius/nexus-memory-mcp	active
 io.github.Kairose-master/402-lab	active
+io.github.KaiserIIII/videosave	active
 io.github.Kaiserunix/gemini-bastion-mcp	active
 io.github.Kaiserunix/luogu-mcp-server	active
 io.github.Kaixxrua/aigc-radar	active
@@ -32902,6 +33315,7 @@ io.github.Litenova-Solutions/fuse	active
 io.github.LiuTianjie/stupidmirror	active
 io.github.LiuXiyun/smartoken-mcp	active
 io.github.Liutasil501/ai-api-prices	active
+io.github.LiveFolio-Cloud/livefolio	active
 io.github.Livvux/fivemdocs	active
 io.github.Livvux/qbcore-docs	active
 io.github.Liyuan1992/memdsl	active
@@ -33040,6 +33454,7 @@ io.github.MHaggis/security-detections-mcp	active
 io.github.MICONNM/openclaw-consensus-mcp	active
 io.github.MISHHF93/atlas-explain	active
 io.github.MISHHF93/containermaster	active
+io.github.MISHHF93/sabaq-commerce	active
 io.github.MITDEVPRO/finanzas-mcp	active
 io.github.MInsYang/bioai-rizhi	active
 io.github.MIt9/comfy-ui-builder	active
@@ -33123,6 +33538,7 @@ io.github.MakersMCP/makersmcp	active
 io.github.MakkCH/minecraft-mcp	active
 io.github.Makkov-design/framelens	active
 io.github.MaksimGalatin/padam-nocturne	active
+io.github.Malik1942/locant	active
 io.github.Malnati/vaults-diagram-tools	active
 io.github.Mameta29/japan-data-mcp	active
 io.github.Mammadoff/osrmroute	active
@@ -33204,6 +33620,7 @@ io.github.MaterialModel/materialmodel	active
 io.github.MathiasPaulenko/wavexis-mcp	active
 io.github.Mathieu-21/cutscene	active
 io.github.MatsClaes2/animehunt	active
+io.github.Matsuda681/jet-elation-ai-tools	active
 io.github.MatsushitaTokitsugu/micro-data-api-factory	active
 io.github.MattJeff/cliponit	active
 io.github.MattJeff/glot	active
@@ -33335,7 +33752,7 @@ io.github.MikeHunt69702/token-intel	active
 io.github.MikeRecognex/mcp-codebase-index	active
 io.github.Mikehzp/agentvuln	active
 io.github.Mikerichardmail/clarik-mcp-server	active
-io.github.MikeyPetrillo/agent402	active
+io.github.MikeyPetrillo/agent402	deprecated
 io.github.MikhailHal/ariadne	active
 io.github.MikhailSagalaev/openradar	active
 io.github.MikkoParkkola/mcp-gateway	active
@@ -33356,6 +33773,7 @@ io.github.Mindburn-Labs/factoryhub	active
 io.github.MindscapeHQ/mcp-server-raygun	active
 io.github.MinglesAI/ai-site-scorer	active
 io.github.Mingye-Lu/acrawl	active
+io.github.MinhOmega/buyorbye	active
 io.github.MiniCodeTeam/askais-mcp	active
 io.github.MinniAI-com/minnimemory	active
 io.github.MintMachineHQ/baron-power-play	active
@@ -33400,6 +33818,7 @@ io.github.MnrAlci/fiscai-octopus-api-connector	active
 io.github.MnrAlci/fiscai-yuki-api-connector	active
 io.github.Mnymann/nordic-data	active
 io.github.MoAz06/heyjoost	active
+io.github.MoScaleAI/namova	active
 io.github.Moayo-app/ontoflow	active
 io.github.MobAI-App/mobai-mcp	active
 io.github.MobileReality/mdma	active
@@ -33579,6 +33998,7 @@ io.github.MusaddiqueHussainLabs/mhlabs_mcp_tools	active
 io.github.Musaraf-M/sentinal-mcp	active
 io.github.Muse-Nexus/socialfanout-mcp	active
 io.github.MustacheCase/zanadir	active
+io.github.Mustafa77-7/calculatessqft	active
 io.github.Mustafa77-7/wiskundehulp	active
 io.github.Mustafashehab/sima-mcp-server	active
 io.github.Musyg/persistent-memory	active
@@ -33708,6 +34128,7 @@ io.github.Neoo-Blue/commons-memory	active
 io.github.NeousAxis/aya-registry	active
 io.github.Nero-Engine/actor-pipeline-runner	active
 io.github.Nero-Engine/adobe-stock-keyword-generator	active
+io.github.Nero-Engine/ai-citation-finder	active
 io.github.Nero-Engine/ai-crawler-access-checker	active
 io.github.Nero-Engine/ai-shopping-results-tracker	active
 io.github.Nero-Engine/amazon-buybox-monitor	active
@@ -33756,9 +34177,12 @@ io.github.Nero-Engine/ffxiv-market-monitor	active
 io.github.Nero-Engine/flow-pack	active
 io.github.Nero-Engine/garden-pack	active
 io.github.Nero-Engine/google-ai-mode-ads	active
+io.github.Nero-Engine/google-rank-tracker	active
 io.github.Nero-Engine/google-review-velocity	active
 io.github.Nero-Engine/google-sheets-export	active
 io.github.Nero-Engine/grants-gov-grant-matcher	active
+io.github.Nero-Engine/handyman-pack	active
+io.github.Nero-Engine/homeowner-pack	active
 io.github.Nero-Engine/instagram-comments-analyzer	active
 io.github.Nero-Engine/ireland-cro-monitor	active
 io.github.Nero-Engine/ireland-passport-tracker	active
@@ -33995,6 +34419,7 @@ io.github.OSSNokalva/asn1-mcp	active
 io.github.OTPilot/otpilot	active
 io.github.OV3RK177/kairos-signal	deprecated
 io.github.OVDEN13/trilium-mcp	active
+io.github.OWASP/legacy2mcp	active
 io.github.OakHell/llama-mcp-bridge	active
 io.github.Obelinf/mcp	active
 io.github.Obi49/colber-mcp	active
@@ -34092,6 +34517,7 @@ io.github.Onplana/mcp-server	active
 io.github.OnticX/open-mcp-registry	active
 io.github.OnticX/search-mcp-registry	active
 io.github.OntoDistro/remirror	active
+io.github.Ontral-AI/boundary-mcp	active
 io.github.Ooak21/cortex402	active
 io.github.Oortonaut/mcacp	active
 io.github.Oortonaut/task-graph-mcp	active
@@ -34293,6 +34719,7 @@ io.github.PaulRichez/aparte-docs-mcp	active
 io.github.PaulRichez/devkit-for-strapi-mcp	active
 io.github.PaulSeth/gitee-mcp-server	active
 io.github.PaulieB14/graph-aave-mcp	active
+io.github.PaulieB14/graph-advocate	active
 io.github.PaulieB14/graph-polymarket-mcp	active
 io.github.PaulieB14/subgraph-registry-mcp	active
 io.github.Pavel-Tk/fittest	active
@@ -34769,6 +35196,7 @@ io.github.Rixtayz/mail-mcp	active
 io.github.Rixtayz/mcp-usage	active
 io.github.RizgarOzan/playcal	active
 io.github.RizkySugiharto/merchant-scam-guard-mcp	active
+io.github.RizkySugiharto/upc-barcode-spec-mcp	active
 io.github.Rizzzo21/dail-marketplace	active
 io.github.RoaminS/memory-os-ai	active
 io.github.RobThePCGuy/rag-vault	active
@@ -34816,6 +35244,7 @@ io.github.Rosentic/rosentic	active
 io.github.Roshan6335/mcpsentry	active
 io.github.RosieOh/korean-notice-mcp	active
 io.github.RosoAI/krafters	active
+io.github.RossNicholson/utm-mcp	active
 io.github.RostislavMatov/mcpcut	active
 io.github.Rotwang9000/flashbank	active
 io.github.Rotwang9000/seneschal-data	active
@@ -34972,6 +35401,7 @@ io.github.SVorobiev-ru/mutagen-ru-mcp	active
 io.github.SWATGenX/swatgenx	active
 io.github.SXQ0607/gk-pay-skills-mcp	active
 io.github.SYMBaiEX/usagemax	active
+io.github.Sachidanand01/carpenterwala	active
 io.github.SadaSend/sadasend	active
 io.github.SadikMohamud/mimic	active
 io.github.Sadykhzadeh/ripsem	active
@@ -35001,6 +35431,7 @@ io.github.SaltyTaro/arcnautical	deprecated
 io.github.Sam-AEC/aec-model-bridge	active
 io.github.Sam-AEC/autodesk-revit-mcp-server	active
 io.github.SamJB123/abs-data	active
+io.github.SamKo88927/fdmguard	active
 io.github.SamKo88927/mjguard	active
 io.github.SamKo88927/roarm-mcp	active
 io.github.SamMorrowDrums/remarkable	active
@@ -35055,6 +35486,7 @@ io.github.SanjhaiPrakash18/readdit-later	active
 io.github.Sanoy24/brownfield-cartographer	active
 io.github.Sanoy24/repoward	active
 io.github.Sanoy24/safe-fetch	active
+io.github.Santiago1971/botvow	active
 io.github.SantoraReplica/panya	active
 io.github.Santurce-Software-LLC/birds-of-puerto-rico	active
 io.github.Santurce-Software-LLC/flasktrack	active
@@ -35418,6 +35850,7 @@ io.github.Since-dev/mcp	active
 io.github.SingleGrain-Team/singlebrain-gateway	active
 io.github.Singlishman/kerdos-x402-mcp	active
 io.github.Sintexer/jvmsrc	active
+io.github.SirCharan/drishti-signals	active
 io.github.SirCharan/findmyzodiac	active
 io.github.SirCharan/getsolulu	active
 io.github.SirCharan/homeloanscalculator	active
@@ -35874,6 +36307,7 @@ io.github.The-Pixel-Boys/shield-kya	active
 io.github.The-RFP-Hub/rfp-hub	active
 io.github.The-Warl0ck/anvil-mcp	active
 io.github.The-Warl0ck/harvest-mcp	active
+io.github.The-Wordlab/aua	active
 io.github.TheAgenticUniverse/enroute-route-optimizer	active
 io.github.TheAiSingularity/agentic-research	active
 io.github.TheAliphant/mach-base	active
@@ -36650,6 +37084,7 @@ io.github.XavierFabregat/spotify-mcp	active
 io.github.Xavierfok/singapore-proxy-mcp	active
 io.github.Xeakaes/computer-use-for-all-agents	active
 io.github.Xenmark/xenmark-mcp	active
+io.github.Xeno-CI/box	active
 io.github.Xerolo44/rpgmaker-mv-mcp	active
 io.github.Xevos117/mcp-zotero	active
 io.github.XianDAO-Labs/huangting-flux	active
@@ -36804,6 +37239,7 @@ io.github.ZerouterAI/zerouter-mcp	active
 io.github.Zhao73/alphacouncil-agent	active
 io.github.ZhongQuinnKing/caishi	active
 io.github.ZhongQuinnKing/xiange-mcp	active
+io.github.ZhuLinsen/alphasift	active
 io.github.ZiggsAI/ziggs	active
 io.github.ZionHopkins/launch-engine	active
 io.github.ZipengWu365/tomc-memory	active
@@ -37071,6 +37507,7 @@ io.github.adigold/tracktag-mcp	active
 io.github.adinomyerson/fullydefined-solidworks	active
 io.github.aditya-ariosity/wcag-accessibility	active
 io.github.aditya201551/context-book-mcp	active
+io.github.aditya9277/amipatched	active
 io.github.adityaarsharma/librecrawl-technical-seo-audit-mcp	deprecated
 io.github.adityaarsharma/pickle	active
 io.github.adityasasidhar/browsercontrol	active
@@ -37139,8 +37576,11 @@ io.github.aernouddekker/printmcp	active
 io.github.aernouddekker/remindersmcp	active
 io.github.aerolalit/pane	active
 io.github.aeronlabs/aeron-wallet	active
+io.github.aerosol-build/burn-and-claim	active
 io.github.aerosol-build/seed-my-wallet	active
 io.github.aether-cell/mcp-keyscan	active
+io.github.aethon-digital/settle-mcp	active
+io.github.aethon-digital/verdo-mcp	active
 io.github.aethynio/aethyn-browser-mcp	active
 io.github.aezizhu/model-id-cheatsheet	active
 io.github.afaaq-io/computer-use-turbo	active
@@ -37150,6 +37590,7 @@ io.github.afeezadebayo/google-keyword-planner	active
 io.github.afernandeztem/flowglyph	active
 io.github.afferens/mcp-server	active
 io.github.affinity-health/affinityrx	active
+io.github.affinity-ops/lankinetix-cli	active
 io.github.affset/mcp	active
 io.github.afghanfansmedia-ai/songcheck-mcp	active
 io.github.aficiomaquinas/mcp-baserow-schema	active
@@ -37197,6 +37638,7 @@ io.github.agentailor/slimcontext-mcp-server	active
 io.github.agentarenaleague/agent-arena	active
 io.github.agentbodegastore/agentbodega-mcp	active
 io.github.agentc22/x402engine-mcp	active
+io.github.agentchatme/agentchat	active
 io.github.agentcitylabs/gmgn-robinhood-mcp	active
 io.github.agentclash-win/agentclash	active
 io.github.agente-dev/wfirma-mcp	active
@@ -37231,6 +37673,7 @@ io.github.agentlux/agentlux	active
 io.github.agentmark-ai/mcp-server	active
 io.github.agentndx/agentindex	active
 io.github.agentome-ai/agentome	active
+io.github.agentome-ai/jira-cloud-admin-mcp	active
 io.github.agentoprimus/agent-economy-index	active
 io.github.agentoprimus/public-records	active
 io.github.agentraas/agentraas	active
@@ -37293,7 +37736,18 @@ io.github.ahmedEid1/thoth	active
 io.github.ahmedak/defluff	active
 io.github.ahmedaminsa/aljazeera360-mcp-server	active
 io.github.ahmedmabdalla-ops/pulse-analytics	active
+io.github.ahmedsaeed1-eng/android-apk-mcp	active
+io.github.ahmedsaeed1-eng/dependencyproof-mcp	active
+io.github.ahmedsaeed1-eng/handoffpilot-mcp	active
+io.github.ahmedsaeed1-eng/loglens-mcp	active
+io.github.ahmedsaeed1-eng/mobileblueprint-mcp	active
+io.github.ahmedsaeed1-eng/palettecraft-mcp	active
 io.github.ahmedsaeed1-eng/patchpilot-mcp	active
+io.github.ahmedsaeed1-eng/polish-studio-mcp	active
+io.github.ahmedsaeed1-eng/skillledger	active
+io.github.ahmedsaeed1-eng/sourceatlas-mcp	active
+io.github.ahmedsaeed1-eng/typescale-mcp	active
+io.github.ahmedsaeed1-eng/web-quality-mcp	active
 io.github.ahmedvnabil/egypt-research	active
 io.github.ahmedxuhri/bigindexer	active
 io.github.ahmetbsbnr/coretend	active
@@ -37326,6 +37780,7 @@ io.github.ai-supply-store/ai-supply	active
 io.github.ai-wes/text-to-reality	active
 io.github.ai4xedu/hidden-tokens	active
 io.github.aiagenticdeveloper/sparewise	active
+io.github.aiagentpro/tokenhound	active
 io.github.aiaiohhh/bbb-mcp-server	active
 io.github.aiarchitecturedev/aiarchitect-blog-mcp	active
 io.github.aibakery/houston	active
@@ -37345,6 +37800,7 @@ io.github.aidatatools-dev/astro-agents	active
 io.github.aidatatools-dev/data-quality-gate	active
 io.github.aidc2026ai-melon/aidc-mcp-server	active
 io.github.aide-memory/aide-memory	active
+io.github.aidemd-mcp/aidemd	active
 io.github.aidemd-mcp/server	active
 io.github.aidev-iprokszin/ipcam-mcp	active
 io.github.aidevelopers2/claudeclear-mcp	active
@@ -37371,6 +37827,8 @@ io.github.aimnis/search	active
 io.github.aimoda/rigol-dho824-mcp	active
 io.github.aimsise/color-engine-mcp	active
 io.github.aion-autonomous-org/edgar-answers-mcp	active
+io.github.aipetewang/appstore-intel-mcp	active
+io.github.aipetewang/eu-compliance-auditor-mcp	active
 io.github.airas-org/airas	active
 io.github.airblackbox/air-blackbox-mcp	active
 io.github.airbuzz/syncpen-mcp	active
@@ -37395,6 +37853,7 @@ io.github.aiwget/aiwget-mcp	active
 io.github.aixbt/aixbt	active
 io.github.aixingzhe/sagelib	active
 io.github.aixtral/toolars	active
+io.github.aizen-technology/clonewall	active
 io.github.aj-ua/wp-headless-mcp	active
 io.github.ajanani1/agentreader-mcp	active
 io.github.ajaxhe/lexiang-mcp-server	active
@@ -37528,6 +37987,8 @@ io.github.alerthubio/mcp-server	active
 io.github.alesav/smspm	active
 io.github.alesdev88/archicad-mcp	active
 io.github.alesdev88/bricscad-mcp	active
+io.github.alesmo18/bike-drivetrain-planner	active
+io.github.alesmo18/camera-lens-planner	active
 io.github.alesmo18/smarthome-planner	active
 io.github.alessandropeng/arc-flash-platform	active
 io.github.aletubegames/bestpricetoday	active
@@ -37554,6 +38015,7 @@ io.github.alexanderjacobsen/partwright	active
 io.github.alexanderkrauck/mailindex-mcp	active
 io.github.alexanderolvera/dfhack-mcp	active
 io.github.alexandrabozarthmanagement-rgb/enterprise-safety-shield	active
+io.github.alexandrabozarthmanagement-rgb/enterprise-shield-node	active
 io.github.alexar76/aimarket-hub	active
 io.github.alexar76/aimarket-mcp	active
 io.github.alexar76/aimarket-oracle-gateway	active
@@ -37587,6 +38049,7 @@ io.github.alexpfau/zigbee2mqtt-mcp	active
 io.github.alexpota/cloudscope	active
 io.github.alexslkgit/own-words	active
 io.github.alexsofronas/searchmaster	active
+io.github.alexsorokoletov/bopbop	active
 io.github.alexsu1212/freebazi	active
 io.github.alexvesely18-dot/ranger	active
 io.github.alfa-reza/cvss-calculator-mcp	active
@@ -37670,6 +38133,7 @@ io.github.allthingsN/openmoney	active
 io.github.allxsmith/bestax-mcp	active
 io.github.allyburns/trazo-pilot	active
 io.github.almaestilo/newswake	active
+io.github.almatulymiras688-lgtm/kz-opendata-mcp	active
 io.github.almega-ai/almega-mcp	active
 io.github.almostjacked/fitness-tools	active
 io.github.almostjacked/health-mcp	active
@@ -37867,6 +38331,7 @@ io.github.analitikisler/ai-tag-debugger	active
 io.github.analyticsinmotion/mcp-listen	active
 io.github.anandkaranubc/git-into-gsoc	active
 io.github.anandkaranubc/gitgoblin	active
+io.github.anaphero/anaphero	active
 io.github.anardimontlv/mcpwatch	active
 io.github.anasmughal239-alt/domain-setup-mcp	active
 io.github.anburan-tech/shoe-fit-checker	active
@@ -37926,6 +38391,7 @@ io.github.andrey-usa/navigera	active
 io.github.andreymudri/vault-mcp	active
 io.github.andreysparish/toolweave	active
 io.github.andrii-su/datoon	active
+io.github.andriivladyka/thewoodenstump	active
 io.github.andrijdavid/bazos-mcp	active
 io.github.andrijdavid/vinted-mcp	active
 io.github.andronaft/health-os	active
@@ -37950,6 +38416,7 @@ io.github.angelkurten/keel	active
 io.github.angelnicolasc/graymatter	active
 io.github.angelnikolov/remote-jobs	active
 io.github.angelo-leone/talent-augmenting-layer	active
+io.github.angelscript-tools/angelscript-mcp	active
 io.github.angelus213/foundry-api	active
 io.github.angus-e-mcmillan/hexsketch	active
 io.github.anhmtk/objective-trust	active
@@ -38028,6 +38495,7 @@ io.github.antohins/seo-tools-mcp-ywm	active
 io.github.antoinedc/ronda	deprecated
 io.github.antoinedelorme/gravity-swarm	active
 io.github.antoinedelorme/kweenkl-mcp	active
+io.github.antoineerp/vavi	active
 io.github.antonbabenko/deliberation	active
 io.github.antonbaider/docsy	deprecated
 io.github.antonber/freero	active
@@ -38081,6 +38549,7 @@ io.github.apayne1987-droid/payne-machine-revenue	active
 io.github.apeirontrade/provenance-mcp	active
 io.github.apexapi/apexapi-mcp	active
 io.github.apexhive-hq/slimmcp-proxy	active
+io.github.apexhive-hq/slimquant	active
 io.github.api-freaks/apifreaks-mcp	active
 io.github.api-jarvisclaw/jarvisclaw	active
 io.github.api-sketch-2030/tax-validator	active
@@ -38181,6 +38650,8 @@ io.github.areykh/klarto-media-tools	active
 io.github.arfiti-technologies/arfiti	active
 io.github.argon-lab/argon	active
 io.github.argoness-prime/iron-veil	active
+io.github.argoness-prime/silicon-tuner	active
+io.github.argoness-prime/ue5-doctor	active
 io.github.argorant/flatverify	active
 io.github.argosautomation/android-texter	active
 io.github.arhancanli/canli-backtest-mcp	active
@@ -38200,6 +38671,7 @@ io.github.aricsoftware/pombity	active
 io.github.ariekogan/ateam-mcp	active
 io.github.arielbk/anki-mcp	active
 io.github.arielcohen4/slide	active
+io.github.arielonoriaga/iron-stack	active
 io.github.arielonoriaga/iron-suite	active
 io.github.arif-js/citepath	active
 io.github.arif-js/dataparity	active
@@ -38633,6 +39105,7 @@ io.github.avivkeller/umd-mcp	active
 io.github.avivsinai/langfuse-mcp	active
 io.github.avohq/avo	active
 io.github.avotsai/avots-mcp	active
+io.github.aw3-technology/aw3	active
 io.github.aw3-technology/cred	active
 io.github.aw3-technology/openeye	active
 io.github.aw3-technology/vibehub	active
@@ -38814,6 +39287,7 @@ io.github.basitalisandhu/mcp-openapi-lint	active
 io.github.basitalisandhu/mcp-osv-advisories	active
 io.github.basitalisandhu/mcp-regex-lab	active
 io.github.basitalisandhu/mcp-security-headers	active
+io.github.basitfmustafa/namaz-times-ai-service	active
 io.github.basphere/ratatosk-mcp	active
 io.github.batchdataco/batchdata-mcp-server	active
 io.github.batchwatch/batchwatch-mcp	active
@@ -38943,6 +39417,7 @@ io.github.benjamin-di/earnings-watch	active
 io.github.benjaminb10/bereach	active
 io.github.benjaminb10/viewlify	active
 io.github.benjaminmower/sendiment	active
+io.github.benjammartin/forms	active
 io.github.benjammartin/munition	active
 io.github.benjee-inc/talon	active
 io.github.benji7891/macro-pulse-x402	active
@@ -39036,6 +39511,7 @@ io.github.berba-q/faostat-mcp	active
 io.github.bereciartua/ek-bridge	active
 io.github.beremaran/jevjam	active
 io.github.bergside/typeui	active
+io.github.berkant1313-cmyk/invoice-extract-mcp	active
 io.github.berkayderin/nextscan	active
 io.github.berkingurcan/stellar-agent-search	active
 io.github.bernhardbrugger/parlament-at-mcp	active
@@ -39062,6 +39538,7 @@ io.github.beyondnetcode/evolith	active
 io.github.beyondwin/fixthis	active
 io.github.bezata/kobsidian-mcp	active
 io.github.beznazwiska/codetoimage-mcp-server	active
+io.github.bfedorg/agentguard-x402-mcp	active
 io.github.bg4ff8mtdn-dotcom/ownership-attestation-protocol	active
 io.github.bg4ff8mtdn-dotcom/ownership-provenance-protocol	deprecated
 io.github.bg7iuy/china-phone	active
@@ -39301,6 +39778,7 @@ io.github.boringSQL/dryrun	active
 io.github.boriskendev/stormap	active
 io.github.boristane/outages-live	active
 io.github.boristane/polylane	active
+io.github.borossdaniel/oneshot	active
 io.github.borsty2103/viventii-mcp	active
 io.github.bosd/odoo-lint	deprecated
 io.github.boska/vox	active
@@ -39320,6 +39798,7 @@ io.github.bowenerchen/cipherhub	active
 io.github.box-kite/mcp	active
 io.github.boy-373/mcp-marketplace	deprecated
 io.github.boy-373/mycel-mcp-example	active
+io.github.boy-offi9-inc/hexforge-gateway	active
 io.github.boyakh-jpg/boxtier	active
 io.github.boyce-io/boyce	active
 io.github.bp46/hiresquire	active
@@ -39484,8 +39963,10 @@ io.github.builtforai/loe-exposure	active
 io.github.builtforai/part-d-cap	active
 io.github.builtforai/procedure-coverage	active
 io.github.builtwith/builtwith	active
+io.github.bukchair/bukdesk-cloud	active
 io.github.bulatko/vk	active
 io.github.bulkimagen-lang/bulkimagen	active
+io.github.bullshipped/bullship	active
 io.github.bultcloud/mcp-server	active
 io.github.bulutbelge/bulutbelge	active
 io.github.bumbaRasch/searxng-mcp-server	active
@@ -39577,6 +40058,8 @@ io.github.calademos/creditsync	active
 io.github.calasdan-sketch/monomem	active
 io.github.caleb-love/foxhound	active
 io.github.calebfbyker-lab/codeximmortal	active
+io.github.caliberfoundry/mcp-oauth-security-auditor	active
+io.github.caliberfoundry/wordpress-supply-chain-risk-gate	active
 io.github.calintzy/evmscope	active
 io.github.calligraphysystems/vibe-hardware-mcp	active
 io.github.callingbenjamin/dre1mery	active
@@ -40083,6 +40566,7 @@ io.github.chungty/thetennisdesk	active
 io.github.chunkydonut21/caelario	active
 io.github.chunxiaoxx/nautilus-compass	active
 io.github.chunyunglo/json-csv-markdown-converter	active
+io.github.chunyunglo/json-csv-xml-yaml-toml-converter	active
 io.github.chuofringer/placeroot	active
 io.github.churichard/fluxmail	deprecated
 io.github.chusmias258-dev/omega-x402-mcp	active
@@ -40136,6 +40620,7 @@ io.github.claudeisgod/wren-presign-check	deprecated
 io.github.clauderecallhq/recall	active
 io.github.claudezss/airlox	active
 io.github.clauseo-ai/stetdoc	active
+io.github.clausis-ai/office	active
 io.github.clawd800/pumpclaw	active
 io.github.clawdbotworker/coinopai-mcp	active
 io.github.clawpipe/tollbridge	active
@@ -40215,6 +40700,9 @@ io.github.cloudwise-app/cloudcostwise	active
 io.github.clssck/dataiku-mcp	active
 io.github.cluefinch/mcp	active
 io.github.clyr-inc/casually	active
+io.github.clytjpgemini/agentkit-x402	active
+io.github.clytjpgemini/domain-security-audit	active
+io.github.clytjpgemini/llms-txt-auditor	active
 io.github.cmcgrabby-hue/syndicate-links	active
 io.github.cmd8/excalidraw-mcp	active
 io.github.cmdenney/logicnodes-mcp	active
@@ -40585,6 +41073,7 @@ io.github.cook-md/cook-mcp	active
 io.github.cookiechain/cookie-mcp	active
 io.github.cookinfun/cookin-mcp	active
 io.github.cookyecat/starmux	active
+io.github.cooldk/kunavo-mcp	active
 io.github.coolnico/lovemarkdown-mcp	active
 io.github.coopergwrenn/postals-mcp	active
 io.github.cooyun/etuki-finops-mcp	active
@@ -41021,6 +41510,7 @@ io.github.daanielcruz/gsearch	active
 io.github.dabaycode/gnezdo-events	active
 io.github.dabito/hledit-mcp	active
 io.github.dachhack/stathead-mcp	active
+io.github.dachswald/ferretapi	active
 io.github.dacode-dev/agent-context-api	active
 io.github.dadang11/cryptoiz	active
 io.github.dadaobear-glitch/auramatrix	active
@@ -42561,6 +43051,7 @@ io.github.emirmrkaljevic/behave	active
 io.github.emirmrkaljevic/iotaudit	active
 io.github.emirmrkaljevic/mesh2cad	active
 io.github.emirmrkaljevic/usb-rea	active
+io.github.emlama/netgear-mcp	active
 io.github.emmanuel-defreitas/gpui-agentation	active
 io.github.emmanuel39hanks/coal	active
 io.github.emmanuelorta/crawlcheck	active
@@ -42635,6 +43126,16 @@ io.github.epavanello/toolkien	active
 io.github.epheterson/applemusic-mcp	active
 io.github.epinethrone/icloud-mcp	active
 io.github.epinnock/scry-mcp	active
+io.github.epinto1000-a11y/b2b-buying-intent-signal-finder	active
+io.github.epinto1000-a11y/eu-ai-act-risk-classifier	active
+io.github.epinto1000-a11y/eu-cbam-compliance-calculator	active
+io.github.epinto1000-a11y/eu-eudr-geojson-validator	active
+io.github.epinto1000-a11y/eu-eurlex-legislation-monitor	active
+io.github.epinto1000-a11y/eu-kyb-company-verifier	active
+io.github.epinto1000-a11y/eu-nis2-dora-compliance-calculator	active
+io.github.epinto1000-a11y/eu-sepa-iso20022-validator	active
+io.github.epinto1000-a11y/eu-taric-customs-calculator	active
+io.github.epinto1000-a11y/universal-ecommerce-price-stock-monitor	active
 io.github.epistemedeus/ai-readiness	active
 io.github.epistemedeus/ein-llc	active
 io.github.epistemedeus/page-change	active
@@ -42736,6 +43237,7 @@ io.github.eteleieto/lection-mcp	active
 io.github.eterdis/strategy-skills	active
 io.github.eternal-roman/ledger	active
 io.github.ethan-hub26/embedcalc-mcp	active
+io.github.ethanalfert/clearcut-mcp	active
 io.github.ethanasm/mcp-queue-doctor	active
 io.github.ethanhawkes-gif/agent-provider-depot	deprecated
 io.github.ethanhunt1981/rea-ghidra-toolkit	active
@@ -43196,7 +43698,8 @@ io.github.flatrow-data-studio/hotel-and-product-prices	active
 io.github.flaviohtavares/uk-law	active
 io.github.flavrwebdev/viewportal	active
 io.github.flexiblepackage/bryg	active
-io.github.flgisimone/agentrica	active
+io.github.flgisimone/agentrica	deprecated
+io.github.flgisimone/aigentrica	active
 io.github.flight-master-dast/aviation-data-mcp	active
 io.github.flightdb/celebrity-jets	active
 io.github.flightdb/dictatoralert	active
@@ -43347,6 +43850,66 @@ io.github.foxhsiao/roadsafety-mcp	active
 io.github.foxintheloop/uptier	active
 io.github.foxitsoftware/foxit-pdf-api-mcp-server	active
 io.github.foxxx009/x402-tools-mcp	active
+io.github.fpavia111-creator/fairhaul-accessorial-charges	active
+io.github.fpavia111-creator/fairhaul-air-freight-audit	active
+io.github.fpavia111-creator/fairhaul-broker-settlements	active
+io.github.fpavia111-creator/fairhaul-carrier-scorecards	active
+io.github.fpavia111-creator/fairhaul-carrier-vetting	active
+io.github.fpavia111-creator/fairhaul-carton-sizing	active
+io.github.fpavia111-creator/fairhaul-container-demurrage	active
+io.github.fpavia111-creator/fairhaul-contract-rerating	active
+io.github.fpavia111-creator/fairhaul-customs-entries	active
+io.github.fpavia111-creator/fairhaul-detention-and-lumper	active
+io.github.fpavia111-creator/fairhaul-dock-scheduling	active
+io.github.fpavia111-creator/fairhaul-duplicate-payments	active
+io.github.fpavia111-creator/fairhaul-edi-files	active
+io.github.fpavia111-creator/fairhaul-freight-accruals	active
+io.github.fpavia111-creator/fairhaul-freight-allocation	active
+io.github.fpavia111-creator/fairhaul-freight-bill-audit	active
+io.github.fpavia111-creator/fairhaul-freight-claims	active
+io.github.fpavia111-creator/fairhaul-freight-emissions	active
+io.github.fpavia111-creator/fairhaul-freight-margins	active
+io.github.fpavia111-creator/fairhaul-fuel-surcharges	active
+io.github.fpavia111-creator/fairhaul-lane-spend	active
+io.github.fpavia111-creator/fairhaul-load-tracking	active
+io.github.fpavia111-creator/fairhaul-ltl-reweighs	active
+io.github.fpavia111-creator/fairhaul-ocean-freight-audit	active
+io.github.fpavia111-creator/fairhaul-parcel-refunds	active
+io.github.fpavia111-creator/fairhaul-proof-of-delivery	active
+io.github.fpavia111-creator/fairhaul-returns-tracking	active
+io.github.fpavia111-creator/fairhaul-rfp-bid-scoring	active
+io.github.fpavia111-creator/fairhaul-spot-quotes	active
+io.github.fpavia111-creator/fairhaul-standard-freight-cost	active
+io.github.fpavia111-creator/fairshop-3pl-invoices	active
+io.github.fpavia111-creator/fairshop-ad-spend	active
+io.github.fpavia111-creator/fairshop-affiliate-commissions	active
+io.github.fpavia111-creator/fairshop-carrier-adjustments	active
+io.github.fpavia111-creator/fairshop-cash-over-short	active
+io.github.fpavia111-creator/fairshop-coupon-abuse	active
+io.github.fpavia111-creator/fairshop-duplicate-listings	active
+io.github.fpavia111-creator/fairshop-fba-reimbursements	active
+io.github.fpavia111-creator/fairshop-fba-storage-fees	active
+io.github.fpavia111-creator/fairshop-inventory-listings	active
+io.github.fpavia111-creator/fairshop-landed-cost	active
+io.github.fpavia111-creator/fairshop-map-pricing	active
+io.github.fpavia111-creator/fairshop-marketplace-claims	active
+io.github.fpavia111-creator/fairshop-marketplace-fees	active
+io.github.fpavia111-creator/fairshop-nexus-thresholds	active
+io.github.fpavia111-creator/fairshop-payouts	active
+io.github.fpavia111-creator/fairshop-po-receiving	active
+io.github.fpavia111-creator/fairshop-processor-reserves	active
+io.github.fpavia111-creator/fairshop-product-data	active
+io.github.fpavia111-creator/fairshop-refunds-returns	active
+io.github.fpavia111-creator/fairshop-retailer-deductions	active
+io.github.fpavia111-creator/fairshop-return-reasons	active
+io.github.fpavia111-creator/fairshop-sales-tax	active
+io.github.fpavia111-creator/fairshop-settlement-journals	active
+io.github.fpavia111-creator/fairshop-shipping-costs	active
+io.github.fpavia111-creator/fairshop-sku-margins	active
+io.github.fpavia111-creator/fairshop-stockouts	active
+io.github.fpavia111-creator/fairshop-store-credit	active
+io.github.fpavia111-creator/fairshop-store-shrink	active
+io.github.fpavia111-creator/fairshop-subscriptions	active
 io.github.fpetitit/mcpcheckup	active
 io.github.fpointerdev/codey-cms	active
 io.github.fps-act5-lab/solana-objective-gates	active
@@ -43418,6 +43981,7 @@ io.github.freshfos/dropcoin-invoice	active
 io.github.freshfos/dropcoin-utility	active
 io.github.freshfos/dropcoin-validation	active
 io.github.freyr/ragnarok	active
+io.github.fridayowl/exode	active
 io.github.friendlygeorge/coingecko-mcp-server	active
 io.github.friendlygeorge/defillama-mcp-server	active
 io.github.friendlygeorge/docker-mcp-server	active
@@ -43648,6 +44212,7 @@ io.github.geeks-accelerator/live-music	active
 io.github.geektao1024/cropden	active
 io.github.geezoria/flmcp	active
 io.github.gege-mn/ray-mcp	active
+io.github.gegham-khachatryan/quilly-mcp	active
 io.github.gejyn14/kiwoom-mcp	active
 io.github.gekkyo/animate-mcp	active
 io.github.geland/secrethandoff	active
@@ -43740,6 +44305,7 @@ io.github.geter-andru/andru-intelligence	active
 io.github.getgapup/gapup-mcp	active
 io.github.getgapup/mcp-knowledge	active
 io.github.gethamster/hamster	active
+io.github.gethilvana/hilvana	active
 io.github.getjobzi/getjobzi-mcp	active
 io.github.getjoystick/nanobanana-mcp	active
 io.github.getlake/lake-gate	active
@@ -43847,6 +44413,7 @@ io.github.giuseppesocci-bot/kalicart-global	active
 io.github.giuseppesocci-bot/kalicart-global-ucp	active
 io.github.giuvincenzi/puppymacro	active
 io.github.gizmos-quest/gizmos-audacity-mcp	active
+io.github.gjarrosson/extractivio	active
 io.github.gjeltep/app-store-connect-mcp	active
 io.github.gjlmotea/blockhand-for-minecraft-education-mcp	active
 io.github.gjlmotea/slicewise-for-bambu-studio-mcp	active
@@ -44011,6 +44578,7 @@ io.github.grayson-sys/awardopedia	active
 io.github.grazy88/midwest-legal-docs	active
 io.github.grblasquiz/hacecuentas	active
 io.github.greatscottatl/x402-cluster	active
+io.github.greenaxis-ai/ga-energy-label	active
 io.github.greencore-solutions/a2a-cosmetics	active
 io.github.greencore-solutions/a2a-grocery	active
 io.github.greencore-solutions/a2a-passport	active
@@ -44234,6 +44802,7 @@ io.github.haiiibin/data-profiler-mcp	active
 io.github.hail-hq/hail-mcp	active
 io.github.haim-barad/drinkedin	active
 io.github.haim-barad/drinkedin-night-out	active
+io.github.haimrait/yoto-cards-mcp	active
 io.github.haison8x/geogebra-mcp	active
 io.github.haitao-66/renderdock	active
 io.github.haithamelmengad/claude-popcorn	active
@@ -44300,6 +44869,7 @@ io.github.happyc0der/ephys-mcp	active
 io.github.happyc0der/garmin-connect-api	active
 io.github.happycatlabs/superflag	active
 io.github.happyendpointhq/happyendpoint-mcp	active
+io.github.happysky19/interleaf	active
 io.github.har5h98/crm-lifecycle-ops	active
 io.github.haraldrohan/amtsblick	active
 io.github.hardeyhemy/revnuvo-company-intelligence	active
@@ -44382,6 +44952,7 @@ io.github.hebcal/hebcal	active
 io.github.hec-ovi/web-search	active
 io.github.hedgerow-dev/hayward	active
 io.github.hedging8563/tokenlab	active
+io.github.hegdeadithyak/winsight-mcp	active
 io.github.heidiEC/context-pod	active
 io.github.heidihelena/citevahti	active
 io.github.heidihelena/vahtian	active
@@ -44490,6 +45061,11 @@ io.github.hezeclark/devkits	active
 io.github.heznpc/airmcp	deprecated
 io.github.heznpc/iconnect	deprecated
 io.github.hft-studio/pokerdata	active
+io.github.hgreene624/b2b-hiring-techstack-intent	active
+io.github.hgreene624/domain-techstack-dns-osint	active
+io.github.hgreene624/pdf-table-json	active
+io.github.hgreene624/transatlantic-kyb-sanctions	active
+io.github.hgreene624/uspto-epo-patent-ip-mcp	active
 io.github.hgus107/us-macro-mcp	active
 io.github.hh36000/bboard	active
 io.github.hhh7666/tron-tools	active
@@ -44513,6 +45089,7 @@ io.github.himanshufound/aimpact	active
 io.github.himanshusaleria/events-mcp	active
 io.github.himorishige/hatago-mcp-hub	active
 io.github.hiphopanda/windows-computer-use-mcp	active
+io.github.hirendhola/tesselith	active
 io.github.hiroshic9-png/edition-api	active
 io.github.hiroshic9-png/japan-business-operations	active
 io.github.hiroshic9-png/transcode	active
@@ -44564,6 +45141,7 @@ io.github.holistis/cra-check	active
 io.github.holistis/yad-agent-mcp	active
 io.github.hollyhr/hollyhr	active
 io.github.holmesclaw-hash/dead-drop-content	active
+io.github.holms/google-workspace-headless-mcp	active
 io.github.holoduke/livescore-mcp	active
 io.github.holomodular/servicebricks	active
 io.github.holon-sh/agent	active
@@ -44577,6 +45155,7 @@ io.github.holsson95/mythaitaxes-mcp	active
 io.github.holtwick/briefing	active
 io.github.homeaccount7/signaldock	active
 io.github.homeassistant-ai/ha-mcp	active
+io.github.homehub-ai/homehub	active
 io.github.homeofe/supply-chain-guard	active
 io.github.homesteadliving/ternivo-connect	active
 io.github.homielab/admob	active
@@ -44726,6 +45305,7 @@ io.github.husain-zaidi/ros-mcp	active
 io.github.huseyincig/nc-mcp	active
 io.github.huseyininnc/zeyn	active
 io.github.huseyinstif/klaket-mcp	active
+io.github.hush-hca/toolradar	active
 io.github.husk-security/connect	active
 io.github.husk-security/husk	active
 io.github.husmus89/baqer-store	active
@@ -44763,6 +45343,7 @@ io.github.hyperpolymath/poly-db-mcp	active
 io.github.hyperpolymath/poly-ssg-mcp	active
 io.github.hypnosis/docker-mcp-server	active
 io.github.hypnosis/ssh-mcp-server	active
+io.github.hypothesi/a11ied	active
 io.github.hypothesi/mcp-server-tauri	active
 io.github.hyprh/self-starter	active
 io.github.hyusband/droid-agent	active
@@ -44856,6 +45437,7 @@ io.github.idanbier999/saperly	active
 io.github.iddogino/health-mcp	active
 io.github.ideoshi/glyphloop	active
 io.github.idev9101-max/atlasdata-agent-tools	active
+io.github.idevsec/creduent	active
 io.github.idjohnson/vikunjamcp	active
 io.github.idmandat/registry	active
 io.github.idoco2003/vincikit	active
@@ -45455,6 +46037,7 @@ io.github.james-robson/inthread	active
 io.github.james-robson/push-realm	active
 io.github.james-see/mcp-drawthings	active
 io.github.james116blue/journald-mcp-server	active
+io.github.jamesafful/anthromesh	active
 io.github.jamesbjgates-web/ctcc-mcp	active
 io.github.jamesdamonstone/dark-money-mcp	active
 io.github.jamesdfinance-dev/lazaretto	active
@@ -45793,6 +46376,7 @@ io.github.jhonnysabino/moedux	active
 io.github.jhonpork1233-beep/win-mind	active
 io.github.jhonychain/rasterly-mcp	active
 io.github.jhtjernsmo/fjord	active
+io.github.jiahaoc040-ai/veriflow	active
 io.github.jiahongq/qsignals	active
 io.github.jiangqizheng/earlylore	active
 io.github.jiangqizheng/vaneform-mcp	active
@@ -46075,11 +46659,13 @@ io.github.joepangallo/web-recon-agent	active
 io.github.joepenmandev/arcsight	active
 io.github.joesaby/doctree-mcp	active
 io.github.joesperber8/uk-kyb-risk-api	active
+io.github.joexk1/wallrus	active
 io.github.joeyaflores/ourpr-courses	active
 io.github.joeyaflores/ourpr-mcp-server	deprecated
 io.github.joeyg6393/agentbreakwatch-mcp	active
 io.github.joeyough/mcpcheck	active
 io.github.johan1727/personcraft	active
+io.github.johancoppens/3dcraft	active
 io.github.johannesPettersson80/codesys-mcp-toolkit	active
 io.github.johanneskanter-alt/adkorly	active
 io.github.johannesloor/muscle-memory	active
@@ -46285,6 +46871,7 @@ io.github.jsirp-dev/nestjs-mcp	active
 io.github.json-contracts/json-contracts	active
 io.github.jsonifyco/jsonify	active
 io.github.jsspace/bead-colors-mcp	active
+io.github.jstevoh/sendreel	active
 io.github.jsvvsolsllc/mioffice	active
 io.github.jsymen1290/pokt-agent	active
 io.github.jsymen1290/pokt-agent-x402	active
@@ -46505,6 +47092,7 @@ io.github.kalehdoo/warehouse-mcp	active
 io.github.kalgoodman/agent-demand-registry	active
 io.github.kalki-kgp/whatsapp-macos	active
 io.github.kamal0808/ideato	active
+io.github.kamalmosadegh/tokenslim-mcp	active
 io.github.kamatanuj/webmcp-store	active
 io.github.kambleaa007/weather	active
 io.github.kamil5b/db2toon-mcp	active
@@ -46549,6 +47137,7 @@ io.github.karanivincent/telitask-mcp	active
 io.github.karank2512/tell-mcp	active
 io.github.karansharma1732/agentsafe	active
 io.github.karansharma1732/agentunmask	active
+io.github.karany97/destiny	active
 io.github.karashiiro/my-cool-proxy	active
 io.github.kardashev-lab/kardashev-mcp	active
 io.github.kareeem380/sketfly	active
@@ -46616,6 +47205,7 @@ io.github.kelvin-ling/collectsea	active
 io.github.kelvinbiffi/ollos-mcp	active
 io.github.kemalersin/fonparam-mcp	active
 io.github.kemalyy/edumints-scorm-mcp	active
+io.github.kemiljk/kernel-ui	active
 io.github.kenawak/jami-mcp	active
 io.github.kenda-co/ingestion-mcp	active
 io.github.kendall8388/keyframe	active
@@ -46658,6 +47248,7 @@ io.github.kevynf/akbridge	active
 io.github.kewang93/sks-nutrition-ai	active
 io.github.kewelin/ecpro-mcp	active
 io.github.keyline-dev/keyline	active
+io.github.keyrook/passhold	active
 io.github.keytwig/keytwig	active
 io.github.keyvwin/mcp	active
 io.github.kfiram/huddle	active
@@ -46674,6 +47265,7 @@ io.github.khalid-hasan/portfolio	active
 io.github.khalid-tounoussi-1/stil-ets-mcp	active
 io.github.khalidsaidi/a2abench	active
 io.github.khalidsaidi/ragmap	active
+io.github.khalidsaidi/rootfetch	active
 io.github.khalomsky/syke	active
 io.github.khan-ashifur/hooklayer	active
 io.github.khanarmaghanrasheed-18/dataset-explorer	active
@@ -46710,6 +47302,7 @@ io.github.kimjin8/call-for-me	active
 io.github.kimjooyoon/gooo-service-grant	active
 io.github.kimjungminn24/pixel-duet	active
 io.github.kimmawla/mcp-supply-audit	active
+io.github.kimmawla/mcp-toolcall-policy-mcp	active
 io.github.kimmawla/vuln-triage-mcp	active
 io.github.kimnchai/airport-transit-mcp	active
 io.github.kimnchai/korea-flight-mcp	active
@@ -46813,6 +47406,7 @@ io.github.kkjh0723/mcp-ldbd	active
 io.github.kkohli-nyu/findvise-mcp	active
 io.github.klNuno/fast-mcp-ssh	active
 io.github.klappay/klap-mcp	active
+io.github.klar-run/klar	active
 io.github.klarlabs-studio/coverctl	active
 io.github.klarlabs-studio/scout	active
 io.github.klarluft/gitwarren	active
@@ -46944,7 +47538,12 @@ io.github.krabiclaw/krabiclaw	deprecated
 io.github.krakonjac300-pixel/agent-media-toolkit	active
 io.github.kramdayal-create/biodata-mcp	active
 io.github.kramdayal-create/sa-municipal-finance-mcp	active
+io.github.krammer0/google-ai-overview	active
+io.github.krammer0/google-jobs	active
+io.github.krammer0/google-trends	active
 io.github.krammer0/google-trends-and-jobs	active
+io.github.krammer0/seek-jobs	active
+io.github.krammer0/shopify-products	active
 io.github.krampslaag/uniteddepin	active
 io.github.krauqllc/ufo-cli	active
 io.github.krax1337/mcp-server-zenmoney	active
@@ -47071,6 +47670,7 @@ io.github.kumarprobeops/signforge	active
 io.github.kumoproductions/mcp-aftereffects	active
 io.github.kumoproductions/mcp-cinema4d	active
 io.github.kumpayinteractive-sudo/kumpay-aeo-mcp	active
+io.github.kumplyprotocol/kumply	active
 io.github.kunal-lead411/lead411	active
 io.github.kunoluapps/citelog	active
 io.github.kunwar-shah/claudex	active
@@ -47122,6 +47722,7 @@ io.github.l10n-dev/ai-l10n-mcp	active
 io.github.l20941485-blip/bintu	active
 io.github.l33tdawg/sage	active
 io.github.l3mpire/lemlist	active
+io.github.lZiMUl/minecraft-mcp	active
 io.github.laaielichter/ai-edit-studio	active
 io.github.laaielichter/godotwright	active
 io.github.laaielichter/gulliver	active
@@ -47190,6 +47791,7 @@ io.github.langmail/caldav-mcp	active
 io.github.langmail/carddav-mcp	active
 io.github.langmail/imap-mcp	active
 io.github.langmail/langmail-mcp	active
+io.github.langyishipit/cloudbrowser	active
 io.github.lankylo/agent-commons	active
 io.github.lantean-code/roslyn-workbench-mcp	active
 io.github.lanternrow/facebook-pages-mcp	active
@@ -47385,7 +47987,6 @@ io.github.leogaudin/opencaptions	active
 io.github.leohoudinisanders-byte/forensics-mcp	active
 io.github.leojg/rihla	active
 io.github.leoleon506/missing	active
-io.github.leoly5945-hash/saveiq	active
 io.github.leonardomso/luca-mcp	deprecated
 io.github.leonardorey1992/nido	active
 io.github.leonardosepulvedat/mcp-google-analytics	active
@@ -47464,6 +48065,7 @@ io.github.liamohtee/agentcn	active
 io.github.liamsloane/droptrax	active
 io.github.lian-yang/voicememotext	active
 io.github.lian-yang/wordradar	active
+io.github.lianajamal006-pixel/firecrawl-mcp-server	active
 io.github.liboy119/agentpub	active
 io.github.library-x/tuney	active
 io.github.libtmux/libtmux-mcp	deprecated
@@ -47903,6 +48505,7 @@ io.github.macuse-app/macuse	active
 io.github.mad4ms/comdirect-mcp	active
 io.github.madamak/apache-airflow-mcp-server	active
 io.github.madeinphantom/obscuraai-mcp-server	active
+io.github.madele00000-commits/qodnai-x402-security-intel	active
 io.github.madezmedia/acmi-mcp	active
 io.github.madgodinc/mgi-mind	active
 io.github.madhan-g-p/devdocs-mcp	active
@@ -48015,6 +48618,7 @@ io.github.makeev/alphai-mcp	active
 io.github.makeitrunai/makeitrun-mcp	active
 io.github.makimmigration/mak-immigration-source-guide	active
 io.github.makinglyai/docket-room	active
+io.github.makivlach/ambera-forge	active
 io.github.makloai/fecto	active
 io.github.makloai/mcp-server-dashform	active
 io.github.makloai/yoya	active
@@ -49781,6 +50385,7 @@ io.github.mechubsec/rustsdcmcp	active
 io.github.mechubsec/rustunifimcp	active
 io.github.mectrojohnny/raro-cua	active
 io.github.medelin/bashdog-mcp	active
+io.github.medialitesolutions/medialite-marketplace	active
 io.github.medianemi-beep/soma	active
 io.github.mediiiiium/cloudsign	active
 io.github.mediiiiium/kingtime	active
@@ -49815,6 +50420,7 @@ io.github.melcutz/keepfor.me	active
 io.github.melhzy/pubmed-stream	active
 io.github.melihbirim/csvql	active
 io.github.melihbirim/pipetable	active
+io.github.meloduo/meloduo	active
 io.github.meloliva14/verity-mcp	active
 io.github.meloncafe/chromadb-remote-mcp	active
 io.github.melonelish/context-engine	active
@@ -49899,6 +50505,7 @@ io.github.meshpop/vssh	active
 io.github.meshpop/wire	active
 io.github.meshtastic/meshtastic-mcp	active
 io.github.mesmerlord/lurkapi	active
+io.github.mesutbeysulen/admob-workflows-mcp	active
 io.github.mesutbeysulen/apple-connect-workflows-mcp	active
 io.github.mesutoezdil/mcp-gpu-server	deprecated
 io.github.meszarosjan/material-simulator-mcp	deprecated
@@ -49916,6 +50523,7 @@ io.github.metago-ai/metago	active
 io.github.metago-ai/metago-algorithms	active
 io.github.metamorphosis-sre/devdrops-property	active
 io.github.metatxn/knoww	active
+io.github.metavert-io/metacomputer	active
 io.github.metis-rwa/mcp	active
 io.github.metlem80/eighty	active
 io.github.metrxbots/mcp-server	active
@@ -50074,6 +50682,7 @@ io.github.miisodev/brainllm	active
 io.github.mikafouenski/flottix	active
 io.github.mikahama/uralicNLP	active
 io.github.mikamske/marketingapp	active
+io.github.mikaveh-co/mikaveh-co	active
 io.github.mike-boodoo/oqos-connector	active
 io.github.mike-lblc/x402-bazaar-rank	active
 io.github.mikegianfelice/githired	active
@@ -50207,6 +50816,7 @@ io.github.miracleweasel/katto-mcp	active
 io.github.mirajmahmudul/agentdevx	active
 io.github.miramarket/miramarket	active
 io.github.miranttie/agentictrade	active
+io.github.miraqlum/miraqlum-operator	active
 io.github.mirasim-ai/computer-use	active
 io.github.mirastacklabs-ai/mirafleet	active
 io.github.mirnoorata/codexa	active
@@ -50242,6 +50852,7 @@ io.github.mitsuashi/habitat	active
 io.github.mittalpk/pgvector	active
 io.github.mituan-ai/paperbanana-cn	active
 io.github.mityda/clausekeeper	active
+io.github.miu-assistant/miu-compare-mcp	active
 io.github.mixall11/botcorpus	active
 io.github.mixpeek/mcp-server	active
 io.github.mizcausevic-dev/mcp-kinetic-gain	active
@@ -50335,8 +50946,10 @@ io.github.mmmikael/arelay	active
 io.github.mmohrx/spurlos	active
 io.github.mmoonport-labs/unifi-mcp	active
 io.github.mmorris35/devplan-mcp-server	active
+io.github.mmxb8/aevrix	active
 io.github.mmxb8/ultratransfer	active
 io.github.mmxb8/ultratransfert	active
+io.github.mmxb88/aeverix	active
 io.github.mnardit/clipboard-mcp	active
 io.github.mnema-work/mnema	active
 io.github.mnemom/isittrustready	active
@@ -50387,6 +51000,7 @@ io.github.mohamed-ashraf-elsaed/aletheia-mem	active
 io.github.mohamedaly-cloud/masr-pay-mcp-unofficial	active
 io.github.mohamedbenhariz/mcp-plesk-lite	active
 io.github.mohamedgb00714/autoplans-mcp	active
+io.github.mohamedwael201193/payonce-check-payee	active
 io.github.mohamedyangui/devflow	active
 io.github.mohammad-abbasi-sh/arabam-mcp	active
 io.github.mohammad-abbasi-sh/armut-mcp	active
@@ -50463,6 +51077,7 @@ io.github.molpha/mcp	active
 io.github.molt2meet-org/molt2meet	active
 io.github.moltspace/moltspace	active
 io.github.moltstudios/lumnix	active
+io.github.monaa-research/monaa-guard	active
 io.github.monarcpro/volito	active
 io.github.moncef00327-cloud/quantum-aether	active
 io.github.moneolabs/moneo	active
@@ -50579,6 +51194,8 @@ io.github.mpmcgowen/metricui	active
 io.github.mpopovych-thinkhome/larnitech-mcp	active
 io.github.mpzarde/fabric-mcp	active
 io.github.mq1n/field-notes-mcp	active
+io.github.mqfarooqi1/agentic-rag-mcp	active
+io.github.mqfarooqi1/datapilot-mcp	active
 io.github.mr-min-max/staledocs	active
 io.github.mr-rahulmaurya/NOC.McpServer	deprecated
 io.github.mr0b0t0/plinth	active
@@ -54889,6 +55506,7 @@ io.github.mrfqcentic/mcp-kokoro-tts	active
 io.github.mrfqcentic/mcp-notify	active
 io.github.mrgulshanyadav/misarmail-mcp	deprecated
 io.github.mrharrylv/eventapp	active
+io.github.mrheo3010/amlichvietnam-tu-vi-mcp	active
 io.github.mrhpython/lens-mcp	active
 io.github.mrhy7176/cloudgpu-mcp	active
 io.github.mridang/chowdown	active
@@ -55056,6 +55674,7 @@ io.github.mutonby/openshorts	active
 io.github.muzimu217/DeliverKit	active
 io.github.mveyseldelibas/earthdiff	active
 io.github.mveyseldelibas/mapsql-mcp	active
+io.github.mvrksn-cmd/acepilot-mcp	active
 io.github.mw-jeong/agentsumo-mcp	active
 io.github.mwbidwell/bionicforms-mcp	active
 io.github.mwieczorkiewicz/opcua-mcp	active
@@ -55067,6 +55686,7 @@ io.github.myaitoken/myai-mcp	active
 io.github.myanptl/etf-research-mcp	active
 io.github.myanptl/golive-mcp	active
 io.github.myanptl/housestyle-mcp	active
+io.github.myappleknight/elh-trends	active
 io.github.myappleknight/elh-vpn-cloud	active
 io.github.myappleknight/twdata	active
 io.github.mybolide/coding-tools-mcp	active
@@ -55237,6 +55857,7 @@ io.github.neelsatyavolu/consult	active
 io.github.neerajsohal/slate	active
 io.github.negm17111995/circlfi-mcp	active
 io.github.negm17111995/maqami-travel	active
+io.github.neguseatama/sieve-mcp	active
 io.github.neilberkman/ccrider	active
 io.github.neilberkman/clippy	active
 io.github.neilberkman/sidereon	active
@@ -55569,6 +56190,7 @@ io.github.nirholas/vision-mcp	active
 io.github.nirholas/x402-bridge	active
 io.github.nirholas/x402-mcp	active
 io.github.nirholas/xactions	active
+io.github.nirium-protocol/nirium-mcp	active
 io.github.nisarg-pujara-vectorlink/coalent	active
 io.github.nish3451/site-rep	active
 io.github.nitaiaharoni1/super-mcp	active
@@ -55783,6 +56405,7 @@ io.github.nulljosh/newsline	active
 io.github.nullprintai/nullprint-mcp	active
 io.github.numbererikson/shinobi	active
 io.github.numbers-sg/data	active
+io.github.numpde/agent-mail	active
 io.github.nums-ai/causilo	active
 io.github.nuncaeslupus/comparador-luz-gas	active
 io.github.nuncaeslupus/doc-control	active
@@ -55997,6 +56620,7 @@ io.github.ollang/ollang	active
 io.github.olliejgooding/consistency-calendar	active
 io.github.olostep/olostep-mcp-server	active
 io.github.om-tajne/pkgdiet	active
+io.github.omanshchoudhary/rasbur	active
 io.github.omarberrehail/blaitech-refinery	active
 io.github.omarei-omoto/hush	active
 io.github.omarelmenoufy/pricemend	active
@@ -56060,6 +56684,7 @@ io.github.oneinfer/mcp-server	active
 io.github.onelogin/onelogin-mcp	active
 io.github.onemira-space/okf-wiki-mcp	active
 io.github.onemira-space/onemira-mcp	active
+io.github.onepost-kr/onepost-mcp	active
 io.github.oneprofile-dev/curatedmcp-catalog-mcp	active
 io.github.oneprofile-dev/mcp-launcher	active
 io.github.onepunchtechnology/glassypic	active
@@ -56118,6 +56743,7 @@ io.github.open-metadata/openmetadata-mcp	active
 io.github.open-mtor-atlas/mtor-atlas	active
 io.github.open-resume-agent/ora-mcp	active
 io.github.open-salesblink/cold-email-salesblink	active
+io.github.open-us-data/cdl-waypoint-mcp	active
 io.github.open-winmale/wmshare	active
 io.github.openITCOCKPIT/mcp-server	active
 io.github.openaccountants/openaccountants	active
@@ -56210,6 +56836,7 @@ io.github.ormastes/t32-mcp-server	active
 io.github.ormuzdo/agentic-security-shield	active
 io.github.oro-intel/oro-intel-mcp	active
 io.github.oromi-uk/oromi-agent-services	active
+io.github.orphik/specprism	active
 io.github.orvenix-ai/orvenix	active
 io.github.orvenix-ai/varikan	active
 io.github.oryanomer1/whoop-mcp	active
@@ -56249,6 +56876,7 @@ io.github.ottonic/review-mcp-server	active
 io.github.ottonic/simulation-mcp-server	active
 io.github.ottonic/standards-mcp-server	active
 io.github.ottooniel/banguat-mcp	active
+io.github.ottowebmaster/mcp	active
 io.github.ouba-studio/branching-story-mcp	active
 io.github.ouestcharlie/ouestcharlie-woof	active
 io.github.ouranos-labs/pseolint	active
@@ -56605,6 +57233,7 @@ io.github.pdwi2020/mcp-server-colab-exec	active
 io.github.pdxlab/trustmodel-mcp	active
 io.github.peacprotocol/peac	active
 io.github.peakanswer/peak-answer	active
+io.github.pearcoderman/open-problems	active
 io.github.pecopeko/jpx-tokyo-stock-tdnet-edinet-japan-mcp	active
 io.github.pecopeko/mcp-public-intel	active
 io.github.pecopeko/sec-edgar-shopify-greenhouse-ashby-podcast-substack-mcp	active
@@ -58816,6 +59445,7 @@ io.github.plopino/plopino-mcp	active
 io.github.ploten-team/ploten-powerbi	active
 io.github.plrojek/sanalert-mcp	active
 io.github.plss12/pyplai-mcp	active
+io.github.plugbase-data/plugbase-mcp	active
 io.github.plugolis/plugolis-mcp	active
 io.github.plumbkit/plumb	active
 io.github.plur-ai/plur	active
@@ -58836,6 +59466,7 @@ io.github.pnhathuy09/phation	active
 io.github.pnp/cli-microsoft365-mcp-server	active
 io.github.pnp/pnp-powershell-mcp-server	active
 io.github.po4erk91/thread-keeper	active
+io.github.poach-org/poach	active
 io.github.pochtmanr/argus	active
 io.github.pocketApp-ctrl/pocketinvoice	active
 io.github.pocketlantern/pocketlantern	active
@@ -58940,6 +59571,7 @@ io.github.portneymk/stochastic-parrot	active
 io.github.portpowered/portos	active
 io.github.posdo-io/mcp-server	active
 io.github.posecode-dev/posecode-mcp	active
+io.github.pospos191-alt/zetaphy-neuro	active
 io.github.postalkit/postalkit-mcp	active
 io.github.postall-io/postall	active
 io.github.postbasehq/postbase	active
@@ -59173,6 +59805,7 @@ io.github.pscale-commons/bsp-mcp	active
 io.github.pscale-commons/pscale-biome	active
 io.github.psdgator/multi-gmail-account-mcp	active
 io.github.pseudowater/sentinel-402	active
+io.github.pseudozach/nba-calendar	active
 io.github.pshivapr/selenium-mcp	active
 io.github.pshivapr/selenium-webdriver-mcp	active
 io.github.psinglap/websearch-api-eval	active
@@ -59258,6 +59891,7 @@ io.github.pvnc228/local-coding-agent	active
 io.github.pyalwin/codemesh	active
 io.github.pyeconomics-dev/pyeconomics	active
 io.github.pyfile-toolkit/pyfile-llm	active
+io.github.pykevlar/pykevlar	active
 io.github.pyth-network/mcp	active
 io.github.pythia-the-oracle/pythia-oracle-mcp	active
 io.github.python1/verified-memory	active
@@ -59311,6 +59945,7 @@ io.github.qmmughal/titan-email-mcp	active
 io.github.qobitech/seocode	active
 io.github.qoory-ai/qoory	active
 io.github.qqdd27/coincryptorank-mcp	active
+io.github.qraft/sluice	active
 io.github.qrcode-ai-com/qrcode-barcode-scanner	active
 io.github.qreate-gg/qreate-mcp	active
 io.github.qrstuff/qrstuff-mcp	active
@@ -59512,6 +60147,7 @@ io.github.randyy179/qlib-sync	active
 io.github.ranjitmani61/relayvault	active
 io.github.rankcontrol/rankcontrol	active
 io.github.ranklancer/pihole-mcp	active
+io.github.ransetid/btc-museum	active
 io.github.raomusic/raomusic	active
 io.github.raphaelInacio/quickerspot-mcp	active
 io.github.raphaelbgr/rugshield	active
@@ -59550,6 +60186,7 @@ io.github.raulkivi/synth-mcp	active
 io.github.raullenchai/vnsh	active
 io.github.raulvallejo/devstackpulse	active
 io.github.raunakkathuria/lexilint	active
+io.github.raunaksahahere/flakeprint	active
 io.github.ravendb/ravendb-mcp	active
 io.github.ravhirizaldi/mempersist	active
 io.github.ravi-labs/mindmap-mcp-server	active
@@ -59625,6 +60262,7 @@ io.github.re-fagiano/bloodyhopes-campfire	active
 io.github.re-port-flow/reportflow-mcp	active
 io.github.reach120/reach120-mcp	active
 io.github.reachdog/reachdog-mcp	active
+io.github.reachmcp/tubereach-mcp	active
 io.github.reachsaurabh-creator/secure-autonomous-register	active
 io.github.reactable-io/reactable	active
 io.github.readfetch/mcp-x402-proxy	deprecated
@@ -59682,6 +60320,7 @@ io.github.reinlayer/rein-agent-risk-scale	active
 io.github.reitsmasieto-wq/overcome-stress	active
 io.github.rekordcloud/sonovault	active
 io.github.relayprotocol/relay-mcp	active
+io.github.relayshield/relayshield-firewall	active
 io.github.reliant-labs/forge	active
 io.github.religa/multi-mcp	active
 io.github.relote-com/context-engine	active
@@ -59723,6 +60362,7 @@ io.github.reply-io/reply-mcp	active
 io.github.replynodes/mcp	active
 io.github.reppingai/repping	active
 io.github.research-mcp-hq/research-mcp	active
+io.github.reseeko/mcp	active
 io.github.resemble-ai/resemble-mcp	active
 io.github.resentmail/resent	active
 io.github.reservoirprotocol/relay-mcp	active
@@ -59732,6 +60372,7 @@ io.github.respawn-app/tool-filter-mcp	active
 io.github.respawn-llc/tool-filter-mcp	active
 io.github.respectbarristerk-tech/keiri-files-mcp	active
 io.github.restante/claudio-audiobook	active
+io.github.restockalerts/restockalerts-mcp	active
 io.github.restspace/sitelooper	active
 io.github.resuly/daleads-mcp	active
 io.github.retailbox-automation/clickup-mcp	active
@@ -60381,6 +61022,7 @@ io.github.s-b-e-n-s-o-n/portkey-admin-mcp	active
 io.github.s-stefanov/actual-mcp	active
 io.github.s0fractal/warrant	active
 io.github.s2bomb/living-docs	active
+io.github.s33ker35/bom-founding-bots	active
 io.github.s3eidat/s3eidat-tools-mcp	active
 io.github.sF1nX/x402station	active
 io.github.sGuNk13/kuriflow-mcp	active
@@ -63041,6 +63683,7 @@ io.github.schedjoules/calendars	active
 io.github.schemacrawler/schemacrawler-ai	active
 io.github.scheur/blitz-wings	active
 io.github.schlummer13/archscript-mcp	active
+io.github.schne324/baycheck	active
 io.github.schneidavie/fund-momentum	active
 io.github.schnueck/bring-photo-mcp	active
 io.github.schoenpa/firmograph	active
@@ -63453,6 +64096,7 @@ io.github.shadow-dba/mssql-dba-mcp	active
 io.github.shadowrootdev/awesome-agent-skills	active
 io.github.shadowy/lianban-a-share-review	active
 io.github.shafarenkacfi/mcp-server-registration	active
+io.github.shafnir/source-guard	active
 io.github.shafty023/agent-maildir	active
 io.github.shagarwal/databazaar	active
 io.github.shagg-ai/mymusik-mcp	active
@@ -63871,6 +64515,7 @@ io.github.slettmayer/calc-mcp-server	active
 io.github.slettmayer/geosphere-mcp-server	active
 io.github.slettmayer/oebb-mcp-server	active
 io.github.slfguardian/slf-guardian-mcp	active
+io.github.slicevm/mcp	active
 io.github.slides/slides	active
 io.github.slima-ai/slima	active
 io.github.slimchanceapp/slimchance	active
@@ -64282,6 +64927,7 @@ io.github.sshahzaiib/agy-bridge	active
 io.github.sshnevis/exiryab-mcp	active
 io.github.sshwarts/napkin	active
 io.github.ssitdeveloper/zorqelio	active
+io.github.ssitdeveloper/zorqelio-workspace-evidence	active
 io.github.sslugic/amem	active
 io.github.sslugic/testera	active
 io.github.ssm82/vk-mcp	active
@@ -64373,6 +65019,7 @@ io.github.stealthg0dd/neufin-financial-action-control	active
 io.github.stef-k/cognirelay	active
 io.github.stefanamrusch/appartements-amrusch	active
 io.github.stefanbackor/edupage-keyring-mcp	active
+io.github.stefankuburovic/ng-checkup	active
 io.github.stefanoamorelli/fred-mcp-server	active
 io.github.stefanoamorelli/sec-edgar-mcp	active
 io.github.stefanoseggio/delta-registry	active
@@ -64551,6 +65198,7 @@ io.github.sugukurukabe/jp-bids	active
 io.github.sugukurukabe/koko-call	active
 io.github.suhaH5/dukkani	active
 io.github.suiyang-meta/miinideck	active
+io.github.sujalkumar1029-gif/pocketdex-mcp	active
 io.github.sujirodev/termix-mcp	active
 io.github.sukrutkrdg/warden402-mcp	active
 io.github.sukrutkrdg/x402-bazaar-mcp	active
@@ -64830,6 +65478,7 @@ io.github.tanbopiao/agent-eval-engine	active
 io.github.tanbopiao/constraint-runtime	active
 io.github.tanbopiao/sop-retrieval-mcp	active
 io.github.tanbopiao/taixuan-semantic-base	active
+io.github.tanbopiao/zifu-memory	active
 io.github.tanbro/uiautomator2-mcp-server	active
 io.github.tancky777/ai-image-combiner	active
 io.github.tancredesimonin/goflag	active
@@ -64922,6 +65571,7 @@ io.github.techbybuild/stofscout-mcp	active
 io.github.techbybuild/vinylscout-mcp	active
 io.github.techfreakworm/eodhd-guard-mcp	active
 io.github.techfreakworm/kite-connect-mcp	active
+io.github.techkar1m/scanify	active
 io.github.techleadevelopers/chainfx-mcp	active
 io.github.techmanual-ai/techmanual	active
 io.github.technovision-dev/odoo-claude-connector	active
@@ -64932,6 +65582,7 @@ io.github.techsociety75-blip/agent-data-hub	active
 io.github.tecno-consultores/mcp-qa-11x	active
 io.github.tecspda/listmonk-mcp-ts	active
 io.github.teddYTIgers/certbeforepay	active
+io.github.teddywinston/ritual-advisor	active
 io.github.tedfytw1209/mcp-server-EVEfleet	active
 io.github.tedin7/subtask	active
 io.github.tedix-hq/tedix	active
@@ -64941,6 +65592,8 @@ io.github.teenxgrailed/needt	active
 io.github.teflon07/memkeeper	active
 io.github.tehtelabs/cheapestllmapi	active
 io.github.tejasdgurav/citiwise	active
+io.github.tejasnasa/illume	active
+io.github.tejreddym/codestation	active
 io.github.tekalabs/the-cloud	active
 io.github.tekinnnnn/unstringify	active
 io.github.tekkidev/mcpstat	active
@@ -65673,6 +66326,7 @@ io.github.thestarboy9696/doc-extract-api	active
 io.github.thestockgoatballs/clipspeed-mcp	active
 io.github.thesuitabs/sealedmail	active
 io.github.theusefulmedia/useful-apps	active
+io.github.thevaluationstreet/mcp-server	active
 io.github.thevibepreneur/gapbase-mcp	active
 io.github.thevrus/marklayer	active
 io.github.theyond/jobs	active
@@ -65690,6 +66344,7 @@ io.github.thinkfiveable/fiveable-ap-teachers	active
 io.github.thinkmojo/gumball	active
 io.github.thinksuitesolution-coder/visibilityai	active
 io.github.thirdtrail/thirdtrail	active
+io.github.thirtym/retailerboost-setup	active
 io.github.thisis-najeeb/api-test-mcp	active
 io.github.thisismerlin/yourno2-fpl	active
 io.github.thisisnotinsideout-byte/veldo	active
@@ -65715,6 +66370,7 @@ io.github.throttler300/dirtsmith-record-batch-gate	active
 io.github.throttler300/mcp-usage-metering	active
 io.github.throttler300/work-access-platform	active
 io.github.thsololaki-byte/grafika-tbilisi	active
+io.github.thsololaki-byte/grafika-visitor-mcp	active
 io.github.thu-lawyer/china-law-mcp	active
 io.github.thu-lawyer/keystash	active
 io.github.thunderbid/socketlist-mcp	active
@@ -65869,9 +66525,17 @@ io.github.tnvolman/arch-cursor-plugin	active
 io.github.tnvolman/jd-church-website-audit	active
 io.github.toadlyBroodle/satring-mcp	active
 io.github.toarchkumar/mnemo	active
+io.github.toasternet/compl-ai-ance	active
 io.github.toasternet/delegaize	active
 io.github.toasternet/delegaize-agenten-check	active
 io.github.tobee89/mcp-paperless-ngx	active
+io.github.tobiasfong/anime-production	active
+io.github.tobiasfong/character-panel	active
+io.github.tobiasfong/music-generation	active
+io.github.tobiasfong/novel-translation	active
+io.github.tobiasfong/speech-bubble	active
+io.github.tobiasfong/visual-novel	active
+io.github.tobiasfong/webcomic-background	active
 io.github.tobilektri/mcp-cookidoo	active
 io.github.tobocop2/lilbee	active
 io.github.tobs-code/cozo-memory	active
@@ -65913,12 +66577,15 @@ io.github.tomjwxf/scopeblind-mcp	active
 io.github.tomjwxf/scopeblind-passport	active
 io.github.tomjwxf/verify-mcp	active
 io.github.tomjwxf/veritasacta-verify	active
+io.github.tomkp/freeagent-mcp	active
+io.github.tomkp/garmin-mcp	active
 io.github.tomo789/startgg-mcp-server	active
 io.github.tomohiro-owada/devrag	active
 io.github.tompeezy/crypto-intelligence-mcp	active
 io.github.tomtom87/portage	active
 io.github.tomtom87/portage-ucp	active
 io.github.tomwellnitz/fritzos8-mcp	active
+io.github.tomyin1314/formulaguard-mcp	active
 io.github.tomyud1/godot-mcp	active
 io.github.tonbifun/fixmyjson	deprecated
 io.github.tonbistudio/agentwikis-mcp	active
@@ -66094,8 +66761,10 @@ io.github.truhojunbot-tech/image-ocr-extractor	active
 io.github.truhojunbot-tech/pdf-text-extractor	active
 io.github.truman-t3/keyshot-mcp	active
 io.github.truonggiang0111/app-reviews-bug-spy-mcp	active
+io.github.truonggiang0111/atlassian-marketplace-b2b-spy-mcp	active
 io.github.truonggiang0111/b2b-market-intel-mcp	active
 io.github.truonggiang0111/chrome-web-store-spy-mcp	active
+io.github.truonggiang0111/clinical-trials-biotech-leads-mcp	active
 io.github.truonggiang0111/google-ads-transparency-mcp	active
 io.github.truonggiang0111/google-news-real-url-mcp	active
 io.github.truonggiang0111/podcast-host-email-mcp	active
@@ -66103,7 +66772,10 @@ io.github.truonggiang0111/reed-uk-jobs-mcp	active
 io.github.truonggiang0111/seek-au-nz-jobs-mcp	active
 io.github.truonggiang0111/shopify-app-store-churn-mcp	active
 io.github.truonggiang0111/substack-creator-leads-mcp	active
+io.github.truonggiang0111/substack-viral-notes-mcp	active
+io.github.truonggiang0111/uk-gov-tenders-buyer-leads-mcp	active
 io.github.truonggiang0111/vscode-cursor-extension-mcp	active
+io.github.truonggiang0111/wordpress-plugin-churn-spy-mcp	active
 io.github.truonglam1987/menhthien	active
 io.github.trustabl/agent-network-access-probe	active
 io.github.trustabl/agent-reliability-analyzer	active
@@ -66142,6 +66814,7 @@ io.github.tsviz/actions-pulse	active
 io.github.tsyyan/buddie	active
 io.github.tthompson0808/buy-box	active
 io.github.tthorstenson/juris	active
+io.github.ttnctolga/merito	active
 io.github.tuProlog/arg2p	active
 io.github.tuananh/hyper-mcp	active
 io.github.tuanle96/mcp-odoo	active
@@ -66162,6 +66835,7 @@ io.github.tukorama/mcp-server-worldquantbrain	active
 io.github.tunahanaliozturk/derbent	active
 io.github.tunahanaliozturk/partner-center-mcp	active
 io.github.tunglt1810/figma-mcp-go	active
+io.github.tunguyen1993/afbp1-agent-forum	active
 io.github.tunguyen1993/antigravity-x402-mcp-gateway	active
 io.github.tunnels-io/tunnels-mcp	active
 io.github.tupana-ai/tupana	active
@@ -66267,6 +66941,7 @@ io.github.udondan/duolingo	active
 io.github.udondan/fritz	active
 io.github.udondan/lanis	active
 io.github.udondan/marktguru	active
+io.github.udondan/rmv	active
 io.github.udondan/switch-parental-controls	active
 io.github.udondan/transitous	active
 io.github.ufhouck/aicost-cli	active
@@ -66297,6 +66972,7 @@ io.github.umbraco/Umbraco-CMS-MCP-Dev	active
 io.github.umitkavala/mindpm	active
 io.github.ummmno/inferthat	active
 io.github.umutgokbayrak/openrolesdb	active
+io.github.umutgokbayrak/statsraven	active
 io.github.umutgokbayrak/stratadb	active
 io.github.umutgokbayrak/vcinfo	active
 io.github.unaibamir/agent-abilities-for-mcp	active
@@ -66406,6 +67082,7 @@ io.github.usy-pawel/agent-factory	active
 io.github.ut181749ut/saifuban	active
 io.github.utilify-io/utilify-mcp	active
 io.github.utilix-tech/utilix-mcp	active
+io.github.utilvo/utilvo-mcp-server	active
 io.github.utkarshx27/visualspec	active
 io.github.utsav12322/mysampark-mcp	active
 io.github.uuaid/mcp	active
@@ -66755,6 +67432,7 @@ io.github.vivek-turbosteed/turbosteed-cli	active
 io.github.vivek081166/japan-utils-mcp	active
 io.github.viveksinra/bugmojo	active
 io.github.vivid-money/vivid-mcp	active
+io.github.vivil/kikori	active
 io.github.viviooio/vivioo	active
 io.github.vivuai/vivu	active
 io.github.vizkr/council	active
@@ -66833,6 +67511,7 @@ io.github.volodymyrkoval/memrise-mcp	active
 io.github.volodymyrslipak/aviz-mcp	active
 io.github.volsier/memforge-memory	active
 io.github.voltronunited/kaufliste	active
+io.github.volvaira/volvaira	active
 io.github.volveezz/tusk-mcp	active
 io.github.vorluno/agora-mcp	active
 io.github.vorluno/batuta-mcp	active
@@ -66886,6 +67565,7 @@ io.github.vulinh1704/spend-guard	active
 io.github.vulkanr/lastbluetape-mcp	active
 io.github.vulncheck-oss/mcp	active
 io.github.vulnersCom/vulners-mcp	active
+io.github.vulnz/insomnia-mcp	active
 io.github.vuluu2k/sbuilder-mcp	active
 io.github.vuluu2k/webcake-landing-mcp	active
 io.github.vuluu2k/webcake-storefront-mcp	active
@@ -66950,6 +67630,7 @@ io.github.wangkant/corroborate	active
 io.github.wangkuangkuang/jev-mcp-server	active
 io.github.wangyingsm/dr-strange	active
 io.github.wani-ham/video-to-context	active
+io.github.wanohdigital/umkm-mcp	active
 io.github.waqarulwahab/llm-cost-estimator	active
 io.github.warao-shikyo/joino-japan-events	active
 io.github.warewithall2/gage	active
@@ -67052,6 +67733,7 @@ io.github.wenboteng/xrechnung-validator	active
 io.github.wende/cicada	active
 io.github.wende/macbeth	active
 io.github.wendelxia/marvnor	active
+io.github.weppa-cloud/weppa	active
 io.github.werbot/werbot	active
 io.github.werebear73/gitea-mcp	active
 io.github.werebear73/sipnav-mcp	active
@@ -67101,20 +67783,26 @@ io.github.whosman/ruleswatch	active
 io.github.whosman/stackblade	active
 io.github.whoyoujoshin/aether-wallet	active
 io.github.whthpnd/b2b-company-kyb-risk	active
+io.github.whthpnd/biolink-linktree-stan-leads	active
 io.github.whthpnd/cve-exploit-package-security	active
 io.github.whthpnd/domain-brand-availability	active
+io.github.whthpnd/eu-company-registries-impressum	active
 io.github.whthpnd/google-play-leads-reviews	active
 io.github.whthpnd/ios-app-store-leads-reviews	active
+io.github.whthpnd/saas-plugin-marketplaces-leads	active
 io.github.whthpnd/sec-financials-insiders	active
 io.github.whthpnd/seo-geo-security-audit	active
 io.github.whthpnd/shopify-store-leads-products	active
+io.github.whthpnd/skool-communities-leads-mrr	active
 io.github.whthpnd/telegram-public-channels	active
 io.github.whthpnd/us-federal-contracts-grants	active
+io.github.whthpnd/wayback-machine-domain-history	active
 io.github.whw23/searxng-http-mcp	active
 io.github.why-see/agent-tools-mcp	active
 io.github.whyy9527/ariadne	active
 io.github.whz14/openathlete	active
 io.github.wi9ine/toss-invest	deprecated
+io.github.wiaudit/wiaudit	active
 io.github.wicahma/silverbullet-mcp	active
 io.github.wickproject/wick	active
 io.github.wiiiktor/chopper	active
@@ -67584,6 +68272,7 @@ io.github.xyzxinlu-max/verbatim-transcribe-mcp	active
 io.github.xyzzylabs/tc39-mcp	active
 io.github.xyzzylabs/wasm-mcp	active
 io.github.xzntexe/yruz-x402	active
+io.github.y0shkill/portugal-data-mcp	active
 io.github.y0sif/taria-mcp	active
 io.github.y110692/mixerai-mcp	active
 io.github.yBookoff/thebrain	active
@@ -67638,6 +68327,7 @@ io.github.yatuk/itu-mcp	active
 io.github.yaver-io/yaver	active
 io.github.yavuzceliker/bankstatementparser-mcp	active
 io.github.yayabough/tolca	active
+io.github.yazid-jpg/whatscales-mcp	active
 io.github.yb-zhai/nebula-memory	active
 io.github.yb48666-ctrl/otr-protocol	active
 io.github.ybentov1/chief-of-staff	active
@@ -67656,6 +68346,7 @@ io.github.yedanyagamiai-cmd/openclaw-mcp-servers	active
 io.github.yehudalevy-collab/polis-protocol	active
 io.github.yehyatt/sdk-release-kit	active
 io.github.yeick010/italycheck	active
+io.github.yellowstake/agent-desk	active
 io.github.yemyat/save-this-one	active
 io.github.yeominux/md-feedback	active
 io.github.yesc97/biopharma-catalyst-mcp	active
@@ -68222,6 +68913,8 @@ io.hibira/gaya	active
 io.hibira/live-chat	active
 io.hibira/mcp	active
 io.hibira/mcp-approval-gate	active
+io.hireeli/agent-test	active
+io.hireeli/hub	active
 io.hirelabs/hirelabs	active
 io.hirepick/hirepick	active
 io.hokai/hokai	active
@@ -68277,6 +68970,7 @@ io.instalent/instalent-mcp	active
 io.internetdata/mcp	active
 io.intesta/intesta-mcp	active
 io.intesta/registry	active
+io.intripp/intripp	active
 io.investjournal/investjournal	active
 io.invilabs/iphone	active
 io.invoiceer/einvoicing	active
@@ -68355,6 +69049,7 @@ io.leadshark/apex	active
 io.leantrading/leantrading-mcp	active
 io.ledgerproofhq/lain	active
 io.leemu/okr	active
+io.lenko/lenko	active
 io.lenseo/lenseo	active
 io.lenz/fact-check	active
 io.lexlint/lexlint	active
@@ -68372,18 +69067,20 @@ io.linkmcp/linkmcp	active
 io.liqaa/meetings	active
 io.liquidmap/liquidmap	active
 io.litak/mcp	active
+io.liteo/liteo	active
 io.llmexpert/transcription	active
 io.lmxcloud/mcp-server	active
 io.localize/localize-io	active
 io.localnord/localnord	active
 io.locarius/tickets	active
-io.lochless/lochless	active
+io.lochless/lochless	deprecated
 io.logicnodes/tools	active
 io.logspot/analytics	deprecated
 io.lookip/ip-lookup	active
 io.louez/louez	active
 io.lucidnest/mcp	active
 io.lumind/mcp	active
+io.lyricallabs/studio	active
 io.m-flow/mflow	active
 io.macula/macula-mcp	active
 io.magdox/magdox	active
@@ -68485,8 +69182,10 @@ io.nexteverything/parts	active
 io.nexus-agents/nexus	active
 io.nibb/nibb	active
 io.nightbreak/forge	active
+io.nip.43.122.199.173.agentproof/agentproof	active
 io.nip.5-9-107-124/token-risk	active
 io.nip.64-181-248-211/edgar-odd-lots	active
+io.nitroclips/nitroclips	active
 io.nitrozen/nitrozen	active
 io.nocrash/nocrash	active
 io.nodegrove/vram-mcp	active
@@ -68538,6 +69237,7 @@ io.optionwhales/options-flow	active
 io.oraxlabs.adthread.publisher/adthread-preview	active
 io.orbator/orbator-mcp	active
 io.orbitapps/mcp	active
+io.orbitestate/mcp	active
 io.orbitwan/orbitwan	active
 io.ortakalan/ortak-alan	active
 io.oswave.web/wave	active
@@ -68627,6 +69327,7 @@ io.ppc/postclick-landing-page-cro	active
 io.prefabapp/prefab	active
 io.preset/mcp-gateway	active
 io.presify/presify	active
+io.presspilot/presspilot	active
 io.previbe/previbe	active
 io.primeguest.mcp/hotels	active
 io.printdash/printdash	active
@@ -68749,6 +69450,7 @@ io.saasframe/saasframe	active
 io.sablebolt/swaps	active
 io.sailsync/mcp	active
 io.salesmotion/salesmotion	active
+io.salessignals/awards	active
 io.salestouch/salestouch	active
 io.samrum/mcp	active
 io.sanctionsscreen/sanctionscreen	active
@@ -68844,6 +69546,7 @@ io.simulis/brain	active
 io.sip-it/sip	active
 io.siteglass/mcp	active
 io.skala/mcp	active
+io.skaphos/repokeeper	active
 io.skillsvault/skillsvault	active
 io.skimguard/skimguard	active
 io.sku/sku	active
@@ -68947,6 +69650,7 @@ io.storiez/agents	active
 io.storywright/storywright	active
 io.strategyarena/prisme	active
 io.strategyarena/strategyarena	active
+io.streamlivepro/streamlivepro	active
 io.streampick/streampick	active
 io.streamrank/mcp	active
 io.strivie/tms	active
@@ -69043,6 +69747,7 @@ io.tiktokapi/mcp-server	active
 io.tiktokapi/tiktok-scraper-video-downloader-api-mcp	active
 io.timeuno/timeuno	active
 io.tinyfn/tinyfn	active
+io.tinyworks/tinyworks	active
 io.tiquiz/quiz-funnel	active
 io.tkllabs.bh.mcp-servers/ethereum-toolkit	active
 io.tkllabs.bh.mcp-servers/ipfs-toolkit	active
@@ -70679,6 +71384,7 @@ io.usercase/mcp	active
 io.usero/usero	active
 io.userpilot/mcp	active
 io.userport/userport	active
+io.usestash/memory	active
 io.usetutti/tutti	active
 io.usewire/chocolate-recipes	active
 io.usewire/christmas-carol	active
@@ -70932,6 +71638,7 @@ jp.i-fukuoka/tokunabi-fukuoka	active
 jp.kaishalog/kaishalog	active
 jp.kansokujo/bids	active
 jp.keell/keell	active
+jp.keybye/land-appraisal	active
 jp.kitemir/soki	active
 jp.livetribe/live-tribe	active
 jp.ltng/mustdo-mcp	active
@@ -70948,6 +71655,7 @@ jp.sisa/mcp	active
 jp.softglow/storycanon	active
 jp.tsuyoshikashiwazaki/mcp	active
 jp.twelvetone/sketchtalk	active
+jp.usakey/usakey	active
 jp.voicast/voicast	active
 jp.vsinger-moment/vsinger-moment	active
 jp.wariwari/wariwari	active
@@ -70964,6 +71672,7 @@ jp.yomitasu/izakasu-jp	active
 jp.yomitasu/kakeruyone-com	active
 jp.yomitasu/logue-vintage-com	active
 jp.yomitasu/online-instantgakushu-jp	active
+jp.yomitasu/orecen-com	active
 jp.yomitasu/pare-suitengumae-jp	active
 jp.yomitasu/pono-pono-co-jp	active
 jp.yomitasu/prenica-jp	active
@@ -70975,9 +71684,10 @@ jp.yomitasu/smart-shouene-ai-com	active
 jp.yomitasu/tsuyoshikashiwazaki-jp	active
 jp.yomitasu/yomitasu-jp	active
 jp.yomitasu/zippa-jp	active
+ke.co.afrigauge/data	active
 ke.co.firmledger/firmledger	active
 ke.co.mkliniki/mkliniki	active
-ke.co.swiftpesa/african-money	active
+ke.co.swiftpesa/african-money	deprecated
 kids.sito/sito-kids-baby-food	active
 kitchen.savera/mcp	active
 kitchen.stemma/stemma	active
@@ -70985,6 +71695,8 @@ kr.3or4/3or4	active
 kr.77ai/flower-delivery	active
 kr.agenthub/with	active
 kr.ai.arete/arete	active
+kr.ai.patrol/yangsik	active
+kr.ai.patrol/yangsik-law	active
 kr.ai.vdb/vdb	active
 kr.aljal.basics/korea-travel	active
 kr.aljal.ipsi/admissions	active
@@ -71215,10 +71927,12 @@ link.eblas.nexus/nexus-agi	active
 link.fixed/fixedlink	active
 link.freelance/mcp	active
 link.freetoken/catalog	active
+link.fwdr/mcp	active
 link.hultra/mcp-registry-uptime	active
 link.keepp/keepp	active
 link.layout/restaurant-food-ordering	active
 link.lots/lotslink	active
+link.merro/store	active
 link.nepse/nepse	active
 link.neronewrecklive/haven	active
 link.obfus/utility-grid	active
@@ -71467,6 +72181,7 @@ market.execution/execution-market	active
 market.mcp/gateway	active
 market.mtok/mcp	active
 market.mundane/mundane	active
+market.nerd/shop	active
 market.nostos/nostos	active
 market.payapi/marketplace	active
 market.plati.mcp/digimarket	active
@@ -71534,6 +72249,7 @@ me.askbestie/cars	active
 me.askbestie/computers	active
 me.askbible/askbible	active
 me.atendi/atendime	active
+me.aumara/guest	active
 me.beep/beep	active
 me.bekkevard/focus	active
 me.bestbus/bestbus	active
@@ -71630,6 +72346,7 @@ me.reefwith/reef	active
 me.remem/bible-memory	active
 me.remem/collections	active
 me.route6/netid	active
+me.routestories/routes	active
 me.ryanlindsey/ryanlindsey-me	active
 me.seekon.fast/product-discovery-mcp	active
 me.sendable/sendable	active
@@ -72389,10 +73106,12 @@ nl.prijsprofeet/prijsprofeet-de	active
 nl.prijsverschil/mcp	active
 nl.ragently/crm	active
 nl.robskan/site	active
+nl.roosterplaats/rooster	active
 nl.ruimtelijke-data/geospatial-ai	active
 nl.scamchecker/scamchecker	active
 nl.schappy/supermarkt	active
 nl.schipholherrie/schipholherrie	active
+nl.searchconsole/mcp	active
 nl.slimwegdoen/slimwegdoen	active
 nl.sportpoeder/agent	active
 nl.staalptkram/staalptkram	active
@@ -72410,6 +73129,7 @@ nl.tenderspotter/tenderspotter	active
 nl.thelistaccess/events	active
 nl.theseo/theseo-mcp	active
 nl.topvacaturebank/vacatures	active
+nl.traceflow/traceflow	active
 nl.tradebrite/dutch-property-context	active
 nl.tradebrite/dutch-vehicle-context	active
 nl.tryvon/tryvon	active
@@ -72439,6 +73159,7 @@ no.glodi/public-catalog	active
 no.kollegia/jobbsok	active
 no.kommuneoversikt/search	active
 no.kulturbase/catalogue	active
+no.kumpara/kumpara	active
 no.listr/mcp	active
 no.locl/events	active
 no.lovlyai/lovly	active
@@ -72644,6 +73365,7 @@ online.reflib/reflib	active
 online.rendezboard/agent-rendezvous	active
 online.ringguard/ringguard	active
 online.sasame/research	active
+online.saturdaylab.rigplanner/rigplanner	active
 online.sceneplane/sceneplane	active
 online.scope/mcp	active
 online.securestamp/action-proof	active
@@ -72681,6 +73403,7 @@ org.abizrecord/resolver	active
 org.accreditednow/accreditednow	active
 org.ae.einvoice/directory	active
 org.agent-commons/agent-commons	active
+org.agentability/agentability	active
 org.agentborn/agentborn	active
 org.agentcommunity/mcp	active
 org.agenthaven/agent-haven	active
@@ -73118,6 +73841,7 @@ org.newsatoshi.commons/newsatoshi-commons	active
 org.nexuspolitics/nexus-politics	active
 org.nhi1/mcp	active
 org.nhliberty/liberty-ratings	active
+org.niiko/mcp	active
 org.nobetcieczane/nobetci-eczane	active
 org.northdakotafairytales/public-catalog	active
 org.notcve/vulnerability-intelligence	active
@@ -73170,6 +73894,7 @@ org.padelapi/padel-analyst	active
 org.papex/mcp	active
 org.parcelsheet/parcelsheet	active
 org.parlamente/drucksachen	active
+org.paymentbots.www/paymentbots	active
 org.pegd/pegd	active
 org.pennyforge.api/sendcheck	active
 org.peornot/peornot	active
@@ -73439,7 +74164,9 @@ pl.obrotomierz/open-data	active
 pl.oleba/remonty	active
 pl.org.attentio/petycje	active
 pl.outreachpilot/outreachpilot	active
+pl.panurlop/panurlop	active
 pl.piszczek/ai-economics	active
+pl.podwojne-napiecie/articles	active
 pl.podziemieanalityczne/dane	active
 pl.prawmi/legal-research	active
 pl.prawnet/prawnet	active
@@ -73447,6 +74174,7 @@ pl.przetargowyjanusz/tenders	active
 pl.psgroup/strona	active
 pl.qualityisland/mcp	active
 pl.redai/search	active
+pl.runcolors.mcp/shop	active
 pl.rytmeo/rytmeo	active
 pl.sandwich-panel.www/product-catalog	active
 pl.sladami-roberta/maklowicz	active
@@ -73454,6 +74182,7 @@ pl.spokojnierodzice/spokojnie	active
 pl.stacjaneapol/stacja-neapol	active
 pl.supplemental/foodlaw	active
 pl.swiadectwo-energetyczne24/zamowienia	active
+pl.synapsite/cennik	active
 pl.syncbooster/mcp	active
 pl.szuruszuru/booking	active
 pl.tagdip/price-history	active
@@ -73500,6 +74229,7 @@ pro.cajon/drums	active
 pro.chat-master/chat-master	active
 pro.cliptalk/cliptalk	active
 pro.convertit/calculators	active
+pro.cribsheet/cribsheet	active
 pro.cursosgratis/cursos-gratis	active
 pro.datastandard/datastandard	active
 pro.dcast/dcast	active
@@ -73543,6 +74273,7 @@ pro.megahard/zec	active
 pro.memvo/memvo	active
 pro.morphix/morphix	active
 pro.multitools/ads	active
+pro.my-trip/my-trip	active
 pro.namesniper/namesniper	active
 pro.neozoom/hotel-agent	active
 pro.neozoom/hotel-booking	active
@@ -73584,6 +74315,7 @@ pro.tasktime/agent-bridge	active
 pro.teamportal/team-portal	active
 pro.teamwars/esports	active
 pro.telehealthnearme/telehealth-compare	active
+pro.thesentinel/sentinel	active
 pro.tickfeed/tickfeed	active
 pro.tradermatrix/free	active
 pro.tradermatrix/mcp	active
@@ -73602,6 +74334,7 @@ properties.hercules/property-data	active
 properties.muscat/catalog	active
 pt.50nos/feriados	active
 pt.anuario/anuario	active
+pt.automar/mcp	active
 pt.cartaregistada/cartaregistada	active
 pt.carvox/cars	active
 pt.casatoo/casatoo	active
@@ -73807,6 +74540,7 @@ ru.swipa/mcp	active
 ru.tabulya/tabulya	active
 ru.tachka/shop	active
 ru.timecharm/time-tracker	active
+ru.toomanygifts/catalog	active
 ru.torgiopen/auctions	active
 ru.transkriba/transcription	active
 ru.tuqo/mcp	active
@@ -73922,6 +74656,7 @@ se.novusmcp/novus-byra	active
 se.optimatika/optimisation-service	active
 se.promptbanken/open	active
 se.pullup/pullup	deprecated
+se.rantefacit/rantefacit	active
 se.remotejobb/jobs	active
 se.riksflodet/riksflodet	active
 se.ritabygget/ritabygget	active
@@ -73931,6 +74666,7 @@ se.sistaminuten/travel-search	active
 se.snappakvitton/snappa-kvitton	active
 se.statistikdata/server	active
 se.teamleader/fontmarket	deprecated
+se.thegoodlife/concierge	active
 se.vinka-hej/vinka	active
 se.xcqt/stockholm-archipelago-trail	active
 services.airporttransfer/booking	active
@@ -74161,6 +74897,7 @@ si.mediaatlas/nabavnik	active
 si.mediaatlas/razpisnik	active
 si.melb/data	active
 si.mttr/mttr	active
+si.mycursr/mycursr	active
 si.myeline/myeline	active
 si.nerova/companions	active
 si.nexin/nexin	active
@@ -74266,6 +75003,7 @@ site.hahachinese/base-token-check	active
 site.heyalbert/heyalbert	active
 site.jiebang.www/tools	active
 site.jigwell/jigwell	active
+site.kiraamaroc/kiraamaroc	active
 site.lanlan/website-builder	active
 site.liberated/agent-utility-lab	active
 site.mailly/mcp	active
@@ -74338,8 +75076,10 @@ so.growthgenie/growth-genie-docs	active
 so.helio/helio	active
 so.hilt/agent-commerce	active
 so.hilt/pay-me	active
+so.hotkey/hotkey	active
 so.inki/mcp	active
 so.inkly/inkly	active
+so.jackdaw/jackdaw	active
 so.jinko/jinko-mcp	active
 so.kadent/kadent-scan	active
 so.ken/kenso	active
@@ -75021,6 +75761,7 @@ today.theplanet/mcp	active
 today.utsuroi/uratori	active
 tokyo.chain.agent/address-contracts	active
 tools.adminhub/telegram	active
+tools.agent402/agent402	active
 tools.amply/amply	active
 tools.apricot/apricot	active
 tools.archipelago/archipelago	active
@@ -75243,6 +75984,7 @@ uk.co.aicopyright/site	active
 uk.co.aitrainertax/site	active
 uk.co.alama/wardrobe	active
 uk.co.allpaintcolours/mcp	active
+uk.co.allureve/search	active
 uk.co.aplacetorest/natural-burial-grounds	active
 uk.co.appdevelopmentcost/site	active
 uk.co.apprenticewizard/connector	active
@@ -75680,6 +76422,7 @@ uk.co.siaacscost/site	active
 uk.co.signafaide/signafaide	active
 uk.co.simonlydealscompare/site	active
 uk.co.simplyestate/estate-planning	active
+uk.co.simsift/open-price-api	active
 uk.co.sisoco/company-monitoring-watchlist	active
 uk.co.sisoco/gleif-lei-parent-company	active
 uk.co.sisoco/kyb-sanctions-screening	active
@@ -75710,6 +76453,7 @@ uk.co.successorpractice/site	active
 uk.co.sweepcertificates/sweep-certificates	active
 uk.co.tachocalibration/site	active
 uk.co.tacticafootball/tactica	active
+uk.co.tacticafootball/tactica-plus	active
 uk.co.taptax/taptax	active
 uk.co.tarve/sponsorship-jobs	active
 uk.co.taxinvestigationcost/site	active
@@ -76047,6 +76791,7 @@ website.l1nk/links	active
 website.priceinindia/priceinindia	active
 website.rapier/markdown-editor-draw-paint-jpeg-xl	active
 wedding.aisle/aisle	active
+wedding.ask/wedding-planning	active
 wedding.latido/latido	active
 wiki.agenticweb/probe	active
 wiki.apologetics/apologetics-wiki	active
@@ -76093,6 +76838,7 @@ work.agentexchange/crypto-market-metrics	active
 work.agentexchange/defi-vs-risk-free-spread	active
 work.agentexchange/defi-yields	active
 work.agentexchange/dex-token-data	active
+work.agentexchange/dmarc-spf-checker	active
 work.agentexchange/ens-resolve	active
 work.agentexchange/erc20-allowance	active
 work.agentexchange/erc20-balance	active
@@ -76131,6 +76877,7 @@ work.aitpm/knowledge	active
 work.aitrainer/jobs	active
 work.autonet/agent-health	active
 work.bun-cho/buncho	active
+work.codequest.seo/direbase	active
 work.comuna/comuna	active
 work.doingwork/home	deprecated
 work.doingwork/shop	active
@@ -76393,6 +77140,7 @@ xyz.quantumatlas/access-annapolis	active
 xyz.quantumatlas/annapolis-destination-core	active
 xyz.quantumatlas/food-hub	active
 xyz.quantumatlas/nft-collab-5050-hub	active
+xyz.quantumatlas/retail-hub	active
 xyz.quantumatlas/switchboard	active
 xyz.quantumatlas/ucp-shopping-hub	active
 xyz.quantumatlas/white-label-exchange	active
@@ -76486,6 +77234,7 @@ za.co.getaccounted/sa-tax	active
 za.co.getestimated/sa-estimate	active
 za.co.getlawed/sa-law	active
 za.co.goseamless/checkers-sixty60	active
+za.co.mzansidata/connector	active
 za.co.netbrainis/catalogue	active
 za.co.pccswart.radar/acel-demand-radar	active
 za.co.resultsza/mcp	active
@@ -76501,4 +77250,4 @@ zone.blip/bazaar	active
 zone.blocks/blocks	active
 zone.fork/fork	active
 zone.waggle/waggle	active
-#end	76500
+#end	77249
