@@ -6,7 +6,7 @@
 
 這個名稱真的沒人用嗎？Nameable 幫你查專案需要的每個套件庫、商店和網域。
 
-[![npm](https://img.shields.io/npm/v/nameable)](https://www.npmjs.com/package/nameable) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](https://code.claude.com/docs/en/plugins)
+[![npm](https://img.shields.io/npm/v/nameable)](https://www.npmjs.com/package/nameable) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](https://code.claude.com/docs/en/plugins) [![minanyang/nameable MCP server](https://glama.ai/mcp/servers/minanyang/nameable/badges/score.svg)](https://glama.ai/mcp/servers/minanyang/nameable)
 
 [English](README.md) · **繁體中文**
 
