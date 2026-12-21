@@ -573,7 +573,7 @@ async function remoteZipFiles(ctx, url, wanted) {
 	if (missing.length) throw new Error(`${url} has no ${missing.join(", ")}`);
 	return files;
 }
-const VALID$13 = /^[a-z][a-z0-9_-]{0,63}$/i;
+const VALID$12 = /^[a-z][a-z0-9_-]{0,63}$/i;
 const canon = (name) => name.toLowerCase().replace(/-/g, "_");
 const RESERVED = new Set([
 	"alloc",
@@ -691,7 +691,7 @@ const crates = defineChannel({
 	label: "crates.io",
 	category: "package",
 	rules: (name) => {
-		if (!VALID$13.test(name)) return "crate names start with a letter and use letters, digits, - and _ (max 64)";
+		if (!VALID$12.test(name)) return "crate names start with a letter and use letters, digits, - and _ (max 64)";
 	},
 	refuses: (name) => RESERVED.has(canon(name)) ? "crates.io reserves this name" : void 0,
 	async lookup(name, ctx) {
@@ -741,7 +741,7 @@ const crates = defineChannel({
 		};
 	}
 });
-const VALID$12 = /^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/;
+const VALID$11 = /^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/;
 /**
 * Every plugin in Cursor's marketplace, one name per line. There is no API: the marketplace page,
 * asked for its React Server Components payload, lists each plugin's `fullRef` (about 2 MB).
@@ -760,7 +760,7 @@ const cursor = defineChannel({
 	id: "cursor",
 	label: "Cursor plugins",
 	category: "agent",
-	rules: (name) => VALID$12.test(name.toLowerCase()) ? void 0 : "Cursor plugin names are letters, digits, - and ., starting and ending with a letter or digit",
+	rules: (name) => VALID$11.test(name.toLowerCase()) ? void 0 : "Cursor plugin names are letters, digits, - and ., starting and ending with a letter or digit",
 	refuses: (name) => name === name.toLowerCase() ? void 0 : "Cursor plugin names are lowercase",
 	async lookup(name, ctx) {
 		const list = await cachedList(ctx, "cursor-plugins", () => pluginList(ctx));
@@ -776,21 +776,21 @@ const cursor = defineChannel({
 		};
 	}
 });
-const API$5 = "https://hub.docker.com/v2";
-const VALID$11 = /^[a-z0-9]{4,30}$/i;
+const API$4 = "https://hub.docker.com/v2";
+const VALID$10 = /^[a-z0-9]{4,30}$/i;
 const docker = defineChannel({
 	id: "docker",
 	label: "Docker Hub",
 	category: "package",
 	rules: (name) => /^[a-z0-9][a-z0-9._-]{0,254}$/i.test(name) ? void 0 : "Docker Hub names are letters, digits, . _ and -",
-	refuses: (name) => VALID$11.test(name) ? void 0 : "new Docker IDs are 4 to 30 letters and digits",
+	refuses: (name) => VALID$10.test(name) ? void 0 : "new Docker IDs are 4 to 30 letters and digits",
 	async lookup(raw, ctx) {
 		const name = raw.toLowerCase();
 		const [user, org, repos, official] = await Promise.all([
-			get(ctx, `${API$5}/users/${name}/`, { redirect: "manual" }),
-			get(ctx, `${API$5}/orgs/${name}/`, { redirect: "manual" }),
-			get(ctx, `${API$5}/namespaces/${name}/repositories/?page_size=1`),
-			get(ctx, `${API$5}/repositories/library/${name}/`)
+			get(ctx, `${API$4}/users/${name}/`, { redirect: "manual" }),
+			get(ctx, `${API$4}/orgs/${name}/`, { redirect: "manual" }),
+			get(ctx, `${API$4}/namespaces/${name}/repositories/?page_size=1`),
+			get(ctx, `${API$4}/repositories/library/${name}/`)
 		]);
 		const account = async (res, key) => res.status === 308 || res.status === 200 && typeof (await res.json())?.[key] === "string";
 		const [isUser, isOrg] = await Promise.all([account(user, "username"), account(org, "orgname")]);
@@ -801,7 +801,7 @@ const docker = defineChannel({
 			const page = kind !== "account";
 			return {
 				status: "taken",
-				url: page ? `https://hub.docker.com/u/${name}` : `${API$5}/namespaces/${name}/repositories/`,
+				url: page ? `https://hub.docker.com/u/${name}` : `${API$4}/namespaces/${name}/repositories/`,
 				note: `${count === void 0 ? `Docker ${kind}` : `Docker ${kind}, ${plural(count)}`}${page ? "" : "; it has no profile page, the link lists its repositories"}`,
 				meta: {
 					kind,
@@ -1014,13 +1014,13 @@ const gemini = defineChannel({
 		};
 	}
 });
-const VALID$10 = /^[a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,38}$/i;
+const VALID$9 = /^[a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,38}$/i;
 const github = defineChannel({
 	id: "github",
 	label: "GitHub user/org",
 	category: "code",
 	rules: (name) => /^[A-Za-z0-9_-]{1,39}$/.test(name) ? void 0 : "GitHub names are letters, digits, hyphens and underscores (max 39)",
-	refuses: (name) => VALID$10.test(name) ? void 0 : "new GitHub names are letters, digits and single inner hyphens (max 39)",
+	refuses: (name) => VALID$9.test(name) ? void 0 : "new GitHub names are letters, digits and single inner hyphens (max 39)",
 	async lookup(name, ctx) {
 		const headers = { accept: "application/vnd.github+json" };
 		if (ctx.githubToken) headers.authorization = `Bearer ${ctx.githubToken}`;
@@ -1058,7 +1058,7 @@ const github = defineChannel({
 		return unexpected("GitHub", res);
 	}
 });
-const VALID$9 = /^(?!\.{1,2}$)[A-Za-z0-9._-]{1,100}$/;
+const VALID$8 = /^(?!\.{1,2}$)[A-Za-z0-9._-]{1,100}$/;
 /** Search ranks a repository named exactly the query near the top, so its first page holds the clashes. */
 const PER_PAGE = 100;
 const YEAR_MS = 31536e6;
@@ -1066,7 +1066,7 @@ const githubRepo = defineChannel({
 	id: "github-repo",
 	label: "GitHub repository",
 	category: "code",
-	rules: (name) => VALID$9.test(name) ? void 0 : "GitHub repository names are letters, digits, '.', '-' and '_' (max 100)",
+	rules: (name) => VALID$8.test(name) ? void 0 : "GitHub repository names are letters, digits, '.', '-' and '_' (max 100)",
 	async lookup(name, ctx) {
 		const headers = { accept: "application/vnd.github+json" };
 		if (ctx.githubToken) headers.authorization = `Bearer ${ctx.githubToken}`;
@@ -1203,7 +1203,7 @@ const googlePlay = defineChannel({
 		};
 	}
 });
-const API$4 = "https://formulae.brew.sh/api";
+const API$3 = "https://formulae.brew.sh/api";
 function auditorProblem(name) {
 	if (/[A-Z]/.test(name)) return "uppercase letters";
 	if (/\s/.test(name)) return "whitespace";
@@ -1227,7 +1227,7 @@ const disallowed = (name) => DISALLOWED.test(name) || /(?:lib)?lzma/.test(name);
 */
 async function nameList$2(ctx) {
 	const load = async (path) => {
-		const res = await get(ctx, `${API$4}/${path}`, { timeoutMs: 12e4 });
+		const res = await get(ctx, `${API$3}/${path}`, { timeoutMs: 12e4 });
 		if (!res.ok) throw new Error(`Homebrew ${path} returned HTTP ${res.status}`);
 		return res.json();
 	};
@@ -1259,7 +1259,7 @@ const homebrew = defineChannel({
 	},
 	async lookup(typed, ctx) {
 		const name = typed.toLowerCase();
-		const [formula, cask] = await Promise.all([get(ctx, `${API$4}/formula/${name}.json`), get(ctx, `${API$4}/cask/${name}.json`)]);
+		const [formula, cask] = await Promise.all([get(ctx, `${API$3}/formula/${name}.json`), get(ctx, `${API$3}/cask/${name}.json`)]);
 		for (const [kind, res] of [["formula", formula], ["cask", cask]]) if (res.status === 200) {
 			const found = await res.json();
 			if (typeof found?.name !== "string" && typeof found?.token !== "string") continue;
@@ -1310,10 +1310,10 @@ const homebrew = defineChannel({
 	}
 });
 const MCP_SERVERS = "https://raw.githubusercontent.com/minanyang/nameable/data/mcp-servers.tsv";
-const API$3 = "https://registry.modelcontextprotocol.io/v0.1";
+const API$2 = "https://registry.modelcontextprotocol.io/v0.1";
 const HEADER$1 = "#nameable-data mcp-servers v1";
 const STALE_AFTER_MS$1 = 2592e5;
-const VALID$8 = /^[a-zA-Z0-9._-]+$/;
+const VALID$7 = /^[a-zA-Z0-9._-]+$/;
 /**
 * Every server in the published list, one `name part\tfull name\tstatus` line each, then `#asof\t<time>`:
 * when the list was read from the registry.
@@ -1336,7 +1336,7 @@ const mcpRegistry = defineChannel({
 	id: "mcp-registry",
 	label: "MCP Registry",
 	category: "agent",
-	rules: (name) => VALID$8.test(name) ? void 0 : "MCP server names are letters, digits, dots, hyphens and underscores",
+	rules: (name) => VALID$7.test(name) ? void 0 : "MCP server names are letters, digits, dots, hyphens and underscores",
 	async lookup(name, ctx) {
 		const list = await cachedList(ctx, "mcp-servers", () => serverList(ctx));
 		const servers = linesFor(list.text, name.toLowerCase()).sort((a, b) => Number(a[1] === "deprecated") - Number(b[1] === "deprecated"));
@@ -1346,7 +1346,7 @@ const mcpRegistry = defineChannel({
 			const who = servers.length === 1 ? `${lead} uses` : `${lead} and ${servers.length - 1} more use`;
 			return {
 				status: "taken",
-				url: `${API$3}/servers/${encodeURIComponent(full)}/versions/latest`,
+				url: `${API$2}/servers/${encodeURIComponent(full)}/versions/latest`,
 				note: `clash, not a block: ${who} this name; your own namespace can still publish it`,
 				meta: {
 					servers: servers.length,
@@ -1362,7 +1362,7 @@ const mcpRegistry = defineChannel({
 		};
 	}
 });
-const API$2 = "https://plugins.jetbrains.com/api";
+const API$1 = "https://plugins.jetbrains.com/api";
 const RESTRICTED = /plugin|jetbrains|idea|pycharm|clion|appcode|datagrip|fleet|goland|phpstorm|webstorm|rider|resharper|teamcity|youtrack|rubymine|intellij/i;
 const NAME_CHARS = /^[a-zA-Z0-9 .,+_\-/:()#'&[\]|]{1,64}$/;
 const TEMPLATE_NAMES = /* @__PURE__ */ new Set([
@@ -1383,7 +1383,7 @@ const jetbrains = defineChannel({
 		if (TEMPLATE_NAMES.has(name.trim().toLowerCase())) return "JetBrains refuses template plugin names";
 	},
 	async lookup(name, ctx) {
-		const byId = /^[A-Za-z0-9._-]+$/.test(name) && !/^\.+$/.test(name) ? await get(ctx, `${API$2}/plugins/intellij/${name}`) : void 0;
+		const byId = /^[A-Za-z0-9._-]+$/.test(name) && !/^\.+$/.test(name) ? await get(ctx, `${API$1}/plugins/intellij/${name}`) : void 0;
 		if (byId?.status === 200) {
 			const plugin = await byId.json();
 			if (typeof plugin?.xmlId !== "string") return {
@@ -1401,7 +1401,7 @@ const jetbrains = defineChannel({
 			search: name,
 			max: "20"
 		});
-		const res = await get(ctx, `${API$2}/searchPlugins?${query}`);
+		const res = await get(ctx, `${API$1}/searchPlugins?${query}`);
 		if (res.status !== 200) return unexpected("JetBrains Marketplace", res);
 		const { plugins } = await res.json() ?? {};
 		if (!Array.isArray(plugins)) return {
@@ -1561,14 +1561,14 @@ const npm = defineChannel({
 		}
 	}
 });
-const VALID$7 = /^[\p{L}\p{Nd}\p{Mn}\p{Pc}]+(?:[.-][\p{L}\p{Nd}\p{Mn}\p{Pc}]+)*$/u;
+const VALID$6 = /^[\p{L}\p{Nd}\p{Mn}\p{Pc}]+(?:[.-][\p{L}\p{Nd}\p{Mn}\p{Pc}]+)*$/u;
 const MAX$1 = 100;
 const nuget = defineChannel({
 	id: "nuget",
 	label: "NuGet",
 	category: "package",
 	rules: (name) => {
-		if (!VALID$7.test(name)) return "NuGet IDs are letters, digits and _, joined by single . or -";
+		if (!VALID$6.test(name)) return "NuGet IDs are letters, digits and _, joined by single . or -";
 		if (name.length > MAX$1) return `NuGet IDs are at most ${MAX$1} characters`;
 	},
 	async lookup(name, ctx) {
@@ -1620,8 +1620,8 @@ function levenshtein(a, b) {
 	}
 	return prev[b.length];
 }
-const API$1 = "https://open-vsx.org/api";
-const VALID$6 = /^[\w\-+$~]{1,255}$/;
+const API = "https://open-vsx.org/api";
+const VALID$5 = /^[\w\-+$~]{1,255}$/;
 const SIMILARITY = .2;
 const similar = (a, b) => a !== b && levenshtein(a, b) <= SIMILARITY * Math.max(a.length, b.length);
 const PAGE = 1e3;
@@ -1638,7 +1638,7 @@ async function namespaceList(ctx) {
 			sortBy: "timestamp",
 			sortOrder: order
 		});
-		const res = await get(ctx, `${API$1}/-/search?${query}`, { timeoutMs: 6e4 });
+		const res = await get(ctx, `${API}/-/search?${query}`, { timeoutMs: 6e4 });
 		if (!res.ok) throw new Error(`Open VSX search returned HTTP ${res.status}`);
 		const body = await res.json();
 		if (typeof body?.totalSize !== "number" || !Array.isArray(body.extensions)) throw new Error("Open VSX search is not in the expected shape");
@@ -1661,10 +1661,10 @@ const openVsx = defineChannel({
 	id: "open-vsx",
 	label: "Open VSX",
 	category: "editor",
-	rules: (name) => VALID$6.test(name) && name !== "-" ? void 0 : "Open VSX namespaces are letters, digits and _ - + $ ~",
+	rules: (name) => VALID$5.test(name) && name !== "-" ? void 0 : "Open VSX namespaces are letters, digits and _ - + $ ~",
 	async lookup(name, ctx) {
 		const url = `https://open-vsx.org/namespace/${name}`;
-		const res = await get(ctx, `${API$1}/${name}`);
+		const res = await get(ctx, `${API}/${name}`);
 		if (res.status === 200) {
 			const body = await res.json();
 			if (typeof body?.name === "string" && body.name.toLowerCase() === name.toLowerCase()) return {
@@ -1698,7 +1698,7 @@ const openVsx = defineChannel({
 		};
 	}
 });
-const VALID$5 = /^[a-zA-Z_][a-zA-Z0-9_]{0,63}$/;
+const VALID$4 = /^[a-zA-Z_][a-zA-Z0-9_]{0,63}$/;
 /** pub-dev's reducePackageName: `_` is dropped and case ignored when names are compared. */
 const reduce = (name) => name.replaceAll("_", "").toLowerCase();
 const RESERVED_WORDS = new Set("abstract as assert augment await break case catch class const continue covariant default deferred do dynamic else enum export extends extension external factory false final finally for get hide if implements import in inline interface is late library mixin new null of on operator part required rethrow return sealed set show static super switch sync this throw true try type typedef var void while with yield".split(" "));
@@ -1750,7 +1750,7 @@ const pub = defineChannel({
 	label: "pub.dev",
 	category: "package",
 	rules: (name) => {
-		if (!VALID$5.test(name)) return "pub.dev names are letters, digits and _, start with a letter or _, at most 64 characters";
+		if (!VALID$4.test(name)) return "pub.dev names are letters, digits and _, start with a letter or _, at most 64 characters";
 	},
 	refuses: (name) => {
 		if (name !== name.toLowerCase()) return "pub.dev names must be lowercase";
@@ -1803,7 +1803,7 @@ const pub = defineChannel({
 	}
 });
 const SITE$2 = "https://packagist.org";
-const VALID$4 = /^[a-z0-9]+(?:[_.-]?[a-z0-9]+)*$/i;
+const VALID$3 = /^[a-z0-9]+(?:[_.-]?[a-z0-9]+)*$/i;
 const MAX = 191;
 const RESERVED_VENDORS = new Set("php packagist api sdk auth openai annotation authentication authorization dependency dependencies kernel namespace namespaces rfc routing standards standard token composer automation unknown admin create".split(" "));
 const DEVICE_NAMES = /^(?:nul|con|prn|aux|com[1-9]|lpt[1-9])$/;
@@ -1819,7 +1819,7 @@ const packagist = defineChannel({
 	id: "packagist",
 	label: "Packagist",
 	category: "package",
-	rules: (name) => VALID$4.test(name) && name.length <= MAX ? void 0 : "Packagist vendors are letters and digits, with single . _ or - between them",
+	rules: (name) => VALID$3.test(name) && name.length <= MAX ? void 0 : "Packagist vendors are letters and digits, with single . _ or - between them",
 	refuses: (name) => {
 		if (name !== name.toLowerCase()) return "Packagist names must be lowercase";
 		if (RESERVED_VENDORS.has(name) || DEVICE_NAMES.test(name)) return "Packagist reserves this vendor name";
@@ -4242,7 +4242,7 @@ const normalizePypi = (name) => name.toLowerCase().replace(/[-_.]+/g, "-");
 * collides with `flask`. PyPI refuses a new name whose ultranormalized form matches an existing project.
 */
 const ultranormalizePypi = (name) => name.replace(/[._-]/g, "").replace(/[lLiI]/g, "1").replace(/[oO]/g, "0").toLowerCase();
-const VALID$3 = /^([a-z0-9]|[a-z0-9][a-z0-9._-]*[a-z0-9])$/i;
+const VALID$2 = /^([a-z0-9]|[a-z0-9][a-z0-9._-]*[a-z0-9])$/i;
 const SIMPLE_JSON = "application/vnd.pypi.simple.v1+json";
 /** Every project on PyPI, one `ultranormalized\tname` line each, from the simple index (about 10 MB). */
 async function projectList(ctx) {
@@ -4280,7 +4280,7 @@ const pypi = defineChannel({
 	label: "PyPI",
 	category: "package",
 	rules: (name) => {
-		if (!VALID$3.test(name)) return "PyPI names are letters, digits, and inner . _ -";
+		if (!VALID$2.test(name)) return "PyPI names are letters, digits, and inner . _ -";
 	},
 	refuses: (name) => PYPI_STDLIB.has(normalizePypi(name)) ? "PyPI reserves Python standard library names" : void 0,
 	async lookup(name, ctx) {
@@ -4341,7 +4341,7 @@ const pypi = defineChannel({
 	}
 });
 const SITE$1 = "https://rubygems.org";
-const VALID$2 = /^[A-Za-z0-9._-]{1,255}$/;
+const VALID$1 = /^[A-Za-z0-9._-]{1,255}$/;
 const EDGE = /^[._-]|[._-]$/;
 const EXTENSION = /\.(?:gem|json|html|gemspec)$/i;
 /** GemTypo: names are compared uppercased with `-` and `_` dropped (`.` is kept). */
@@ -4397,7 +4397,7 @@ const rubygems = defineChannel({
 	label: "RubyGems",
 	category: "package",
 	rules: (name) => {
-		if (!VALID$2.test(name)) return "gem names are letters, digits, . - and _ (max 255)";
+		if (!VALID$1.test(name)) return "gem names are letters, digits, . - and _ (max 255)";
 	},
 	refuses: (name) => {
 		if (!/[a-zA-Z]/.test(name)) return "gem names must include a letter";
@@ -4467,38 +4467,15 @@ const rubygems = defineChannel({
 		};
 	}
 });
-const API = "https://api.smithery.ai";
-const VALID$1 = /^[a-z0-9-]+$/;
-const isServerList = (x) => {
-	const list = x;
-	return Array.isArray(list?.servers) && list.servers.every((s) => typeof s?.qualifiedName === "string") && typeof list.pagination?.totalCount === "number";
-};
 const smithery = defineChannel({
 	id: "smithery",
 	label: "Smithery",
 	category: "agent",
-	rules: (name) => /^[a-z0-9-]+$/i.test(name) ? void 0 : "Smithery namespaces are letters, digits and hyphens",
-	refuses: (name) => VALID$1.test(name) ? void 0 : "new Smithery namespaces are lowercase",
-	async lookup(name, ctx) {
-		const res = await get(ctx, `${API}/servers?namespace=${name}&pageSize=1`);
-		if (res.status !== 200) return unexpected("Smithery", res);
-		const list = await res.json();
-		if (!isServerList(list)) return {
-			status: "unknown",
-			note: "Smithery returned an unexpected list"
-		};
-		const [first] = list.servers;
-		const total = list.pagination.totalCount;
-		if (first) return {
-			status: "taken",
-			url: `https://smithery.ai/servers/${first.qualifiedName}`,
-			note: total === 1 ? `1 server in this namespace: ${first.displayName ?? first.qualifiedName}` : `${total} servers in this namespace, such as ${first.displayName ?? first.qualifiedName}`,
-			meta: { servers: total }
-		};
+	rules: () => void 0,
+	async lookup() {
 		return {
-			status: "available",
-			certainty: "probable",
-			note: "no public servers; a namespace with none, or with only unlisted ones, also looks free"
+			status: "unknown",
+			note: "Smithery shut down its API and namespaces on 2026-10-31; this channel is deprecated"
 		};
 	}
 });
@@ -4660,7 +4637,6 @@ const fixed = [
 	github,
 	githubRepo,
 	mcpRegistry,
-	smithery,
 	claudePlugins,
 	cursor,
 	gemini,
@@ -4671,11 +4647,14 @@ const fixed = [
 	googlePlay,
 	trademarkTw
 ];
+/** Deprecated channels: still accepted in `only`, never checked by default. */
+const retired = [smithery];
 function channelIds() {
 	return [
 		...fixed.map((c) => c.id),
 		"domain",
-		"domain:<tld>"
+		"domain:<tld>",
+		...retired.map((c) => c.id)
 	];
 }
 /** A domain channel for a TLD as typed (`.dev`, `COM`, `рф`), or an error for one it cannot check. */
@@ -4700,7 +4679,7 @@ function selectChannels({ only, tlds = DEFAULT_TLDS } = {}) {
 		if (id === "domain") picked.push(...all.filter((c) => c.category === "domain"));
 		else if (id.startsWith("domain:")) picked.push(domainFor(raw.trim().slice(7)));
 		else {
-			const channel = fixed.find((c) => c.id === id);
+			const channel = [...fixed, ...retired].find((c) => c.id === id);
 			if (!channel) throw new Error(`unknown channel "${raw}"; expected one of: ${channelIds().join(", ")}`);
 			picked.push(channel);
 		}
@@ -5039,7 +5018,7 @@ async function detect(dir, depth) {
 		if (manifest.engines?.vscode) pick("package.json", "vscode", "open-vsx");
 		else if (named && manifest.private !== true && !runs) pick("package.json", "npm");
 		if (manifest.bin && named) pick("package.json", "homebrew");
-		if (MCP_PACKAGES.test(pkg)) pick("package.json", "mcp-registry", "smithery");
+		if (MCP_PACKAGES.test(pkg)) pick("package.json", "mcp-registry");
 	}
 	if (has("Pipfile")) pick("Pipfile");
 	for (const file of [
@@ -5053,7 +5032,7 @@ async function detect(dir, depth) {
 		if (!pythonPackage(file, py)) continue;
 		pick(file, "pypi");
 		if (/^\[(?:project\.scripts|tool\.poetry\.scripts)\]|console_scripts/m.test(py)) pick(file, "homebrew");
-		if (pythonMcp(py)) pick(file, "mcp-registry", "smithery");
+		if (pythonMcp(py)) pick(file, "mcp-registry");
 	}
 	if (cargo !== void 0) {
 		pick("Cargo.toml");

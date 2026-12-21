@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.4.0 — 2026-12-21
 
 - `smithery` is deprecated: Smithery shut down its API, accounts and namespaces on 2026-10-31
   ([smithery.ai/future](https://smithery.ai/future)), so there is nothing left to register or look up. The channel
