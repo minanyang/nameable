@@ -357,12 +357,6 @@ const dockerFree = (overrides: Record<string, Reply> = {}): Service => ({
   },
   whois: noWhois,
 });
-const smitheryFree = (
-  servers: { qualifiedName: string; displayName?: string }[] = [],
-): Service => ({
-  http: () => [200, { servers, pagination: { totalCount: servers.length } }],
-  whois: noWhois,
-});
 const claudeFree = (names: string[] = ["other"]): Service => ({
   http: () => [200, { plugins: names.map((name) => ({ name, description: "held" })) }],
   whois: noWhois,
@@ -895,29 +889,6 @@ export const FIXTURES: Fixture[] = [
         service: dockerFree({ repositories: [200, { namespace: "library" }] }),
       },
     ],
-  },
-  {
-    channel: only("smithery"),
-    freeCertainty: "probable",
-    free: smitheryFree(),
-    taken: smitheryFree([{ qualifiedName: "nameable/server", displayName: "Held" }]),
-    // "lowercase alphanumeric with hyphens" (smithery.ai/docs/concepts/namespaces).
-    // Names that exist despite these rules are looked up first; the rules apply to new names.
-    refusedAfterLookup: ["uppercase"],
-    accepts: {
-      ...reject,
-      typical: true,
-      digits: true,
-      leadingDigit: true,
-      hyphen: true,
-      doubleHyphen: true,
-      reservedHyphens: true,
-      leadingHyphen: true,
-      trailingHyphen: true,
-      single: true,
-      punycode: true,
-    },
-    refused: [],
   },
   {
     channel: only("claude-plugins"),

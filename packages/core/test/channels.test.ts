@@ -532,27 +532,10 @@ describe("docker", () => {
 });
 
 describe("smithery", () => {
-  const url = (ns: string) => `https://api.smithery.ai/servers?namespace=${ns}&pageSize=1`;
-
-  it("says how many servers the namespace holds", async () => {
-    const r = await one("smithery", "acme", {
-      [url("acme")]: [
-        200,
-        {
-          servers: [{ qualifiedName: "acme/weather", displayName: "Weather" }],
-          pagination: { totalCount: 3 },
-        },
-      ],
-    });
-    expect(r).toMatchObject({
-      status: "taken",
-      url: "https://smithery.ai/servers/acme/weather",
-      note: "3 servers in this namespace, such as Weather",
-    });
-  });
-
-  it("is unknown when Smithery asks for a key", async () => {
-    expect((await one("smithery", "acme", { [url("acme")]: 401 })).status).toBe("unknown");
+  it("looks nothing up and is unknown, since Smithery shut down", async () => {
+    const r = await one("smithery", "acme", {});
+    expect(r).toMatchObject({ status: "unknown" });
+    expect(r.note).toContain("2026-10-31");
   });
 });
 
@@ -1290,7 +1273,6 @@ describe("selectChannels", () => {
       "github",
       "github-repo",
       "mcp-registry",
-      "smithery",
       "claude-plugins",
       "cursor",
       "gemini",

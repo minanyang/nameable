@@ -36,7 +36,6 @@ const cases: [channel: string, taken: string][] = [
   ["pub", "http"],
   ["nuget", "Newtonsoft.Json"],
   ["docker", "bitnami"],
-  ["smithery", "exa"],
   ["claude-plugins", "github"],
   ["trademark-tw", "台積電"],
   ["domain:com", "google"],

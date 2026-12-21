@@ -33,7 +33,7 @@ describe("detectProject", () => {
     [{ "package.json": '{"type":"module","bin":"cli.js"}' }, ["github", "github-repo", "domain"]],
     [
       { "package.json": '{"name":"x","dependencies":{"@modelcontextprotocol/sdk":"1"}}' },
-      ["npm", "mcp-registry", "smithery", "github", "github-repo", "domain"],
+      ["npm", "mcp-registry", "github", "github-repo", "domain"],
     ],
     // A private package is an app or a monorepo root: nothing to publish on npm.
     [{ "package.json": '{"private":true}' }, ["github", "github-repo", "domain"]],
@@ -47,7 +47,7 @@ describe("detectProject", () => {
         "pyproject.toml":
           '[project]\ndependencies = ["mcp>=1.2"]\n[project.scripts]\nx = "x:main"\n[build-system]\nrequires = ["hatchling"]',
       },
-      ["pypi", "homebrew", "mcp-registry", "smithery", "github", "github-repo", "domain"],
+      ["pypi", "homebrew", "mcp-registry", "github", "github-repo", "domain"],
     ],
     [
       { "Cargo.toml": "[package]", "src/main.rs": "fn main() {}" },
@@ -430,7 +430,7 @@ describe("detectProject", () => {
         "pyproject.toml":
           '[project]\nname = "x"\ndependencies = [\n  "mcp[cli]>=1.2",\n]\n[build-system]\nrequires = ["hatchling"]',
       },
-      ["pypi", "mcp-registry", "smithery", "github", "github-repo", "domain"],
+      ["pypi", "mcp-registry", "github", "github-repo", "domain"],
     ],
     [
       { "setup.py": 'setup(name="x", entry_points={"pytest11": ["x = x.plugin"]})' },
@@ -562,7 +562,7 @@ describe("detectProject", () => {
       }),
     );
     expect(detected).toEqual({
-      only: ["npm", "mcp-registry", "smithery", "homebrew", "github", "github-repo", "domain"],
+      only: ["npm", "mcp-registry", "homebrew", "github", "github-repo", "domain"],
       from: [
         "package.json",
         join("packages", "server", "package.json"),

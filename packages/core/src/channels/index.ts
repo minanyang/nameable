@@ -39,7 +39,6 @@ const fixed = [
   github,
   githubRepo,
   mcpRegistry,
-  smithery,
   claudePlugins,
   cursor,
   gemini,
@@ -51,6 +50,9 @@ const fixed = [
   trademarkTw,
 ];
 
+/** Deprecated channels: still accepted in `only`, never checked by default. */
+const retired = [smithery];
+
 export type Selection = {
   /** Channel ids to keep: `npm`, `github`, `domain` (every TLD in `tlds`) or `domain:<tld>`. */
   only?: string[];
@@ -58,7 +60,7 @@ export type Selection = {
 };
 
 export function channelIds(): string[] {
-  return [...fixed.map((c) => c.id), "domain", "domain:<tld>"];
+  return [...fixed.map((c) => c.id), "domain", "domain:<tld>", ...retired.map((c) => c.id)];
 }
 
 /** A domain channel for a TLD as typed (`.dev`, `COM`, `рф`), or an error for one it cannot check. */
@@ -98,7 +100,7 @@ export function selectChannels({ only, tlds = DEFAULT_TLDS }: Selection = {}): C
     } else if (id.startsWith("domain:")) {
       picked.push(domainFor(raw.trim().slice("domain:".length)));
     } else {
-      const channel = fixed.find((c) => c.id === id);
+      const channel = [...fixed, ...retired].find((c) => c.id === id);
       if (!channel)
         throw new Error(`unknown channel "${raw}"; expected one of: ${channelIds().join(", ")}`);
       picked.push(channel);

@@ -465,7 +465,7 @@ async function detect(dir: string, depth: number): Promise<Detection | undefined
     if (manifest.engines?.vscode) pick("package.json", "vscode", "open-vsx");
     else if (named && manifest.private !== true && !runs) pick("package.json", "npm");
     if (manifest.bin && named) pick("package.json", "homebrew");
-    if (MCP_PACKAGES.test(pkg)) pick("package.json", "mcp-registry", "smithery");
+    if (MCP_PACKAGES.test(pkg)) pick("package.json", "mcp-registry");
   }
 
   // A Pipfile manages an application's dependencies; Pipenv builds no package.
@@ -480,7 +480,7 @@ async function detect(dir: string, depth: number): Promise<Detection | undefined
     if (/^\[(?:project\.scripts|tool\.poetry\.scripts)\]|console_scripts/m.test(py)) {
       pick(file, "homebrew");
     }
-    if (pythonMcp(py)) pick(file, "mcp-registry", "smithery");
+    if (pythonMcp(py)) pick(file, "mcp-registry");
   }
 
   if (cargo !== undefined) {

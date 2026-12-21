@@ -41,7 +41,7 @@ Nameable 套用每個 registry 自己的規則（直接取自它們的原始碼�
 - 描述套件的 `pyproject.toml`、`setup.py` 或 `setup.cfg` 查 PyPI，有宣告 scripts 時加查 Homebrew
 - `Cargo.toml` 查 crates.io（`publish = false` 時不查），會建置出執行檔時加查 Homebrew
 - `.gemspec` 查 RubyGems、`composer.json` 查 Packagist（project 類型不查）、`pubspec.yaml` 查 pub.dev（`publish_to: none` 時不查）、.NET 專案或 solution 查 NuGet（建置 web app、function、執行檔或測試，或標記為不打包時不查）、`Dockerfile` 查 Docker Hub、有執行檔的 `Package.swift` 查 Homebrew
-- `.claude-plugin/`、`.cursor-plugin/` 和 `gemini-extension.json` 查對應的目錄，`plugin.xml` 或 IntelliJ Gradle plugin 查 JetBrains Marketplace，依賴 MCP SDK 時查 MCP Registry 和 Smithery
+- `.claude-plugin/`、`.cursor-plugin/` 和 `gemini-extension.json` 查對應的目錄，`plugin.xml` 或 IntelliJ Gradle plugin 查 JetBrains Marketplace，依賴 MCP SDK 時查 MCP Registry
 - Xcode 專案查 App Store、Android app 查 Google Play，Expo 或 Flutter app 兩個都查
 - 在 npm、pnpm、Yarn、Lerna 或 Cargo workspace 根目錄時，用同樣方式讀每個成員，合併它們的管道
 
@@ -52,7 +52,7 @@ npx nameable nameable --all --tlds com,dev,sh
 ```
 
 ```
-Checking "nameable" on 25 channels
+Checking "nameable" on 24 channels
 
   ✗ npm                   taken              Find out if a name is free everywhere it matters for …
   ✓ PyPI                  available
@@ -66,7 +66,6 @@ Checking "nameable" on 25 channels
   ✓ GitHub user/org       probably available suspended, deleted or reserved accounts also look fre…
   ✗ GitHub repository     taken              clash, not a block: dwightwatson/nameable (★30, pushe…
   ✓ MCP Registry          probably available no server uses this name in the registry as of 2026-10…
-  ✓ Smithery              probably available no public servers; a namespace with none, or with onl…
   ✓ Claude plugins        available          not in the official marketplace
   ✓ Cursor plugins        probably available not among Cursor's listed plugins; plugins in review …
   ✓ Gemini extensions     probably available not in the Gemini CLI gallery; it lists only tagged G…
@@ -108,14 +107,14 @@ npx nameable twinsy dupefind fclones --only crates,homebrew,github,domain --tlds
   Check one name at a time for the details behind each mark.
 ```
 
-| 選項            |                                                                                                                                                                                                                                                                                                                                  |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `--all`         | 查全部管道                                                                                                                                                                                                                                                                                                                       |
-| `--only <ids>`  | 要查的管道：`npm`、`pypi`、`crates`、`homebrew`、`rubygems`、`packagist`、`pub`、`nuget`、`docker`、`github`、`github-repo`、`mcp-registry`、`smithery`、`claude-plugins`、`cursor`、`gemini`、`vscode`、`open-vsx`、`jetbrains`、`app-store`、`google-play`、`trademark-tw`、`domain`（`--tlds` 裡的每個 TLD）或 `domain:<tld>` |
-| `--tlds <list>` | 要查的網域，任何 TLD 都可以，最多 20 個（預設 `com,dev`）。沒有 RDAP 的 TLD，例如 `.io`、`.sh`、`.de`，會改用 whois。搭配 `--only` 時要包含 `domain`                                                                                                                                                                             |
-| `--json`        | 輸出 JSON；輸出不是終端機時預設就是 JSON                                                                                                                                                                                                                                                                                         |
-| `--refresh`     | 重新下載 registry 的名稱清單                                                                                                                                                                                                                                                                                                     |
-| `--clear-cache` | 刪除快取的名稱清單                                                                                                                                                                                                                                                                                                               |
+| 選項            |                                                                                                                                                                                                                                                                                                                      |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--all`         | 查全部管道                                                                                                                                                                                                                                                                                                           |
+| `--only <ids>`  | 要查的管道：`npm`、`pypi`、`crates`、`homebrew`、`rubygems`、`packagist`、`pub`、`nuget`、`docker`、`github`、`github-repo`、`mcp-registry`、`claude-plugins`、`cursor`、`gemini`、`vscode`、`open-vsx`、`jetbrains`、`app-store`、`google-play`、`trademark-tw`、`domain`（`--tlds` 裡的每個 TLD）或 `domain:<tld>` |
+| `--tlds <list>` | 要查的網域，任何 TLD 都可以，最多 20 個（預設 `com,dev`）。沒有 RDAP 的 TLD，例如 `.io`、`.sh`、`.de`，會改用 whois。搭配 `--only` 時要包含 `domain`                                                                                                                                                                 |
+| `--json`        | 輸出 JSON；輸出不是終端機時預設就是 JSON                                                                                                                                                                                                                                                                             |
+| `--refresh`     | 重新下載 registry 的名稱清單                                                                                                                                                                                                                                                                                         |
+| `--clear-cache` | 刪除快取的名稱清單                                                                                                                                                                                                                                                                                                   |
 
 有 `GITHUB_TOKEN`、`GH_TOKEN` 或 `gh auth token` 時，GitHub 查詢會使用它，以取得較高的 rate limit。
 
@@ -171,7 +170,7 @@ plugin 內附一份 CLI，用 Node.js 22 以上執行。安裝時，Claude Code 
 | GitHub repo           | 在 GitHub 搜尋的前 100 筆結果中，找名稱完全相同（不分大小寫）的 repo，近期活躍的排前面；repo 名稱只在同一個帳號內唯一，所以查到是撞名，不一定會被擋；搜尋不含 fork，也看不到前 100 筆以外的結果，所以「可用」只能是 probable                                                      |
 | 網域                  | 任何 TLD，透過 RDAP 或 whois；國際化網域名稱；registry 無法接受的 label                                                                                                                                                                                                           |
 | MCP Registry          | 任何 namespace 下名稱部分相同的 server，資料來自本專案每天從 registry API 重建的完整 server 清單（registry 自己的搜尋一次要 30 秒以上）；名稱部分沒有人能擁有，所以查到同名代表撞名，「可用」只能是 probable                                                                      |
-| Smithery              | Namespace 命名規則；沒有公開 server 的 namespace 看起來也是空的，所以「可用」只能是 probable                                                                                                                                                                                      |
+| Smithery              | 已棄用：Smithery 在 2026-10-31 關閉了 API 和 namespace。`smithery` 仍可指定，但不會發出請求，一律回 `unknown`；下一個 major 版本會移除                                                                                                                                            |
 | Cursor plugins        | Cursor 的 marketplace；plugin 命名規則。資料沒有文件，所以「可用」只能是 probable                                                                                                                                                                                                 |
 | Gemini extensions     | Gemini CLI 的擴充目錄。名稱不唯一，查到同名只代表使用者會看到另一個同名擴充                                                                                                                                                                                                       |
 | VS Code Marketplace   | 把名稱當成擴充名稱、顯示名稱和 publisher 查，三者在那裡都唯一；已移除的擴充仍保留名稱但看不到，所以「可用」只能是 probable                                                                                                                                                        |
@@ -222,7 +221,7 @@ plugin 內附一份 CLI，用 Node.js 22 以上執行。安裝時，Claude Code 
 
 ## 預計加入的管道
 
-Nameable 目前查詢 npm、PyPI、crates.io、Homebrew、RubyGems、Packagist、pub.dev、NuGet、Docker Hub、GitHub 使用者、組織和 repo、MCP Registry、Smithery、Claude Code 官方 plugin marketplace、Cursor marketplace、Gemini CLI 擴充目錄、VS Code Marketplace、Open VSX、JetBrains Marketplace、App Store、Google Play、台灣商標，以及網域。下列每個管道在列出前都實際測試過：查詢一個名稱時，回應能分辨「已存在」和「不存在」。
+Nameable 目前查詢 npm、PyPI、crates.io、Homebrew、RubyGems、Packagist、pub.dev、NuGet、Docker Hub、GitHub 使用者、組織和 repo、MCP Registry、Claude Code 官方 plugin marketplace、Cursor marketplace、Gemini CLI 擴充目錄、VS Code Marketplace、Open VSX、JetBrains Marketplace、App Store、Google Play、台灣商標，以及網域。下列每個管道在列出前都實際測試過：查詢一個名稱時，回應能分辨「已存在」和「不存在」。
 
 | 類別     | 管道               |
 | -------- | ------------------ |

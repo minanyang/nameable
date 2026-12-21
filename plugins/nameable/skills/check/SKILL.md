@@ -24,23 +24,23 @@ Help the user pick a name they can actually use. Three layers, in order:
 
 Check only what matters, and say which channels you picked and why.
 
-| Project                                | Channels                                                                             |
-| -------------------------------------- | ------------------------------------------------------------------------------------ |
-| TypeScript / JavaScript library or CLI | `npm`, `github`, `homebrew` (CLIs), `domain` with `com,dev`                          |
-| Python library or CLI                  | `pypi`, `github`, `homebrew` (CLIs), `domain`                                        |
-| Rust crate or CLI                      | `crates`, `github`, `homebrew` (CLIs), `domain`                                      |
-| Ruby gem or CLI                        | `rubygems`, `github`, `homebrew` (CLIs), `domain`                                    |
-| PHP package                            | `packagist`, `github`, `domain`                                                      |
-| Dart or Flutter package                | `pub`, `github`, `domain`                                                            |
-| .NET library or tool                   | `nuget`, `github`, `domain`                                                          |
-| Server, service or self-hosted app     | its package registry, `docker`, `github`, `domain`                                   |
-| MCP server                             | its package registry (`npm`, `pypi`), `mcp-registry`, `smithery`, `github`, `domain` |
-| Claude Code plugin or skill            | `claude-plugins`, `npm` if it ships a package, `github`, `domain`                    |
-| Cursor plugin or Gemini CLI extension  | `cursor` or `gemini`, `github`, `domain`                                             |
-| VS Code extension                      | `vscode`, `open-vsx`, `github`, `domain`                                             |
-| JetBrains plugin                       | `jetbrains`, `github`, `domain`                                                      |
-| Mobile app                             | `app-store`, `google-play`, `domain` with `com` first, `github`                      |
-| Consumer app or brand                  | `domain` with `com` first, `github`                                                  |
+| Project                                | Channels                                                                 |
+| -------------------------------------- | ------------------------------------------------------------------------ |
+| TypeScript / JavaScript library or CLI | `npm`, `github`, `homebrew` (CLIs), `domain` with `com,dev`              |
+| Python library or CLI                  | `pypi`, `github`, `homebrew` (CLIs), `domain`                            |
+| Rust crate or CLI                      | `crates`, `github`, `homebrew` (CLIs), `domain`                          |
+| Ruby gem or CLI                        | `rubygems`, `github`, `homebrew` (CLIs), `domain`                        |
+| PHP package                            | `packagist`, `github`, `domain`                                          |
+| Dart or Flutter package                | `pub`, `github`, `domain`                                                |
+| .NET library or tool                   | `nuget`, `github`, `domain`                                              |
+| Server, service or self-hosted app     | its package registry, `docker`, `github`, `domain`                       |
+| MCP server                             | its package registry (`npm`, `pypi`), `mcp-registry`, `github`, `domain` |
+| Claude Code plugin or skill            | `claude-plugins`, `npm` if it ships a package, `github`, `domain`        |
+| Cursor plugin or Gemini CLI extension  | `cursor` or `gemini`, `github`, `domain`                                 |
+| VS Code extension                      | `vscode`, `open-vsx`, `github`, `domain`                                 |
+| JetBrains plugin                       | `jetbrains`, `github`, `domain`                                          |
+| Mobile app                             | `app-store`, `google-play`, `domain` with `com` first, `github`          |
+| Consumer app or brand                  | `domain` with `com` first, `github`                                      |
 
 Add `github-repo` wherever `github` is checked. Add `trademark-tw` when the project will be sold or marketed in
 Taiwan, or when the user asks about trademarks.

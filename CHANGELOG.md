@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- `smithery` is deprecated: Smithery shut down its API, accounts and namespaces on 2026-10-31
+  ([smithery.ai/future](https://smithery.ai/future)), so there is nothing left to register or look up. The channel
+  is no longer picked from a project, nor checked by `--all` or the MCP tool's default. `--only smithery` and
+  `channels: ["smithery"]` still work and answer `unknown` without a request; the ID goes in the next major release.
+  For MCP server names, `mcp-registry` remains.
+
 ## 2.3.0 — 2026-11-05
 
 - New channel `github-repo`: repositories named exactly the name, ignoring case, among the first 100 results of
